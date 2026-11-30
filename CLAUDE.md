@@ -119,6 +119,10 @@ link "Ver todo en la app" al pie del resumen matutino. Va en Settings → Secret
 
 ## Pendiente (al 2026-10-05, tarde)
 
+> **Actualización 2026-11-30:** hubo sesión nueva — ver el punto 10 al final (cartera
+> real en Fintual Acciones, watchlist, y Fintual sigue en 401). Lo de abajo del 05-10
+> sigue sin revisar por José.
+
 **Al retomar (José, 05-10: "cuando vuelva quiero revisar esto que añadimos y ver varias
 weas"):** arrancar por acá, en este orden:
 1. **Que revise lo nuevo del 05-10** en la app: bloque de análisis arriba del Simulador
@@ -708,3 +712,66 @@ ROE/ROIC, márgenes, múltiplos).
 - Hallazgo útil al escribirlo: el visor **importa `daily.json` al compilar**
   (`web/scripts/sync-data.mjs`), así que "la app muestra un dato viejo" puede ser el
   recolector **o** un deploy de Vercel fallido. Quedó como primera bifurcación de la guía.
+
+### 10. Sesión 2026-11-30 — cartera real de Fintual Acciones (rama `ajuste-cartera-fintual`)
+
+Trabajado en rama local `ajuste-cartera-fintual` (creada desde `origin/main` tras
+`git fetch`; el `main` local estaba 431 commits atrás, todos del bot). **Sin push ni
+deploy**: José lo revisa y decide. Le quité el upstream a la rama para que un `git push`
+a secas no pueda ir a `main`. José dijo que está de vacaciones y quiere que avance solo,
+avisándole solo cuando haga falta revisar Vercel o configurar algo.
+
+**Contexto que dio José:** su cartera real hoy está en **Fintual Acciones** (acciones/ETF
+de EE.UU. compradas vía Fintual) con VOO, TTWO, KO, SOXX y JNJ. Los montos en USD **no se
+anotan acá** — este repo es público; van en "Mi inversión" (repo privado, excepción #3).
+
+**Hecho:**
+- `watchlist.txt`: sumados **JNJ, KO, SOXX** (orden alfabético, igual que estaba). Sin
+  ellos la card no existe y no hay dónde cargar "Mi inversión" para esos tickers. **No se
+  sacó nada** (ADBE, BRK.B, BYDDY, MCD, MSFT siguen): watchlist ≠ cartera, y sacar
+  tickers es decisión de José. Verificado: los tres pasan `parse_watchlist` y Yahoo los
+  cotiza (KO/JNJ `EQUITY`, SOXX `ETF`). Nada más que tocar: el recolector siembra 5 años
+  de Yahoo solo para un ticker nuevo, y SOXX sin CIK se salta fundamentales en silencio
+  igual que VOO/BYDDY (sin línea en `errores`).
+
+**Decisión — "Mi inversión" no se puede cargar desde acá.** Se guarda en
+`inversiones-privado/mi-inversion.json` (acciones + costo base por ticker), fuera de este
+repo y del alcance de la sesión. Hoy ese archivo tiene **BRK.B y VOO** (leído con `gh api`,
+solo las claves). Para cuadrarlo con la cartera real, José desde la app, en cada card:
+"guardar" TTWO, KO, SOXX y JNJ con monto actual y % de ganancia que muestra Fintual por
+posición, actualizar VOO, y **borrar BRK.B** (ya no la tiene). El % por posición no lo dio
+— solo el total — así que no se puede precargar el costo base de cada una sin inventarlo.
+
+**Fintual — sigue roto, y nunca funcionó.** Diagnóstico con datos:
+- `fintual_diario.yml` sale **verde todos los días** (111 runs desde el 14-08) pero el log
+  dice `Fintual /goals respondió 401` → `sin valor anterior tampoco`. No hay **ni un solo
+  commit `fintual:`** en la historia: `daily.json` nunca tuvo la clave `fintual`.
+- Probado local con las mismas credenciales (cargadas del `.env` sin imprimirlas): también
+  401, con y sin el User-Agent del recolector → **el token guardado ya no es válido**. No
+  es Cloudflare (ese da 403 con página "Verifica que eres un humano", no 401).
+- `/goals` sin credenciales responde `"Tienes que iniciar sesión o registrarte"`, y otros
+  endpoints (`/real_assets/186`) ahora piden **`Bearer token`**; el swagger que citaba
+  `sources/fintual.py` (`/api-docs/v1/swagger.json`) da **404**. Hipótesis: Fintual cambió
+  o cerró la autenticación de su API (más probable que solo la verificación en dos pasos).
+  `POST /api/access_tokens` sigue existiendo (400 con body vacío) — no se probó con
+  usuario/contraseña reales, solo José puede.
+- **Aunque se arregle, probablemente no trae la cartera de acciones:** `/goals` devuelve
+  metas de fondos mutuos con saldo `nav` (en CLP según `PortafolioFintual.tsx`), no
+  posiciones por ticker de Fintual Acciones. Hipótesis sin verificar (no hay token válido).
+
+**Bug encontrado (no arreglado, fuera del pedido):** el fallo de Fintual es silencioso —
+run verde, nada en `daily.json["errores"]`. Mismo problema que el blindaje del 30-09
+arregló para Banco Central/EDGAR/Finnhub/Gemini, pero `fintual_diario.py` no pasa por
+`_avisar`. Preguntarle a José si lo quiere.
+
+**Pendiente:**
+1. José: cargar/actualizar "Mi inversión" desde la app (ver arriba) cuando la rama esté
+   en `main` y el recolector haya corrido una vez (el visor importa `daily.json` al
+   compilar, así que las cards nuevas aparecen tras el run + deploy de Vercel).
+2. José: decidir si se mergea la rama (push lo hace él o lo autoriza).
+3. Fintual: que José intente sacar un token nuevo (`POST /api/access_tokens`). Si con 2FA
+   no se puede, o si `/goals` no trae las acciones, proponer apagar `fintual_diario.yml`
+   (cambiar workflows requiere preguntarle) y quedarse con "Mi inversión" a mano.
+4. "La app falla a veces de forma intermitente" (lo dijo José al abrir la sesión): **no
+   investigado** todavía — en el `daily.json` de hoy `errores` está vacío. Pedirle qué ve
+   exactamente (pantalla en blanco, dato viejo, error al guardar) antes de buscar.
