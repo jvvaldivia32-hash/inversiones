@@ -435,7 +435,10 @@ def actualizar_daily_json(
     daily["posiciones"] = posiciones
     daily["bloques"] = {"mundo": mundo, "chile": chile, "actualidad": actualidad}
     daily["referencias"] = referencias
-    daily["errores"] = errores_noticias
+    # fintual_diario.py corre una vez al día y deja su falla en `fintual_error`; se vuelve
+    # a sumar acá porque esta función reescribe `errores` entero cada hora.
+    fintual_error = (daily.get("fintual_error") or {}).get("mensaje")
+    daily["errores"] = errores_noticias + ([fintual_error] if fintual_error else [])
     daily["generado"] = ahora.isoformat()
     if extras:
         _extras_daily(daily, extras["hist"], extras["cotizaciones"], extras["watchlist"], ahora)
