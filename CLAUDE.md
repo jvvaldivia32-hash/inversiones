@@ -119,6 +119,8 @@ link "Ver todo en la app" al pie del resumen matutino. Va en Settings → Secret
 
 ## Pendiente (al 2026-10-05, tarde)
 
+> **⚠️ 2026-12-04: empezar por el punto 11 al final (rama `ajuste-cartera-fintual` ya mergeada a `main` y pusheada; quedan los puntos 2–6).**
+
 > **Actualización 2026-11-30:** hubo sesión nueva — ver el punto 10 al final (cartera
 > real en Fintual Acciones, watchlist, y Fintual sigue en 401). Lo de abajo del 05-10
 > sigue sin revisar por José.
@@ -728,8 +730,10 @@ anotan acá** — este repo es público; van en "Mi inversión" (repo privado, e
 **Hecho:**
 - `watchlist.txt`: sumados **JNJ, KO, SOXX** (orden alfabético, igual que estaba). Sin
   ellos la card no existe y no hay dónde cargar "Mi inversión" para esos tickers. **No se
-  sacó nada** (ADBE, BRK.B, BYDDY, MCD, MSFT siguen): watchlist ≠ cartera, y sacar
-  tickers es decisión de José. Verificado: los tres pasan `parse_watchlist` y Yahoo los
+  sacó nada** en ese momento: watchlist ≠ cartera, y sacar tickers es decisión de José.
+  **2026-12-03 José lo decidió** ("todavía salen muchas inversiones que ya no tengo"): se
+  sacaron ADBE, BRK.B, BYDDY, MCD y MSFT; la watchlist queda = cartera real (JNJ, KO,
+  SOXX, TTWO, VOO). Verificado: los tres pasan `parse_watchlist` y Yahoo los
   cotiza (KO/JNJ `EQUITY`, SOXX `ETF`). Nada más que tocar: el recolector siembra 5 años
   de Yahoo solo para un ticker nuevo, y SOXX sin CIK se salta fundamentales en silencio
   igual que VOO/BYDDY (sin línea en `errores`).
@@ -759,10 +763,14 @@ posición, actualizar VOO, y **borrar BRK.B** (ya no la tiene). El % por posici�
   metas de fondos mutuos con saldo `nav` (en CLP según `PortafolioFintual.tsx`), no
   posiciones por ticker de Fintual Acciones. Hipótesis sin verificar (no hay token válido).
 
-**Bug encontrado (no arreglado, fuera del pedido):** el fallo de Fintual es silencioso —
-run verde, nada en `daily.json["errores"]`. Mismo problema que el blindaje del 30-09
-arregló para Banco Central/EDGAR/Finnhub/Gemini, pero `fintual_diario.py` no pasa por
-`_avisar`. Preguntarle a José si lo quiere.
+**Bug del fallo silencioso — ARREGLADO 2026-12-02 (sin commit, José pidió "arregla los
+errores"):** antes el run salía verde y nada llegaba a `daily.json["errores"]`. Ahora
+`fintual_diario.py` deja la falla en `daily["fintual_error"]` (`mensaje` + `desde`, que se
+conserva mientras siga fallando) y `main.py` la vuelve a sumar a `errores` en cada corrida
+horaria — no se escribe directo en `errores` porque `main.py` lo reescribe entero cada
+hora. Si Fintual vuelve a responder, la clave se borra sola. El workflow sigue en verde a
+propósito (cambiar workflows requiere preguntar). Tests: `test_fintual_diario.py` y el
+último de `test_main_avisos.py`.
 
 **Pendiente:**
 1. José: cargar/actualizar "Mi inversión" desde la app (ver arriba) cuando la rama esté
@@ -775,3 +783,30 @@ arregló para Banco Central/EDGAR/Finnhub/Gemini, pero `fintual_diario.py` no pa
 4. "La app falla a veces de forma intermitente" (lo dijo José al abrir la sesión): **no
    investigado** todavía — en el `daily.json` de hoy `errores` está vacío. Pedirle qué ve
    exactamente (pantalla en blanco, dato viejo, error al guardar) antes de buscar.
+
+### 11. Dónde quedamos — cierre 2026-12-03 (LEER ESTO PRIMERO AL RETOMAR)
+
+**Estado 2026-12-04:** con OK de José, los cambios de abajo se commitearon en la rama,
+se mergearon a `main` y se pushearon (275 tests pasan). El paso 1 de "Al retomar" está
+hecho; `analisis-inversion/` quedó fuera del commit (sigue sin trackear, falta preguntar).
+
+**Estado 2026-12-03 (histórico):** todo en la rama local, sin commit ni push.
+
+**Cambios sin commitear en la rama:**
+- `watchlist.txt` = solo la cartera real: JNJ, KO, SOXX, TTWO, VOO (José pidió sacar el resto).
+- Fintual ya no falla en silencio: `fintual_diario.py` deja `daily["fintual_error"]` y
+  `main.py` lo suma a `errores` cada hora (detalle en el punto 10).
+- Tests nuevos: `collector/tests/test_fintual_diario.py` + último test de `test_main_avisos.py`.
+- `analisis-inversion/` (PDF/XLSX/CSV del 23-11) sigue sin trackear — preguntar si va al repo.
+
+**Al retomar, en este orden:**
+1. Pedirle OK a José y hacer: commit → merge a `main` → push (Vercel deploya solo; las
+   cards nuevas aparecen tras el siguiente run del recolector, <1 h).
+2. Borrar **BRK.B** de "Mi inversión" (repo privado `inversiones-privado`) — preguntarle
+   si lo hago yo o él con "borrar" en la app.
+3. José carga en "Mi inversión" TTWO, KO, SOXX, JNJ y actualiza VOO (necesita los montos
+   y % por posición de Fintual; no inventarlos).
+4. Fintual 401: que José intente token nuevo; si no sale, proponer apagar `fintual_diario.yml`.
+5. "La app falla a veces": pedirle qué ve exactamente antes de investigar.
+6. José mencionó un "prompt perfecto" que le hizo Claude chat para esto — nunca llegó a
+   la sesión. Pedirle que lo pegue y contrastar qué parte quedó sin hacer.

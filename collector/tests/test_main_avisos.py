@@ -50,3 +50,18 @@ def test_todo_bien_no_deja_avisos(monkeypatch, tmp_path):
     avisos = []
     main.actualizar_referencias(avisos)
     assert avisos == []
+
+
+def test_error_de_fintual_sobrevive_la_corrida_horaria(monkeypatch, tmp_path):
+    # fintual_diario.py corre una vez al día; main.py reescribe `errores` cada hora y
+    # antes habría borrado el aviso en minutos.
+    import datetime
+    ruta = tmp_path / "daily.json"
+    ruta.write_text(json.dumps({
+        "errores": ["Fintual: viejo"],
+        "fintual_error": {"mensaje": "Fintual: sin saldo nuevo (401)", "desde": "2026-08-14"},
+    }), encoding="utf-8")
+    monkeypatch.setattr(main, "RUTA_DAILY", ruta)
+    main.actualizar_daily_json([], ([], [], []), ["feed caído"], {}, datetime.datetime(2026, 12, 2))
+    daily = json.loads(ruta.read_text(encoding="utf-8"))
+    assert daily["errores"] == ["feed caído", "Fintual: sin saldo nuevo (401)"]
