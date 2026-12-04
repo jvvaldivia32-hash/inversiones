@@ -1,7 +1,8 @@
 {
   "generado": "2026-12-04T19:53:59.222277+00:00",
   "errores": [
-    "Gemini no respondió: noticias sin resumen"
+    "Gemini no respondió: noticias sin resumen",
+    "Fintual: sin saldo nuevo (Fintual /goals respondió 401), falla desde 2026-12-04"
   ],
   "bloques": {
     "mundo": [
@@ -120642,5 +120643,9 @@
         ]
       ]
     }
+  },
+  "fintual_error": {
+    "mensaje": "Fintual: sin saldo nuevo (Fintual /goals respondió 401), falla desde 2026-12-04",
+    "desde": "2026-12-04T21:27:45.320332+00:00"
   }
 }
