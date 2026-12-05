@@ -1,22 +1,23 @@
 {
-  "generado": "2026-12-05T11:10:59.207271+00:00",
+  "generado": "2026-12-05T14:28:20.446520+00:00",
   "errores": [
+    "Gemini no respondió: noticias sin resumen",
     "Fintual: sin saldo nuevo (Fintual /goals respondió 401), falla desde 2026-12-04"
   ],
   "bloques": {
     "mundo": [
       {
-        "titulo_neutral": "Caida de las acciones de FormFactor tras senal de sobrevaloracion",
+        "titulo_neutral": "Venta de acciones de Ceribell",
         "resumen": "",
         "articulos": [
           {
-            "titular": "FormFactor stock fell 47% after InvestingPro’s overvalued signal",
+            "titular": "Ceribell CEO sells over $522,000 in company stock",
             "extracto": "",
             "medio": "Investing.com",
             "grupo": "Investing.com",
             "lean": "centro",
-            "url": "https://www.investing.com/news/investment-ideas/formfactor-stock-fell-47-after-investingpros-overvalued-signal-93CH-5068837",
-            "fecha": "2026-12-05T11:02:33+00:00"
+            "url": "https://www.investing.com/news/insider-trading-news/ceribell-ceo-sells-over-522000-in-company-stock-93CH-5068974",
+            "fecha": "2026-12-05T14:15:58+00:00"
           }
         ],
         "leans_presentes": [
@@ -28,35 +29,17 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Venta de acciones de ejecutivos de Datadog",
+        "titulo_neutral": "Perspectivas de la bolsa europea según Morgan Stanley",
         "resumen": "",
         "articulos": [
           {
-            "titular": "Datadog COO Adam Blitzer sells over $4.8 million in stock",
+            "titular": "Morgan Stanley’s bull signal: Why European stocks could be set for a rebound",
             "extracto": "",
             "medio": "Investing.com",
             "grupo": "Investing.com",
             "lean": "centro",
-            "url": "https://www.investing.com/news/insider-trading-news/datadog-coo-adam-blitzer-sells-over-48-million-in-stock-93CH-5068836",
-            "fecha": "2026-12-05T11:01:24+00:00"
-          },
-          {
-            "titular": "Datadog product chief sells $1.97M in stock to cover taxes",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/insider-trading-news/datadog-product-chief-sells-197m-in-stock-to-cover-taxes-93CH-5068834",
-            "fecha": "2026-12-05T11:00:49+00:00"
-          },
-          {
-            "titular": "Datadog CEO Olivier Pomel sells $4.6M in common stock",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/insider-trading-news/datadog-ceo-olivier-pomel-sells-46m-in-common-stock-93CH-5068833",
-            "fecha": "2026-12-05T11:00:47+00:00"
+            "url": "https://www.investing.com/news/stock-market-news/morgan-stanleys-bull-signal-why-european-stocks-could-be-set-for-a-rebound-5068969",
+            "fecha": "2026-12-05T14:07:45+00:00"
           }
         ],
         "leans_presentes": [
@@ -68,9 +51,40 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Testimonio de Jensen Huang en la Cámara",
+        "titulo_neutral": "Venta de acciones de Teledyne",
         "resumen": "",
         "articulos": [
+          {
+            "titular": "Teledyne director Michael T. Smith sells $2.02M in common stock",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/insider-trading-news/teledyne-director-michael-t-smith-sells-202m-in-common-stock-93CH-5068967",
+            "fecha": "2026-12-05T14:01:07+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Testimonio del director ejecutivo de Nvidia ante legisladores",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/stock-market-news/us-lawmakers-release-transcript-of-nvidia-ceo-huangs-tuesday-testimony-5068359",
+            "fecha": "2026-12-05T14:00:22+00:00"
+          },
           {
             "titular": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony",
             "extracto": "",
@@ -82,6 +96,30 @@
           }
         ],
         "leans_presentes": [
+          "centro",
+          "centro-derecha"
+        ],
+        "grupos_presentes": [
+          "Investing.com",
+          "MarketWatch"
+        ],
+        "cobertura_unilateral": false
+      },
+      {
+        "titulo_neutral": "Sitio web de noticias financieras favorito de Warren Buffett",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Guess which financial-news website was Warren Buffett’s favorite",
+            "extracto": "",
+            "medio": "MarketWatch",
+            "grupo": "MarketWatch",
+            "lean": "centro-derecha",
+            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=a88fc5fa-5832-4173-9539-b9b172ee3fc8&mod=mw_rss_bulletins",
+            "fecha": "2026-12-05T13:27:01+00:00"
+          }
+        ],
+        "leans_presentes": [
           "centro-derecha"
         ],
         "grupos_presentes": [
@@ -90,7 +128,7 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Nueva sesión de negociación bursatil nocturna",
+        "titulo_neutral": "Sesión nocturna de negociación de acciones",
         "resumen": "",
         "articulos": [
           {
@@ -112,7 +150,7 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Modificaciones en los componentes del indice S&P 500",
+        "titulo_neutral": "Modificaciones en el índice S&P 500",
         "resumen": "",
         "articulos": [
           {
@@ -134,8 +172,8 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Datos de empleo de noviembre en Estados Unidos",
-        "resumen": "La economía estadounidense experimentó una inesperada destrucción de empleo durante noviembre. A pesar de este traspié, los analistas señalan que el mercado laboral general mantiene su solidez y no muestra signos de colapso.",
+        "titulo_neutral": "Datos de empleo en Estados Unidos de noviembre",
+        "resumen": "La economía estadounidense experimentó una caída inesperada en la creación de empleo durante el mes de noviembre. A pesar de este retroceso puntual, los analistas consideran que el mercado laboral general mantiene su solidez y no muestra signos de colapso.",
         "articulos": [
           {
             "titular": "US suffers surprise job losses in November, but labor market not unraveling - Reuters",
@@ -154,208 +192,196 @@
           "Reuters"
         ],
         "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Expectativas sobre las tasas de interes de la Reserva Federal",
-        "resumen": "Los mercados financieros anticipan un incremento en las tasas de interés por parte de la Reserva Federal para la próxima semana. Asimismo, los expertos proyectan que se realizarán dos aumentos adicionales a lo largo del año 2027.",
-        "articulos": [
-          {
-            "titular": "Fed rate hike seen next week, with two on tap in 2027 - Reuters",
-            "extracto": "",
-            "medio": "Reuters",
-            "grupo": "Reuters",
-            "lean": "centro",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
-            "fecha": "2026-12-04T22:55:51+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Reuters"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Retraso en la presentación del formulario 10-Q de Nvidia y su impacto en el mercado",
-        "resumen": "Los mercados bursátiles registraron descensos recientes debido a un retraso en la presentación de documentos financieros por parte de la empresa Nvidia. Esta situación generó cautela entre los inversores y afectó el rendimiento general de las acciones.",
-        "articulos": [
-          {
-            "titular": "Nvidia’s stock falls further as 10-Q filing is delayed",
-            "extracto": "",
-            "medio": "MarketWatch",
-            "grupo": "MarketWatch",
-            "lean": "centro-derecha",
-            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=e1aa941f-1997-46bf-a383-ed815d8e6fc0&mod=mw_rss_bulletins",
-            "fecha": "2026-12-04T22:32:50+00:00"
-          },
-          {
-            "titular": "Stocks slip on Nvidia filing delay - Reuters",
-            "extracto": "",
-            "medio": "Reuters",
-            "grupo": "Reuters",
-            "lean": "centro",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
-            "fecha": "2026-12-04T21:44:38+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro-derecha",
-          "centro"
-        ],
-        "grupos_presentes": [
-          "MarketWatch",
-          "Reuters"
-        ],
-        "cobertura_unilateral": false
       }
     ],
     "chile": [
       {
-        "titulo_neutral": "Columna de Rita Cox: ¿Dónde vamos a envejecer?",
-        "resumen": "El acelerado envejecimiento de la población chilena plantea urgentes desafíos de accesibilidad e infraestructura urbana. Especialistas advierten que gran parte de las viviendas actuales y los espacios públicos no cuentan con las condiciones necesarias para recibir a los adultos mayores en las próximas décadas.",
-        "articulos": [
-          {
-            "titular": "Columna de Rita Cox: ¿Dónde vamos a envejecer?",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/05/columna-de-rita-cox-donde-vamos-a-envejecer/",
-            "fecha": "2026-12-05T11:10:00+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "“Trabajan como catadores”: La desconocida labor de 25 perros del CINAM que prueban alimentos antes de que lleguen a los platos de miles de mascotas en Chile",
-        "resumen": "Un grupo de canes rescatados de la calle cumple un rol clave como evaluador de alimentos en un centro universitario de investigación animal. Estos animales prueban y analizan distintos productos antes de que salgan al mercado comercial para mascotas en el país.",
-        "articulos": [
-          {
-            "titular": "“Trabajan como catadores”: La desconocida labor de 25 perros del CINAM que prueban alimentos antes de que lleguen a los platos de miles de mascotas en Chile",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/05/trabajan-como-catadores-la-desconocida-labor-de-25-perros-del-cinam-que-prueban-alimentos-antes-de-que-lleguen-a-los-platos-de-miles-de-mascotas-en-chile/",
-            "fecha": "2026-12-05T11:08:00+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "La cara menos amable de Nuevo Pudahuel: falsos avisos de bomba, pasajeros que pierden el control y rucos en el principal aeropuerto del país",
-        "resumen": "El principal terminal aéreo del país ha registrado múltiples infracciones a la normativa aeronáutica durante el año, incluyendo falsos avisos de bomba y agresiones a trabajadores. Asimismo, las autoridades enfrentan problemas relacionados con la seguridad interna, incivilidades y denuncias por violencia laboral.",
-        "articulos": [
-          {
-            "titular": "La cara menos amable de Nuevo Pudahuel: falsos avisos de bomba, pasajeros que pierden el control y rucos en el principal aeropuerto del país",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/05/la-cara-menos-amable-de-nuevo-pudahuel-falsos-avisos-de-bomba-pasajeros-que-pierden-el-control-y-rucos-en-el-principal-aeropuerto-del-pais/",
-            "fecha": "2026-12-05T11:08:00+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Columna de Danilo Herrera: Habitar el cargo",
-        "resumen": "Un reciente cruce verbal entre el mandatario y un parlamentario por la lentitud en la aprobación de iniciativas de seguridad abrió un nuevo debate sobre la gobernabilidad. Analistas políticos señalan que la compleja relación con el Congreso exige una mayor capacidad de diálogo para destrabar la agenda legislativa.",
-        "articulos": [
-          {
-            "titular": "Columna de Danilo Herrera: Habitar el cargo",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/05/columna-de-danilo-herrera-habitar-el-cargo/",
-            "fecha": "2026-12-05T11:06:00+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Elsa Poblete, actriz, directora y compañera de Gustavo Meza por más de tres décadas: “No fue difícil ser pareja y trabajar juntos en el teatro, al contrario, fue una fiesta”",
-        "resumen": "Una destacada actriz y directora nacional repasa su trayectoria artística y el vínculo personal y profesional que mantuvo durante más de tres décadas con su fallecida pareja. En medio del duelo, la intérprete reafirma su compromiso con la enseñanza y la dirección teatral en el país.",
-        "articulos": [
-          {
-            "titular": "Elsa Poblete, actriz, directora y compañera de Gustavo Meza por más de tres décadas: “No fue difícil ser pareja y trabajar juntos en el teatro, al contrario, fue una fiesta”",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/05/elsa-poblete-actriz-directora-y-companera-de-gustavo-meza-por-mas-de-tres-decadas-no-fue-dificil-ser-pareja-y-trabajar-juntos-en-el-teatro-al-contrario-fue-una-fiesta/",
-            "fecha": "2026-12-05T11:05:00+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Newsletter Poder: Presidente Kast está contento",
-        "resumen": "Un boletín político analiza los recientes acontecimientos en la administración gubernamental tras superar una acusación constitucional contra un secretario de Estado. Además, examina las tensiones entre partidos oficialistas y diversos temas de política internacional en la región.",
-        "articulos": [
-          {
-            "titular": "Newsletter Poder: Presidente Kast está contento",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/05/newsletter-poder-presidente-kast-esta-contento/",
-            "fecha": "2026-12-05T11:04:00+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Personas en situación de calle en Magallanes",
+        "titulo_neutral": "¿Más vale ser amado o temido? El bendito rechazo",
         "resumen": "",
         "articulos": [
           {
-            "titular": "Personas en situación de calle en Magallanes",
+            "titular": "¿Más vale ser amado o temido? El bendito rechazo",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/opinion/mas-vale-ser-amado-o-temido-bendito-rechazo/",
+            "fecha": "2026-12-05T14:01:18+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "independiente"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Luis Hermosilla amplia querella incluyendo a Rodrigo Topelberg",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Luis Hermosilla amplía querella y ahora incluye a Rodrigo Topelberg en causa por la grabación y difusión del famoso audio",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/df-mas/coffee-break/luis-hermosilla-amplia-querella-y-ahora-incluye-a-rodrigo-topelberg-en",
+            "fecha": "2026-12-05T13:58:59+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "Claro"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Andacor solicita alzar su Reorganizacion Judicial",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Bendita nieve: buenos resultados llevan a Andacor a pedir alzar su Reorganización Judicial",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/df-mas/coffee-break/bendita-nieve-buenos-resultados-llevan-a-andacor-a-pedir-alzar-su",
+            "fecha": "2026-12-05T13:47:20+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "Claro"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Gobierno anuncia habilitacion de consulado movil de Venezuela en Chile",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Gobierno anuncia que habilitará consulado móvil de Venezuela en Chile tras más de dos años sin atención consular en el país: qué trámites permitirá realizar",
+            "extracto": "",
+            "medio": "The Clinic",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.theclinic.cl/2026/12/05/gobierno-anuncia-que-habilitara-consulado-movil-de-venezuela-en-chile-tras-mas-de-dos-anos-sin-atencion-consular-en-el-pais-que-tramites-permitira-realizar/",
+            "fecha": "2026-12-05T13:28:31+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "independiente"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Salida del ministro de Vivienda Ivan Poduje del gabinete",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "“Que se vaya Rabat, que vuelva Poduje”: Comités de vivienda se manifiestan frente a La Moneda en reproche a la salida del ministro",
+            "extracto": "",
+            "medio": "The Clinic",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.theclinic.cl/2026/12/05/que-se-vaya-rabat-que-vuelva-poduje-la-particular-manifestacion-de-comites-de-vivienda-frente-a-la-moneda-tras-la-salida-del-ministro/",
+            "fecha": "2026-12-05T13:14:15+00:00"
+          },
+          {
+            "titular": "El avasallador estilo de Iván Poduje que quebró la confianza de Kast",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/politica/avasallador-estilo-de-ivan-poduje/",
+            "fecha": "2026-12-05T12:32:35+00:00"
+          },
+          {
+            "titular": "Puertas adentro del Minvu: los despidos y conflictos que marcaron la gestión de Poduje",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/politica/polemicas-gobierno-vivienda-poduje-despido/",
+            "fecha": "2026-12-05T12:31:01+00:00"
+          },
+          {
+            "titular": "“Sacan al ministro por criticar y mantienen a quien liberó pedófilos. ¿Mundo al revés?”: La ácida crítica de Matthei a Kast por la salida de Poduje",
+            "extracto": "",
+            "medio": "The Clinic",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.theclinic.cl/2026/12/05/sacan-al-ministro-por-criticar-y-mantienen-a-quien-libero-pedofilos-mundo-al-reves-la-acida-critica-de-matthei-a-kast-por-la-salida-de-poduje/",
+            "fecha": "2026-12-05T12:11:59+00:00"
+          },
+          {
+            "titular": "Kast remueve al ministro de Vivienda Iván Poduje tras críticas al director de Dipres",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/economia-y-politica/politica/poduje-desata-la-molestia-de-la-moneda-tras-sus-duras-criticas-al-director",
+            "fecha": "2026-12-05T06:49:36+00:00"
+          },
+          {
+            "titular": "Rabat se queda y Poduje se va",
             "extracto": "",
             "medio": "CIPER",
             "grupo": "sin fines de lucro",
             "lean": "no aplica",
-            "url": "https://www.ciperchile.cl/2026/12/05/personas-en-situacion-de-calle-en-magallanes/?utm_source=rss&utm_medium=rss&utm_campaign=personas-en-situacion-de-calle-en-magallanes",
-            "fecha": "2026-12-05T08:00:57+00:00"
+            "url": "https://www.ciperchile.cl/2026/12/04/rabat-se-queda-y-poduje-se-va/?utm_source=rss&utm_medium=rss&utm_campaign=rabat-se-queda-y-poduje-se-va",
+            "fecha": "2026-12-05T02:49:47+00:00"
+          },
+          {
+            "titular": "Trasfondo: Las implicancias de la caída de Poduje y lo que viene",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/politica/caida-poduje-vivienda-gobierno/",
+            "fecha": "2026-12-05T02:06:43+00:00"
+          },
+          {
+            "titular": "Las últimas horas de Poduje en el gabinete y por qué agotó la paciencia de Kast",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/politica/poduje-ultimas-horas-gabinete-kast/",
+            "fecha": "2026-12-05T01:56:50+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "independiente",
+          "Claro",
+          "sin fines de lucro"
+        ],
+        "cobertura_unilateral": false
+      },
+      {
+        "titulo_neutral": "Chats entre Yaber y abogado integrante de la Corte de San Miguel",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Chats entre Yáber y abogado integrante de la Corte de San Miguel revelan gestiones con parlamentarios para nombramientos judiciales",
+            "extracto": "",
+            "medio": "CIPER",
+            "grupo": "sin fines de lucro",
+            "lean": "no aplica",
+            "url": "https://www.ciperchile.cl/2026/12/05/chats-entre-yaber-y-abogado-integrante-de-la-corte-de-san-miguel-revelan-gestiones-con-parlamentarios-para-nombramientos-judiciales/?utm_source=rss&utm_medium=rss&utm_campaign=chats-entre-yaber-y-abogado-integrante-de-la-corte-de-san-miguel-revelan-gestiones-con-parlamentarios-para-nombramientos-judiciales",
+            "fecha": "2026-12-05T12:46:14+00:00"
           }
         ],
         "leans_presentes": [
@@ -367,58 +393,80 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Promoción escolar y desigualdad territorial: las tensiones del Decreto 67",
+        "titulo_neutral": "Investigacion de la PDI sobre caso policial en Talagante",
         "resumen": "",
         "articulos": [
           {
-            "titular": "Promoción escolar y desigualdad territorial: las tensiones del Decreto 67",
+            "titular": "Una maleta en llamas, una herida a bala y una víctima sin identificar: el macabro caso que investiga la PDI en Talagante",
             "extracto": "",
-            "medio": "CIPER",
-            "grupo": "sin fines de lucro",
+            "medio": "The Clinic",
+            "grupo": "independiente",
             "lean": "no aplica",
-            "url": "https://www.ciperchile.cl/2026/12/05/promocion-escolar-y-desigualdad-territorial-las-tensiones-del-decreto-67/?utm_source=rss&utm_medium=rss&utm_campaign=promocion-escolar-y-desigualdad-territorial-las-tensiones-del-decreto-67",
-            "fecha": "2026-12-05T07:00:07+00:00"
+            "url": "https://www.theclinic.cl/2026/12/05/una-maleta-en-llamas-una-herida-a-bala-y-una-victima-sin-identificar-el-macabro-caso-que-investiga-la-pdi-en-talagante/",
+            "fecha": "2026-12-05T12:42:09+00:00"
           }
         ],
         "leans_presentes": [
           "no aplica"
         ],
         "grupos_presentes": [
-          "sin fines de lucro"
+          "independiente"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "¡Cuidado con la inclusión!",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "¡Cuidado con la inclusión!",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/opinion/cuidado-con-la-inclusion-alejandra-rios/",
+            "fecha": "2026-12-05T11:30:38+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "independiente"
         ],
         "cobertura_unilateral": true
       }
     ],
     "actualidad": [
       {
-        "titular": "Keep AI under human control or risk extinction, Anthropic investor warns",
-        "medio": "BBC",
-        "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-        "fecha": "2026-12-05T10:59:40+00:00"
+        "titular": "Masked Manchester United protesters stop team bus, doubt over Coventry game",
+        "medio": "Al Jazeera",
+        "url": "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game?traffic_source=rss",
+        "fecha": "2026-12-05T14:00:29+00:00"
       },
       {
-        "titular": "Gaza families face winter storms in fragile, flooded tents",
-        "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss",
-        "fecha": "2026-12-05T10:54:13+00:00"
+        "titular": "Ligue 1: Paris Saint-Germain make it 10 wins in a row with victory at Toulouse",
+        "medio": "France24",
+        "url": "https://www.france24.com/en/tv-shows/sports/20261205-ligue-1-paris-saint-germain-make-it-10-wins-in-a-row-with-victory-at-toulouse",
+        "fecha": "2026-12-05T13:56:03+00:00"
       },
       {
-        "titular": "South Africa’s Pretorius becomes youngest to sweep Test, T20, and ODI 100s",
-        "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/sports/2026/12/5/lhuan-dre-pretorius-south-africa-youngest-player-century-all-formats?traffic_source=rss",
-        "fecha": "2026-12-05T10:44:10+00:00"
+        "titular": "US Army prepares to execute Fort Hood shooter Nidal Hasan - Reuters",
+        "medio": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
+        "fecha": "2026-12-05T13:41:48+00:00"
       },
       {
-        "titular": "What’s next for Lebanon; could Hezbollah clash with the government?",
-        "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
-        "fecha": "2026-12-05T10:42:21+00:00"
+        "titular": "Independence claims, cost of living... What sparked Papua's unrest in Indonesia?",
+        "medio": "France24",
+        "url": "https://www.france24.com/en/independence-claims-cost-of-living-what-sparked-papua-s-unrest-in-indonesia",
+        "fecha": "2026-12-05T13:29:29+00:00"
       },
       {
-        "titular": "Stopping war in Trump’s age of hard power | Episode 3",
+        "titular": "Why has Trump granted a posthumous pardon to Billie Holiday?",
         "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-        "fecha": "2026-12-05T10:39:19+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss",
+        "fecha": "2026-12-05T13:24:16+00:00"
       }
     ]
   },
@@ -464,6 +512,10 @@
           },
           {
             "fecha": "2026-12-05T11:00:00",
+            "valor": 268.29
+          },
+          {
+            "fecha": "2026-12-05T14:00:00",
             "valor": 268.29
           }
         ],
@@ -5363,7 +5415,7 @@
       "noticias": [
         {
           "titular": "Jim Cramer: “If You Don’t Own J&J, You Should Own J&J.” Its FDA Wins Help Explain Why",
-          "extracto": "A principios de diciembre, el analista financiero Jim Cramer recomendó públicamente adquirir acciones de la compañía Johnson & Johnson.",
+          "extracto": "A principios de diciembre, el comentarista financiero Jim Cramer recomendó públicamente adquirir acciones de Johnson & Johnson. Esta sugerencia destaca el atractivo continuo de la compañía dentro del mercado bursátil actual.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5372,7 +5424,7 @@
         },
         {
           "titular": "Boston Scientific wins FDA approval for IVL catheter to challenge J&J",
-          "extracto": "Expertos de Leerink consideran que la tecnología Seismiq 4CE podría generar un crecimiento financiero inesperado para Boston Scientific.",
+          "extracto": "Expertos financieros de Leerink consideran que el producto Seismiq 4CE podría generar beneficios financieros no reconocidos plenamente para Boston Scientific. Esta perspectiva sugiere un potencial de crecimiento interesante para la empresa en el futuro.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5381,7 +5433,7 @@
         },
         {
           "titular": "What Makes Johnson & Johnson (JNJ) One of the Top Dow Jones Stocks in 2026?",
-          "extracto": "Johnson & Johnson ocupó el décimo puesto en un ranking reciente de acciones destacadas del índice Dow Jones, el cual ha alcanzado máximos históricos recientemente.",
+          "extracto": "Johnson & Johnson ocupó la décima posición en un listado reciente sobre los mejores valores bursátiles del Dow Jones. Este índice ha alcanzado máximos históricos sin precedentes al superar la barrera de los 50,000 puntos durante febrero de 2026.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5390,7 +5442,7 @@
         },
         {
           "titular": "How Many Shares of Johnson & Johnson, Gilead Sciences or Merck Pay $1,000 a Month in Dividends?",
-          "extracto": "Un análisis sobre ingresos por dividendos muestra que Merck requiere una inversión inicial menor que Johnson & Johnson o Gilead Sciences, aunque compromete una mayor proporción de su flujo de caja.",
+          "extracto": "Un análisis financiero reciente compara el capital necesario para obtener mil dólares mensuales en dividendos mediante Merck, Johnson & Johnson y Gilead Sciences. Merck requiere la menor inversión inicial, aunque absorbe una mayor proporción del flujo de caja libre.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5399,7 +5451,7 @@
         },
         {
           "titular": "Johnson & Johnson Moves Closer to New Cancer Treatment",
-          "extracto": "Un tratamiento médico innovador ha avanzado en su proceso de desarrollo para estar más cerca de los pacientes.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5895,6 +5947,10 @@
           },
           {
             "fecha": "2026-12-05T11:00:00",
+            "valor": 95.72
+          },
+          {
+            "fecha": "2026-12-05T14:00:00",
             "valor": 95.72
           }
         ],
@@ -10794,7 +10850,7 @@
       "noticias": [
         {
           "titular": "4 Dividend Stocks With Higher Yields Than Coca-Cola",
-          "extracto": "Aunque Coca-Cola destaca por sus dividendos, existen otras alternativas de inversión similares que los inversores deberían evaluar. Este análisis sugiere explorar opciones adicionales dentro del mismo sector.",
+          "extracto": "Aunque Coca-Cola es valorada por sus dividendos, existen otras opciones de inversión atractivas en el mercado que los inversores también deben evaluar.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -10803,7 +10859,7 @@
         },
         {
           "titular": "Coca-Cola (KO) After The Regal Deal Still Looks Slightly Undervalued",
-          "extracto": "Coca-Cola cerró una alianza global para ofrecer sus bebidas en miles de pantallas de cine de varios países, lo que ha generado optimismo entre los accionistas. Este acuerdo comercial coincide con un sólido rendimiento financiero de la compañía en los mercados durante los últimos meses.",
+          "extracto": "Coca-Cola cerró una alianza global para ofrecer sus bebidas en miles de cines de varios países, un movimiento que coincide con un rendimiento financiero positivo y genera nuevas expectativas bursátiles.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -10812,7 +10868,7 @@
         },
         {
           "titular": "Can Affordable Packaging and New Products Drive Growth Beyond Coca-Cola’s (KO) Core Soft Drinks Business?",
-          "extracto": "La compañía de bebidas fue posicionada en un destacado puesto dentro de un ranking de acciones defensivas populares entre los grandes fondos de inversión. Dicha clasificación surge en un contexto donde los gestores de fondos han ajustado rápidamente sus carteras debido a la volatilidad bursátil.",
+          "extracto": "The Coca-Cola Company ocupó el octavo lugar en una reciente lista de acciones defensivas populares entre los fondos de cobertura frente a un contexto de alta volatilidad en los mercados.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -10821,7 +10877,7 @@
         },
         {
           "titular": "Coca-Cola Has Beaten PepsiCo by About 37 Points in 2026. Here's the One I Think Is the Better Buy Now.",
-          "extracto": "Una empresa rezagada en el mercado actual presenta un rendimiento por dividendo significativamente superior al de la acción más exitosa del periodo. Esta diferencia llama la atención sobre las distintas opciones de retorno para los inversores.",
+          "extracto": "Una acción rezagada en el rendimiento actual proporciona un retorno por dividendo que casi duplica al ofrecido por el principal ganador del año.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -11474,6 +11530,10 @@
           },
           {
             "fecha": "2026-12-05T11:00:00",
+            "valor": 137.6
+          },
+          {
+            "fecha": "2026-12-05T14:00:00",
             "valor": 137.6
           }
         ],
@@ -17077,7 +17137,7 @@
       "noticias": [
         {
           "titular": "Intel Stock Gets Snagged in Report of Delay at Elon Musk’s Chip-Making Operation",
-          "extracto": "Esta licencia representa una alianza fundamental para el fabricante de semiconductores en su estrategia de crecimiento dentro del sector de fundición. Este acuerdo fortalece su capacidad competitiva en el mercado global de fabricación de chips.",
+          "extracto": "Esta alianza mediante licencia resulta fundamental para los planes del fabricante de semiconductores de hacer crecer su división de fabricación a medida. Su importancia radica en que impulsa la estrategia de expansión comercial de la compañía en el mercado.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -17086,7 +17146,7 @@
         },
         {
           "titular": "ETFs Are Net Sellers of ON Semiconductor (ON) on Nov. 25",
-          "extracto": "Durante la jornada del miércoles, los fondos cotizados en bolsa registraron ventas netas de ON Semiconductor por valor de 19,7 millones de dólares. La actividad bursátil mostró una marcada superioridad de compradores frente a los vendedores.",
+          "extracto": "Durante la jornada del miércoles, los fondos cotizados registraron ventas netas de ON Semiconductor por valor de 19,7 millones de dólares. El movimiento estuvo marcado por una mayor participación compradora frente a la vendedora.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -17095,7 +17155,7 @@
         },
         {
           "titular": "Micron Stocks Drop 5.61% as AI Chip Rout Erases Thursday's Rally",
-          "extracto": "Las acciones de Micron borraron las ganancias obtenidas el jueves debido al impacto de un informe financiero de OpenAI sobre el sector de semiconductores. Este movimiento ocurre poco antes de que la compañía presente sus resultados fiscales del primer trimestre.",
+          "extracto": "Las acciones de Micron borraron el avance logrado el jueves debido al impacto de un informe financiero de OpenAI sobre el sector de semiconductores. Este retroceso ocurre poco antes de que la empresa presente sus resultados fiscales del primer trimestre.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -17104,7 +17164,7 @@
         },
         {
           "titular": "ASML Stocks Fall 2.06% as AI Selloff Tests Its Sold-Out 2027 Outlook",
-          "extracto": "ASML advirtió que su capacidad de producción prevista para los años 2027 y 2028 será insuficiente para cubrir la demanda del mercado. A pesar de esta perspectiva, la caída generalizada en el sector tecnológico arrastró a la baja el valor de sus acciones el viernes.",
+          "extracto": "ASML advirtió que su capacidad de producción para 2027 y 2028 no alcanzará a cubrir toda la demanda esperada en el mercado. A pesar de esto, una caída generalizada en el sector tecnológico arrastró a la baja el valor de sus acciones el viernes.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -17113,7 +17173,7 @@
         },
         {
           "titular": "ETF diversification and hedging strategies to offset chip sector concentration",
-          "extracto": "La reciente caída bursátil en el sector de semiconductores responde principalmente a las nuevas restricciones en las licencias de exportación de inteligencia artificial y a un cambio en la confianza de los inversionistas. Ante este escenario, los analistas sugieren diversificar las carteras hacia fondos con menor exposición a esta industria.",
+          "extracto": "Una caída en el sector de microchips ha sido provocada por restricciones en las licencias de exportación de inteligencia artificial y por un enfriamiento en el optimismo de los inversores. Ante este escenario, los analistas recomiendan diversificar hacia fondos con baja exposición tecnológica para mitigar riesgos.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -17755,6 +17815,10 @@
           },
           {
             "fecha": "2026-12-05T11:00:00",
+            "valor": 232.38
+          },
+          {
+            "fecha": "2026-12-05T14:00:00",
             "valor": 232.38
           }
         ],
@@ -23266,7 +23330,7 @@
       "noticias": [
         {
           "titular": "Opinion: Take-Two Stock Can Retake Its $258 High at 24x Earnings. Its 5-Year Average Is 40x",
-          "extracto": "Las acciones de Take-Two cotizan en su nivel de valoración más bajo del último año, justo después de registrar volúmenes de ventas sin precedentes con la anticipación de su próxima gran entrega. Esta situación llama la atención de los mercados financieros debido al contraste entre el éxito comercial del título y el descuento en su cotización.",
+          "extracto": "Las acciones de Take-Two cotizan a su múltiplo de ganancias futuras más bajo del año reciente, tras un récord masivo de preventas de su esperado título Grand Theft Auto VI. Esta valoración reducida contrasta fuertemente con el éxito comercial histórico previo al lanzamiento del juego.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -23275,7 +23339,7 @@
         },
         {
           "titular": "Take-Two Turned $1,000 Into $4,829 Over a Decade With No New Grand Theft Auto. Now GTA VI Is Out",
-          "extracto": "La empresa ha superado históricamente el rendimiento del índice S&P 500 en la última década a pesar de no haber lanzado nuevas entregas numeradas de su franquicia principal. Este crecimiento financiero constante se ha sustentado principalmente en el consumo continuo dentro de títulos ya existentes.",
+          "extracto": "Take-Two superó el rendimiento histórico del índice S&P 500 durante la última década a pesar de no estrenar una nueva entrega numerada de su franquicia estrella. Este crecimiento financiero fue impulsado principalmente por el consumo constante de los usuarios dentro de títulos ya publicados.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -23284,7 +23348,7 @@
         },
         {
           "titular": "Take Two Interactive Software (TTWO) Stock Could Trade At A Premium Following GTA 6 Spending News",
-          "extracto": "Tras registrar un rendimiento positivo significativo en los últimos tres años, los analistas debaten si la cotización actual de las acciones refleja adecuadamente el flujo de caja que la compañía proyecta generar. La atención se centra en determinar si las expectativas futuras ya se encuentran totalmente descontadas en el precio actual del mercado.",
+          "extracto": "Las acciones de Take-Two Interactive registraron un incremento significativo en los últimos tres años, lo que genera dudas entre los inversores sobre si su valuación actual refleja adecuadamente el flujo de caja futuro esperado. La cotización bursátil reciente obliga al mercado a analizar con cautela las proyecciones financieras de la compañía.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -23293,7 +23357,7 @@
         },
         {
           "titular": "GTA 6 Marks Biggest US Physical Game Launch Since 2023 In Unit Sales And Revenue, Says Veteran Gaming Industry Analyst Mat Piscatella",
-          "extracto": "Una firma especializada en análisis de la industria calcula que la última entrega de la saga Grand Theft Auto comercializó decenas de millones de unidades durante sus primeros siete días en el mercado. Esta cifra se traduce en ingresos multimillonarios récord para el sector de los videojuegos en un periodo inicial muy corto.",
+          "extracto": "Una firma especializada en análisis de la industria de videojuegos calculó que la nueva entrega de Grand Theft Auto comercializó millones de unidades y recaudó miles de millones de dólares durante sus primeros siete días en el mercado. Estas cifras reflejan el impacto financiero sin precedentes del lanzamiento.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -23302,7 +23366,7 @@
         },
         {
           "titular": "C Space® Keynote to Feature Strauss Zelnick, Chairman and CEO of Take-Two Interactive, and Gaming Industry Entrepreneur Geoff Keighley",
-          "extracto": "El director ejecutivo de Take-Two Interactive participará en un evento tecnológico destacado para debatir sobre el futuro del sector junto a un conocido presentador de la industria. La conversación girará en torno a la evolución de las franquicias inmersivas y la expansión de los videojuegos en múltiples dispositivos.",
+          "extracto": "El director ejecutivo de Take-Two Interactive participará en un panel de debate durante el evento CES junto a una destacada figura de la industria para analizar el futuro del entretenimiento interactivo. La conversación abordará la evolución tecnológica y la omnipresencia de los videojuegos en múltiples dispositivos.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -24409,6 +24473,10 @@
           },
           {
             "fecha": "2026-12-05T11:00:00",
+            "valor": 669.37
+          },
+          {
+            "fecha": "2026-12-05T14:00:00",
             "valor": 669.37
           }
         ],
@@ -30429,7 +30497,7 @@
         },
         {
           "titular": "If You'd Invested $1,000 in VOO 10 Years Ago, You'd Be Holding a Different Fund Today. Here's What Changed.",
-          "extracto": "",
+          "extracto": "Aunque el rendimiento a diez años aparenta ser sencillo, el fondo financiero subyacente experimentó transformaciones profundas. Estos cambios estructurales son clave para comprender la evolución del instrumento.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -30438,7 +30506,7 @@
         },
         {
           "titular": "Fund manager reveals surprising investments to pair with AI stocks",
-          "extracto": "Un especialista financiero de Northwestern Mutual comparte estrategias para diversificar inversiones más allá de las grandes empresas tecnológicas. Sus recomendaciones ofrecen alternativas para quienes buscan posicionar su capital de manera eficiente.",
+          "extracto": "Un experto de Northwestern Mutual comparte alternativas de inversión fuera del sector tecnológico dominante y detalla cómo asignar una suma específica de capital. Esta estrategia ofrece una perspectiva diversificada para nuevos inversionistas.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -30447,7 +30515,7 @@
         },
         {
           "titular": "Want $500 a Month From VOO? Here's the Math",
-          "extracto": "",
+          "extracto": "Los cálculos indican que se requiere una inversión sustancial en este fondo económico, aunque sus dividendos muestran una tendencia al alza constante. Esto puede resultar atractivo para quienes buscan ingresos pasivos recurrentes.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -30456,7 +30524,7 @@
         },
         {
           "titular": "Why Selling SPY For VOO Rarely Pays Off",
-          "extracto": "Aunque un fondo indexado puede tener costos ligeramente menores que otro, realizar el cambio en cuentas sujetas a impuestos puede generar pérdidas mayores que el ahorro obtenido. Por ello, los inversores a largo plazo suelen beneficiarse más al mantener sus posiciones actuales en lugar de cambiarse por una ventaja mínima.",
+          "extracto": "Aunque el fondo VOO ofrece comisiones ligeramente menores que SPY, cambiar una posición con ganancias importantes en una cuenta gravable genera impuestos inmediatos. Para la mayoría de los inversores a largo plazo, el costo fiscal supera la mínima ventaja en el rendimiento.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -30624,7 +30692,7 @@
               "valor": 138.17
             },
             {
-              "fecha": "2026-12-05T11:00:00",
+              "fecha": "2026-12-05T14:00:00",
               "valor": 138.17
             }
           ],
@@ -36673,7 +36741,7 @@
               "valor": 218.6
             },
             {
-              "fecha": "2026-12-05T11:00:00",
+              "fecha": "2026-12-05T14:00:00",
               "valor": 218.6
             }
           ],
@@ -42538,7 +42606,7 @@
               "valor": 109.46
             },
             {
-              "fecha": "2026-12-05T11:00:00",
+              "fecha": "2026-12-05T14:00:00",
               "valor": 109.46
             }
           ],
@@ -48023,7 +48091,7 @@
               "valor": 103.81
             },
             {
-              "fecha": "2026-12-05T11:00:00",
+              "fecha": "2026-12-05T14:00:00",
               "valor": 103.81
             }
           ],
@@ -53312,7 +53380,7 @@
               "valor": 87.44
             },
             {
-              "fecha": "2026-12-05T11:00:00",
+              "fecha": "2026-12-05T14:00:00",
               "valor": 87.44
             }
           ],
@@ -58961,7 +59029,7 @@
               "valor": 586.44
             },
             {
-              "fecha": "2026-12-05T11:00:00",
+              "fecha": "2026-12-05T14:00:00",
               "valor": 586.44
             }
           ],
@@ -64630,7 +64698,7 @@
               "valor": 421.63
             },
             {
-              "fecha": "2026-12-05T11:00:00",
+              "fecha": "2026-12-05T14:00:00",
               "valor": 421.63
             }
           ],
@@ -70279,7 +70347,7 @@
               "valor": 84.46
             },
             {
-              "fecha": "2026-12-05T11:00:00",
+              "fecha": "2026-12-05T14:00:00",
               "valor": 84.46
             }
           ],
@@ -75928,7 +75996,7 @@
               "valor": 285.39
             },
             {
-              "fecha": "2026-12-05T11:00:00",
+              "fecha": "2026-12-05T14:00:00",
               "valor": 285.39
             }
           ],
@@ -81261,7 +81329,7 @@
               "valor": 138.81
             },
             {
-              "fecha": "2026-12-05T11:00:00",
+              "fecha": "2026-12-05T14:00:00",
               "valor": 138.81
             }
           ],
@@ -86442,7 +86510,7 @@
               "valor": 625.7
             },
             {
-              "fecha": "2026-12-05T11:00:00",
+              "fecha": "2026-12-05T14:00:00",
               "valor": 625.7
             }
           ],
@@ -91663,7 +91731,7 @@
               "valor": 451.14
             },
             {
-              "fecha": "2026-12-05T11:00:00",
+              "fecha": "2026-12-05T14:00:00",
               "valor": 451.14
             }
           ],
@@ -97016,7 +97084,7 @@
               "valor": 58.51
             },
             {
-              "fecha": "2026-12-05T11:00:00",
+              "fecha": "2026-12-05T14:00:00",
               "valor": 58.51
             }
           ],
@@ -102565,7 +102633,7 @@
               "valor": 180.23
             },
             {
-              "fecha": "2026-12-05T11:00:00",
+              "fecha": "2026-12-05T14:00:00",
               "valor": 180.23
             }
           ],
@@ -107774,7 +107842,7 @@
               "valor": 97.52
             },
             {
-              "fecha": "2026-12-05T11:00:00",
+              "fecha": "2026-12-05T14:00:00",
               "valor": 97.52
             }
           ],
@@ -113960,7 +114028,7 @@
             "valor": 284.64
           },
           {
-            "fecha": "2026-12-05T11:00:00",
+            "fecha": "2026-12-05T14:00:00",
             "valor": 284.64
           }
         ],
