@@ -1,32 +1,24 @@
 {
-  "generado": "2026-12-14T05:43:24.827822+00:00",
+  "generado": "2026-12-14T08:16:36.461361+00:00",
   "errores": [
-    "Gemini no respondió: noticias agrupadas por palabras clave",
+    "France24: feed sin respuesta o vacío",
+    "Gemini no respondió: noticias sin resumen",
     "Fintual: sin saldo nuevo (Fintual /goals respondió 401), falla desde 2026-12-04"
   ],
   "bloques": {
     "mundo": [
       {
-        "titulo_neutral": "Cambios en las calificaciones bursatiles de Centuri Holdings y RH",
+        "titulo_neutral": "Bolsas europeas y expectativas sobre los bancos centrales",
         "resumen": "",
         "articulos": [
           {
-            "titular": "Centuri Holdings stock rating upgraded by UBS on 2027 earnings momentum",
+            "titular": "European shares edge off two-week lows as central bank ’super week’ looms",
             "extracto": "",
             "medio": "Investing.com",
             "grupo": "Investing.com",
             "lean": "centro",
-            "url": "https://www.investing.com/news/analyst-ratings/centuri-holdings-stock-rating-upgraded-by-ubs-on-2027-earnings-momentum-93CH-5084319",
-            "fecha": "2026-12-14T05:32:58+00:00"
-          },
-          {
-            "titular": "RH stock rating cut to Neutral by Guggenheim on weak results, rising debt",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/analyst-ratings/rh-stock-rating-cut-to-neutral-by-guggenheim-on-weak-results-rising-debt-93CH-5084318",
-            "fecha": "2026-12-14T05:32:56+00:00"
+            "url": "https://www.investing.com/news/stock-market-news/european-shares-edge-off-twoweek-lows-as-central-bank-super-week-looms-5084543",
+            "fecha": "2026-12-14T08:10:45+00:00"
           }
         ],
         "leans_presentes": [
@@ -38,93 +30,70 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Evolucion y debate sobre la inversion en inteligencia artificial",
-        "resumen": "Los mercados financieros globales enfrentan episodios de alta inestabilidad impulsados por caídas en bolsas tecnológicas y problemas en el sector inmobiliario estadounidense. Paralelamente, las negociaciones climáticas internacionales terminaron sin acuerdos concretos, mientras líderes políticos debaten sobre relaciones post-Brexit.",
+        "titulo_neutral": "Morgan Stanley mejora la calificacion bursatil de Slide Insurance",
+        "resumen": "",
         "articulos": [
           {
-            "titular": "Doubt abounds in Asia's once-hot AI trade as governments step in - Reuters",
+            "titular": "Slide Insurance stock rating upgraded by Morgan Stanley on growth outlook",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/analyst-ratings/slide-insurance-stock-rating-upgraded-by-morgan-stanley-on-growth-outlook-93CH-5084591",
+            "fecha": "2026-12-14T08:09:01+00:00"
+          },
+          {
+            "titular": "Slide Insurance stock rating upgraded by Morgan Stanley on growth outlook",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/analyst-ratings/slide-insurance-stock-rating-upgraded-by-morgan-stanley-on-growth-outlook-93CH-5084590",
+            "fecha": "2026-12-14T08:08:50+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Las acciones de Puma caen por advertencia de perdida operativa",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Puma shares sink 9% as it warns of wider 2026 operating loss on U.S. impairment",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/earnings/puma-shares-sink-9-as-it-warns-of-wider-2026-operating-loss-on-us-impairment-5084589",
+            "fecha": "2026-12-14T08:08:46+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Acuerdos comerciales de India bajo el mandato de Modi",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "India's trade push: major deals sealed under Modi - Reuters",
             "extracto": "",
             "medio": "Reuters",
             "grupo": "Reuters",
             "lean": "centro",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmxieUpyTEh1UzBKWk9DZnZRMjZlVUhQNTlrTnJiWWpNLWZubmZXeFdLV1gzNlVhQkJiNFMtUDQ0amMtZy1xT3pLT1o3NjVzNGtkaEpYNzF1UmtkU2VLTUdBY1FZMXBmQm1udDVQODhPa2szQ1RSNFludDNRYURtemFURDhZWnhFSGhzRWNSbmItZHhJOXk1cUtqMDBxaVJRa2Y2eTh1Tkx2VTA?oc=5",
-            "fecha": "2026-12-14T05:31:17+00:00"
-          },
-          {
-            "titular": "Investors flip the switch on the AI trade",
-            "extracto": "",
-            "medio": "Financial Times",
-            "grupo": "Financial Times",
-            "lean": "centro",
-            "url": "https://shows.acast.com/ftnewsbriefing/episodes/investors-flip-the-switch-on-the-ai-trade",
-            "fecha": "2026-11-23T05:00:00+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Reuters",
-          "Financial Times"
-        ],
-        "cobertura_unilateral": false
-      },
-      {
-        "titulo_neutral": "Cancelacion y retrasos de vuelos en IndiGo por interrupcion del servicio de Microsoft",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "India’s IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/stock-market-news/indias-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage-5084308",
-            "fecha": "2026-12-14T05:30:35+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Investing.com"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Cierre a la baja de la bolsa de Australia",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Australia stocks lower at close of trade; S&P/ASX 200 down 0.10%",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-010-5084309",
-            "fecha": "2026-12-14T05:30:03+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Investing.com"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Evolucion de los mercados bursatiles en Asia ante decisiones de tipos de interes y Nvidia",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Asia stocks rally into rate decisions, Nvidia test - Reuters",
-            "extracto": "",
-            "medio": "Reuters",
-            "grupo": "Reuters",
-            "lean": "centro",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5",
-            "fecha": "2026-12-14T04:45:20+00:00"
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZVA1clNuQzNFdFZVc3FDU1AzTUdEZ2RFbTM0bTN6ck1KQ2MzaUNaclBvYV9RS1puMDBSQkNITWxpaE9vdXJYQnlsQVg2ckR0emV4Y3F1U0FHWUcxejRVX3VsYUxnUWdhSGhsek9MRVhhNEJKVDUzWmdrc281bGlsMnNJRHcyV3hBUW05MHpRWG5BX1locXRfQWZ4TQ?oc=5",
+            "fecha": "2026-12-14T07:50:07+00:00"
           }
         ],
         "leans_presentes": [
@@ -136,39 +105,29 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Relaciones comerciales entre China y la Union Europea",
-        "resumen": "Altos representantes de la Unión Europea mantuvieron conversaciones con el mandatario chino para abordar asuntos comerciales bilaterales. Durante el encuentro, el líder del gigante asiático advirtió que las iniciativas comunitarias para diversificar socios comerciales no deben traducirse en el aislamiento de su nación.",
+        "titulo_neutral": "Protestas cerca del Banco Central de Libano",
+        "resumen": "",
         "articulos": [
           {
-            "titular": "China's Xi says EU's trade diversification push should not mean excluding China - Reuters",
+            "titular": "Pro-Hezbollah protesters block roads near Lebanon's Central Bank as rallies expand - Reuters",
             "extracto": "",
             "medio": "Reuters",
             "grupo": "Reuters",
             "lean": "centro",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5",
-            "fecha": "2026-12-14T04:25:02+00:00"
-          },
-          {
-            "titular": "EU leaders press Xi for ‘tangible and lasting’ trade results ahead of G20 summit",
-            "extracto": "",
-            "medio": "France24",
-            "grupo": "France24",
-            "lean": "centro",
-            "url": "https://www.france24.com/en/americas/20261214-eu-xi-trade-g20-summit",
-            "fecha": "2026-12-14T01:14:10+00:00"
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ2pyWG40WFlSODFkX01kM1J5VFFoUlA1SFozMjhoTXQxMVpuMGpaUUdFVjZ6WXVtOTYtYW1iZ09VZXNkeGhwejNHSUk4M2xFQzhfSTFhZEJqQ2x1aV9sRnVNczdCNlNkTUxpQU50V1M5aktXalc2dlpUY1dDYTl1ZUJoR3RrY2g0dEtFS0NrS2ZOZE5JeVNHZ1BOMWJCdzVjWFhZYlZSdDhYMEVtZmZmdHFLZ0YxZ05YVUZBSXF5aEhzcVRWWXpxU2FKdkI?oc=5",
+            "fecha": "2026-12-14T07:13:43+00:00"
           }
         ],
         "leans_presentes": [
           "centro"
         ],
         "grupos_presentes": [
-          "Reuters",
-          "France24"
+          "Reuters"
         ],
-        "cobertura_unilateral": false
+        "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Caida del precio del oro por temor a subidas de tipos de la Reserva Federal y datos de inflacion",
+        "titulo_neutral": "El oro baja por temores sobre las tasas de la Reserva Federal y datos de inflacion",
         "resumen": "",
         "articulos": [
           {
@@ -178,7 +137,7 @@
             "grupo": "Reuters",
             "lean": "centro",
             "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
-            "fecha": "2026-12-14T04:03:17+00:00"
+            "fecha": "2026-12-14T06:50:14+00:00"
           }
         ],
         "leans_presentes": [
@@ -190,7 +149,29 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Politica de tipos de interes e inflacion de la Reserva Federal y su impacto economico",
+        "titulo_neutral": "Vietnam anuncia acuerdos con Boeing y aprobacion de la Torre Trump",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Vietnam announces Boeing deals, approval of Trump Tower ahead of US trade agreement - Reuters",
+            "extracto": "",
+            "medio": "Reuters",
+            "grupo": "Reuters",
+            "lean": "centro",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLU5tbzlLc1ZaMVhQcVpETlY5QkcyUUttZ0doTFkwUm0wQXVSRUVlRElGYU9tMVRJME12RzVJai1SbW9pVUJjU0U2US1qaUVWcXlHM3U0VWpyWl8tOUc2dFRmZmR3ZzVxSC1Oc2RGX1Z5VlVRMV84MkxrX05fZmR1U0NwRTF3cnlvbWluRW9RQzlmZ3hCc0tZTDRwaW9IeWppcWVXLWpDcmVBWnQ2Mk9vekRmMmF0d2RfWEo1STRmMkZFZmRzbUZWLTBpbi1OZmhhMF9uTU5n?oc=5",
+            "fecha": "2026-12-14T06:05:02+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Reuters"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Declaraciones de la Reserva Federal sobre la inflacion",
         "resumen": "",
         "articulos": [
           {
@@ -201,15 +182,6 @@
             "lean": "centro-derecha",
             "url": "https://www.marketwatch.com/bulletins/redirect/go?g=a969390b-1844-4ac9-a703-3bd818cfcfde&mod=mw_rss_bulletins",
             "fecha": "2026-12-13T15:58:38+00:00"
-          },
-          {
-            "titular": "Indications that Fed interest-rate policy is already choking off economic growth",
-            "extracto": "",
-            "medio": "MarketWatch",
-            "grupo": "MarketWatch",
-            "lean": "centro-derecha",
-            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=81cd7fc8-e714-4d91-a2d6-95f00de92919&mod=mw_rss_bulletins",
-            "fecha": "2026-12-13T15:23:37+00:00"
           }
         ],
         "leans_presentes": [
@@ -223,8 +195,8 @@
     ],
     "chile": [
       {
-        "titulo_neutral": "Movilidad eléctrica en la región a octubre de 2026: líderes, repuntes y el lugar de Chile",
-        "resumen": "El mercado de vehículos eléctricos en Latinoamérica experimentó un avance sostenido al cierre de octubre de 2026. Diversos territorios rezagados mostraron repuntes significativos, destacando el liderazgo chileno en la incorporación de buses de cero emisiones pese a una adopción más lenta en automóviles particulares.",
+        "titulo_neutral": "Movilidad eléctrica en la región a octubre de 2026",
+        "resumen": "El sector de transporte impulsado por electricidad registra un avance sostenido en la región hacia finales de 2026. Diversos países muestran repuntes en adopción, destacando el liderazgo chileno en el uso de autobuses urbanos ecológicos a pesar de una menor penetración en vehículos particulares.",
         "articulos": [
           {
             "titular": "Movilidad eléctrica en la región a octubre de 2026: líderes, repuntes y el lugar de Chile",
@@ -245,8 +217,8 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Cadem: aprobación de Kast (22%) y del gabinete llega a su nivel más bajo a un año de la elección (Lea aquí la encuesta)",
-        "resumen": "La popularidad del mandatario José Antonio Kast registró una nueva baja en las encuestas de opinión pública, alcanzando su mínimo histórico reciente. Paralelamente, una amplia mayoría de los consultados manifestó su desacuerdo con la salida de Ivan Poduje, cuya gestión anterior recibió valoraciones divididas.",
+        "titulo_neutral": "Resultados de encuestas sobre la gestion y figuras politicas",
+        "resumen": "Las encuestas de opinión pública reflejan una baja continua en el respaldo ciudadano hacia el mandatario José Antonio Kast, alcanzando mínimos históricos recientes. Al mismo tiempo, una amplia mayoría de los consultados manifiesta desacuerdo con la salida de figuras específicas de la administración gubernamental.",
         "articulos": [
           {
             "titular": "Cadem: aprobación de Kast (22%) y del gabinete llega a su nivel más bajo a un año de la elección (Lea aquí la encuesta)",
@@ -286,8 +258,8 @@
         "cobertura_unilateral": false
       },
       {
-        "titulo_neutral": "Remodelan ex edificio Ladeco: la apuesta por devolverle el foco residencial al barrio Lastarria",
-        "resumen": "Un antiguo inmueble ubicado en el barrio Lastarria que funcionó como oficinas públicas y sede de una aerolínea será intervenido para su conversión habitacional. La iniciativa inmobiliaria contempla la habilitación de más de setenta nuevos departamentos en la zona céntrica.",
+        "titulo_neutral": "Remodelacion del ex edificio Ladeco en barrio Lastarria",
+        "resumen": "Un antiguo inmueble capitalino que albergó oficinas estatales y de aerolíneas comerciales será reconvertido en un complejo habitacional. La iniciativa inmobiliaria contempla la habilitación de decenas de departamentos en una tradicional zona urbana.",
         "articulos": [
           {
             "titular": "Remodelan ex edificio Ladeco: la apuesta por devolverle el foco residencial al barrio Lastarria",
@@ -308,7 +280,7 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "El método Piñera",
+        "titulo_neutral": "Publicacion sobre la trayectoria de Pinera",
         "resumen": "",
         "articulos": [
           {
@@ -330,7 +302,7 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Dónde se concentran los supermercados en Santiago y qué cadenas dominan el negocio",
+        "titulo_neutral": "Distribucion de supermercados en Santiago",
         "resumen": "",
         "articulos": [
           {
@@ -352,7 +324,7 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Quiénes están detrás de la empresa israelí que controla el controversial proyecto Sea Lion en las Malvinas",
+        "titulo_neutral": "Empresa israelí y proyecto Sea Lion en las Malvinas",
         "resumen": "",
         "articulos": [
           {
@@ -374,8 +346,8 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Metro anuncia cambios en Línea 5 y suspende temporalmente la ruta express de la Línea 4: revisa las estaciones y horarios afectados",
-        "resumen": "El sistema de transporte subterráneo de Santiago implementará modificaciones operativas en distintas estaciones para mejorar los tiempos de traslado. Entre los cambios se contemplan ajustes cromáticos en el servicio expreso de una línea y la suspensión temporal de esta modalidad en otra durante los horarios de mayor congestión.",
+        "titulo_neutral": "Modificaciones y suspensiones en servicios de Metro",
+        "resumen": "La empresa de transporte subterráneo implementará modificaciones operativas en distintas rutas de la red ferroviaria. Los cambios incluyen ajustes cromáticos en paradas específicas y la suspensión temporal de los servicios expresos durante los horarios de mayor afluencia de pasajeros.",
         "articulos": [
           {
             "titular": "Metro anuncia cambios en Línea 5 y suspende temporalmente la ruta express de la Línea 4: revisa las estaciones y horarios afectados",
@@ -396,8 +368,8 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Trump apunta a cerrar acuerdos con India y Vietnam y prolongar la tregua comercial con China en un tenso G20 en Miami",
-        "resumen": "Las negociaciones diplomáticas entre potencias globales enfrentan dificultades severas ante profundas divergencias económicas. Esta situación pone en riesgo la emisión de un comunicado oficial conjunto al término de la cumbre internacional, un hecho que no ocurría desde hace casi dos décadas.",
+        "titulo_neutral": "Declaraciones de Trump sobre acuerdos comerciales en el G20",
+        "resumen": "Las negociaciones diplomáticas entre potencias globales enfrentan trabas significativas que ponen en riesgo la aprobación de un comunicado conjunto al cierre de la cumbre. Los organizadores confían en destrabar los puntos de desencuentro mediante diálogos bilaterales de última hora.",
         "articulos": [
           {
             "titular": "Trump apunta a cerrar acuerdos con India y Vietnam y prolongar la tregua comercial con China en un tenso G20 en Miami",
@@ -420,34 +392,34 @@
     ],
     "actualidad": [
       {
-        "titular": "India's IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage - Reuters",
-        "medio": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5",
-        "fecha": "2026-12-14T05:18:08+00:00"
+        "titular": "Burnham will call out Putin if he joins G20 via video",
+        "medio": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+        "fecha": "2026-12-14T08:13:56+00:00"
       },
       {
-        "titular": "Death tolls rises after earthquake hits northwest China",
+        "titular": "‘Killing’ of students in farm marks another grim year for Indian Muslims",
         "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
-        "fecha": "2026-12-14T05:17:33+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss",
+        "fecha": "2026-12-14T07:45:38+00:00"
       },
       {
-        "titular": "What to expect from the Miami G20",
-        "medio": "Financial Times",
-        "url": "https://shows.acast.com/ftnewsbriefing/episodes/what-to-expect-from-the-miami-g20",
-        "fecha": "2026-12-14T05:00:00+00:00"
-      },
-      {
-        "titular": "Lagos carnival attempts world record for largest pet gathering in Africa - Reuters",
+        "titular": "Trump gathers world leaders in south Florida for G20 summit - Reuters",
         "medio": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1WU9UQnVOLWxhQllPaF9uQXh3bW9XSkZabmFCWGR1YXN4bVlzOC1PS3N0MXlJb0ZHakpTU1pBRjNfd3VJbFpZeFR0T1dGMzdrYXJsSmhkM2lMWXJxdDBBYkZiakotQVU?oc=5",
-        "fecha": "2026-12-14T04:52:17+00:00"
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
+        "fecha": "2026-12-14T07:43:41+00:00"
       },
       {
-        "titular": "Man United's relegation fears deepen after defeat at bottom club Palace - Reuters",
+        "titular": "Oil rebounds from 4-month lows on fear of more Houthi attacks - Reuters",
         "medio": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSGhIYjRldG5nRTZxQnNnb2pWbDZuUU9EekNodXlQTVRVUjBoZzV2cEh3TnRkeVZsbWNXV1paVjdjSV9uYXh0bGU1TmZUS1o3Z3RGYUpWWmxoMjhaN29VVDFqcWlLNmlmUWpqUEUxMkgyc09XMFBMOU5kSmdGT3h0WlpvUWlBSkxRdWUxYmpTY3h5WlhtZndRcU5ua0JLZWdoNVU3bmhTQ3g0SlhScWIxVlZ0QXNwd1pW?oc=5",
-        "fecha": "2026-12-14T04:52:13+00:00"
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+        "fecha": "2026-12-14T07:39:47+00:00"
+      },
+      {
+        "titular": "Mussolini, Lazio & the legacy of fascism",
+        "medio": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/game-theory/2026/12/14/mussolini-lazio-the-legacy-of-fascism?traffic_source=rss",
+        "fecha": "2026-12-14T07:33:45+00:00"
       }
     ]
   },
@@ -633,6 +605,10 @@
           },
           {
             "fecha": "2026-12-14T05:00:00",
+            "valor": 258.48
+          },
+          {
+            "fecha": "2026-12-14T08:00:00",
             "valor": 258.48
           }
         ],
@@ -5596,7 +5572,7 @@
       "noticias": [
         {
           "titular": "Johnson & Johnson reports strong remission rates in relapsed or refractory acute myeloid leukemia with bleximenib, an investigational menin inhibitor",
-          "extracto": "Johnson & Johnson reporto resultados positivos en un analisis intermedio de la fase 2 de su estudio con bleximenib para tratar tipos especificos de leucemia mieloide aguda. El farmaco oral alcanzo su objetivo principal de eficacia en pacientes previamente tratados.",
+          "extracto": "Johnson & Johnson reportó resultados positivos en un análisis intermedio del estudio de fase 2 cAMeLot-1 sobre el bleximenib. Este inhibidor oral demostró eficacia en pacientes con leucemia mieloide aguda recidivante o refractaria.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5614,7 +5590,7 @@
         },
         {
           "titular": "Johnson & Johnson announces IMAAVY (nipocalimab-aahu) achieved and maintained hemoglobin improvements with a 60% steroid reduction through nearly one year in warm autoimmune hemolytic anemia",
-          "extracto": "Nuevos datos de un estudio abierto sobre IMAAVY de Johnson & Johnson revelaron que el tratamiento continuo mantiene mejoras en los niveles de hemoglobina y fatiga durante casi un año. Esto permitio que los pacientes redujeran significativamente su consumo de corticosteroides.",
+          "extracto": "Nuevos datos del estudio ENERGY revelaron que el tratamiento prolongado con nipocalimab-aahu mantiene mejoras clínicas en pacientes con anemia hemolítica autoimmune caliente. Esto permite además reducir significativamente el consumo de corticosteroides.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5623,7 +5599,7 @@
         },
         {
           "titular": "Should FDA Cancer Drug Approvals Require Action From Johnson & Johnson (JNJ) Investors?",
-          "extracto": "Johnson & Johnson anuncio multiples avances en su cartera medica, incluyendo aprobaciones regulatorias de la FDA y resultados clinicos favorables en oncologia y tecnologia medica. Estos hitos reflejan el progreso simultaneo de la compania en medicamentos y dispositivos.",
+          "extracto": "Johnson & Johnson anunció avances significativos en su cartera de oncología y hematología, que incluyen aprobaciones regulatorias de la FDA y datos favorables en ensayos clínicos. Estos progresos abarcan tratamientos para el mieloma múltiple, así como innovaciones en dispositivos médicos.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -6268,6 +6244,10 @@
           },
           {
             "fecha": "2026-12-14T05:00:00",
+            "valor": 94.18
+          },
+          {
+            "fecha": "2026-12-14T08:00:00",
             "valor": 94.18
           }
         ],
@@ -11231,7 +11211,7 @@
       "noticias": [
         {
           "titular": "Better Dividend Stock: Coca-Cola vs. Lowe’s",
-          "extracto": "",
+          "extracto": "Coca-Cola ofrece un rendimiento de dividendo del 2.3% mientras que Lowe's presenta cifras similares, destacando en el mercado actual.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -11240,7 +11220,7 @@
         },
         {
           "titular": "If I Could Only Buy 1 Dividend Stock With $1,000 Before the End of the Year, This Would Be It",
-          "extracto": "Un conocido fabricante de bebidas se presenta como la opción ideal para invertir mil dólares en acciones con dividendos antes de que termine el año.",
+          "extracto": "Un análisis financiero recomienda a este conocido fabricante de bebidas como la opción ideal para invertir mil dólares en acciones de dividendo antes de concluir el año.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -11249,7 +11229,7 @@
         },
         {
           "titular": "Warren Buffett Paid $1.3 Billion for His Coca-Cola Shares. They Now Pay Berkshire About $848 Million a Year in Dividends",
-          "extracto": "La inversión histórica de Berkshire en una gran compañía de bebidas demuestra cómo una compra pasada puede generar ingresos masivos a largo plazo, ofreciendo lecciones valiosas para los inversores actuales.",
+          "extracto": "La inversión histórica de Berkshire Hathaway en la compañía de bebidas demuestra cómo las apuestas a largo plazo generan ingresos masivos por dividendos con el tiempo.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -11258,7 +11238,7 @@
         },
         {
           "titular": "Coca-Cola or CVS: Only One Gets My Dividend Dollars for the Next 10 Years",
-          "extracto": "",
+          "extracto": "Las acciones de la compañía de bebidas ofrecen un rendimiento del 2.3%, comparadas con el 3% que otorga CVS Health en el mercado actual.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -11267,7 +11247,7 @@
         },
         {
           "titular": "Coca-Cola Stock Hit an All-Time High in November. Is It Too Late to Buy?",
-          "extracto": "La principal empresa de refrescos destaca como una alternativa de inversión sólida y atractiva frente a la actual inestabilidad de los mercados financieros.",
+          "extracto": "La multinacional de bebidas se posiciona como una alternativa de inversión sólida y atractiva para proteger capital en un entorno económico volátil.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -12027,6 +12007,10 @@
           },
           {
             "fecha": "2026-12-14T05:00:00",
+            "valor": 133.75
+          },
+          {
+            "fecha": "2026-12-14T08:00:00",
             "valor": 133.75
           }
         ],
@@ -17694,7 +17678,7 @@
       "noticias": [
         {
           "titular": "Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyond)",
-          "extracto": "Durante el tercer trimestre, Thiel Macro convirtió un fondo de semiconductores en su activo principal. Esta decisión destaca el creciente enfoque financiero en la industria de chips.",
+          "extracto": "Durante el tercer trimestre, Thiel Macro convirtió a un fondo enfocado en semiconductores en su principal inversión. Este movimiento destaca el creciente interés financiero en el sector tecnológico actual.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -17703,7 +17687,7 @@
         },
         {
           "titular": "Should You Buy the iShares Semiconductor ETF After Its 38% Crash? The Answer Might Surprise You.",
-          "extracto": "Varias acciones de semiconductores que habían impulsado el auge de la inteligencia artificial están sufriendo fuertes caídas. Esto genera preocupación sobre la estabilidad del sector tecnológico actual.",
+          "extracto": "Varias acciones de semiconductores que habían impulsado el auge de la inteligencia artificial están sufriendo caídas significativas. Esta tendencia genera preocupación sobre la estabilidad económica del sector tecnológico.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -17721,7 +17705,7 @@
         },
         {
           "titular": "Asian Stocks Climb While US Futures Slide After Fed Hike: Will Chip Rally Hold?",
-          "extracto": "Las bolsas asiáticas experimentaron ganancias este jueves impulsadas por la recuperación de los fabricantes de chips, mientras que los futuros en Estados Unidos registraron descensos. Esta divergencia refleja diferentes dinámicas regionales en los mercados financieros.",
+          "extracto": "Los mercados bursátiles asiáticos experimentaron un repunte el jueves gracias a la recuperación de las empresas de chips, mientras que los futuros en Estados Unidos registraron descensos. Este contraste refleja las diferentes dinámicas actuales entre ambas regiones económicas.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -17730,7 +17714,7 @@
         },
         {
           "titular": "Largest semiconductor ETFs by market cap",
-          "extracto": "El mercado de fondos especializados en semiconductores está dominado principalmente por dos opciones principales, siendo el fondo de VanEck significativamente más grande que su competidor de iShares. Estos vehículos de inversión superan a otros fondos tecnológicos más amplios en cuanto a exposición exclusiva al sector de chips.",
+          "extracto": "Dos fondos principales dominan el mercado de inversión exclusiva en semiconductores, superando ampliamente a otras opciones tecnológicas temáticas. El fondo de VanEck lidera el sector con una capitalización notablemente superior a la de su principal competidor, iShares.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -17746,10 +17730,6 @@
       "var_dia_pct": 2.7281,
       "serie_precio": {
         "1M": [
-          {
-            "fecha": "2026-11-14T06:00:00",
-            "valor": 227.82
-          },
           {
             "fecha": "2026-11-14T14:00:00",
             "valor": 227.82
@@ -18280,6 +18260,10 @@
           },
           {
             "fecha": "2026-12-14T05:00:00",
+            "valor": 231.96
+          },
+          {
+            "fecha": "2026-12-14T08:00:00",
             "valor": 231.96
           }
         ],
@@ -23855,7 +23839,7 @@
       "noticias": [
         {
           "titular": "Reed Hastings: Netflix Loses to Fortnite “More Than HBO.” GTA VI Just Raised the Stakes",
-          "extracto": "Take-Two Interactive proyecta alcanzar hasta 3.5 mil millones de dólares en reservas netas durante el trimestre del lanzamiento de Grand Theft Auto VI. Esta cifra duplicaría con creces los resultados anteriores de la compañía.",
+          "extracto": "Take-Two Interactive anticipates achieving up to $3.5 billion in net bookings during the period when Grand Theft Auto VI debuts, representing more than double its usual figures. This projected milestone underscores the massive commercial impact expected from the release of the highly anticipated video game.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -23864,7 +23848,7 @@
         },
         {
           "titular": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
-          "extracto": "Los precios de los dispositivos electrónicos han experimentado un incremento durante esta temporada de compras navideñas debido a la integración de inteligencia artificial.",
+          "extracto": "Consumer electronics have become more expensive during the current holiday shopping period due to the integration of artificial intelligence technologies. This trend reflects how hardware manufacturers are passing the costs of advanced computing features directly to holiday shoppers.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -23873,7 +23857,7 @@
         },
         {
           "titular": "Take Two Interactive Software (TTWO) Following GTA VI Buzz, Is It Fully Priced?",
-          "extracto": "El lanzamiento inminente de Grand Theft Auto VI ha generado un escrutinio financiero sobre Take-Two Interactive, provocando una caída bursátil del 6.1% en un solo día debido a dudas sobre su alta valoración previa. A pesar de este retroceso reciente, el rendimiento trimestral de la empresa se mantiene en terreno positivo.",
+          "extracto": "Take-Two Interactive experienced a 6.1% drop in its share price on December 10 as investor enthusiasm for Grand Theft Auto VI clashed with concerns over high market valuations. Despite this recent single-day decline, the company maintains a positive 90-day return supported by strong long-term expectations.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -23882,7 +23866,7 @@
         },
         {
           "titular": "Market Jitters Ahead of GTA VI Release Pressured  Take-Two Interactive Software (TTWO) in Q3",
-          "extracto": "Gamco Investors publicó su carta de inversores correspondiente al tercer trimestre de 2026, revelando que el Fondo de Crecimiento de Dividendos Gabelli obtuvo un rendimiento del 1.6%. Este resultado quedó ligeramente por debajo del índice S&P 500 y del índice Russell 1000 Value durante el mismo periodo.",
+          "extracto": "Gamco Investors published its third-quarter 2026 investor letter detailing the performance of the Gabelli Dividend Growth Fund, which rose by 1.6%. The fund lagged behind major benchmarks like the S&P 500 and the Russell 1000 Value Index amid shifting market conditions.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -24388,10 +24372,6 @@
       "var_dia_pct": 0.2629,
       "serie_precio": {
         "1M": [
-          {
-            "fecha": "2026-11-14T06:00:00",
-            "valor": 693.38
-          },
           {
             "fecha": "2026-11-14T14:00:00",
             "valor": 693.38
@@ -24906,6 +24886,10 @@
           },
           {
             "fecha": "2026-12-14T05:00:00",
+            "valor": 648.43
+          },
+          {
+            "fecha": "2026-12-14T08:00:00",
             "valor": 648.43
           }
         ],
@@ -30981,7 +30965,7 @@
       "noticias": [
         {
           "titular": "I've Been Investing for 25 Years. These 3 Rules Have Never Let Me Down.",
-          "extracto": "Controlar la propia psicologia es fundamental para alcanzar el exito financiero a largo plazo como inversionista. Este factor determinante ayuda a mantener la estabilidad emocional durante las fluctuaciones del mercado.",
+          "extracto": "El control emocional es un factor fundamental para alcanzar el éxito financiero a largo plazo dentro de la actividad inversora. Comprender esta disciplina psicológica ayuda a gestionar mejor los riesgos del mercado.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -30990,7 +30974,7 @@
         },
         {
           "titular": "The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.",
-          "extracto": "Las bolsas de valores Nasdaq y NYSE Arca implementaron un horario extendido de veintitrés horas diarias, cinco dias a la semana. Esta medida transforma la accesibilidad operativa para los participantes del mercado financiero.",
+          "extracto": "Las bolsas de valores de Nasdaq y NYSE Arca han implementado un horario operativo extendido que abarca veintitrés horas diarias durante cinco días a la semana. Esta medida busca ofrecer mayor flexibilidad a los participantes de los mercados financieros.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -30999,7 +30983,7 @@
         },
         {
           "titular": "If I Had Only $300 per Month to Invest in ETFs, This Is the Portfolio I'd Build",
-          "extracto": "Destinar aportes mensuales pequeños hacia un fondo indexado economico representa una estrategia accesible para acumular riqueza. Dicho metodo simplifica la planeacion financiera para cualquier inversionista principiante.",
+          "extracto": "Invertir de forma periódica pequeñas cantidades en un fondo indexado de bajo coste representa una estrategia accesible para acumular capital. Este enfoque simplificado es una de las opciones más recomendadas para la creación de riqueza personal.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -31008,7 +30992,7 @@
         },
         {
           "titular": "Can You Retire a Millionaire With Only S&P 500 Index Funds? Here's the Math.",
-          "extracto": "Alcanzar un fondo de retiro millonario no requiere seleccionar acciones individuales de forma compleja. La clave radica en mantener la constancia y permitir que el tiempo actue a favor del capital invertido.",
+          "extracto": "Alcanzar un fondo de jubilación considerable no depende de seleccionar acciones individuales de forma acertada. La clave radica en mantener la constancia en el ahorro y permitir que el factor temporal actúe a favor del inversor.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -31017,7 +31001,7 @@
         },
         {
           "titular": "The Walton Family’s Walton Investment Team Reported a $6.5 Billion 13F Portfolio Across Just 23 Positions, Up 4.6% From the Prior Quarter",
-          "extracto": "Los registros financieros de la familia Walton muestran una estrategia de inversion sorprendentemente accesible para cualquier ahorrador comun. Sus movimientos demuestran un enfoque prudente y replicable en los mercados publicos.",
+          "extracto": "Los registros financieros de la familia Walton revelan una estrategia de inversión sorprendentemente accesible para cualquier ahorrador promedio, a pesar de gestionar fortunas masivas. Su cartera destaca por replicar métodos sencillos en lugar de buscar apuestas especulativas complejas.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -31076,10 +31060,6 @@
         },
         "serie_precio": {
           "1M": [
-            {
-              "fecha": "2026-11-14T06:00:00",
-              "valor": 523.88
-            },
             {
               "fecha": "2026-11-14T14:00:00",
               "valor": 523.88
@@ -31477,7 +31457,7 @@
               "valor": 439.91
             },
             {
-              "fecha": "2026-12-14T05:00:00",
+              "fecha": "2026-12-14T08:00:00",
               "valor": 439.91
             }
           ],
@@ -37638,7 +37618,7 @@
               "valor": 133.97
             },
             {
-              "fecha": "2026-12-14T05:00:00",
+              "fecha": "2026-12-14T08:00:00",
               "valor": 133.97
             }
           ],
@@ -43143,10 +43123,6 @@
         "serie_precio": {
           "1M": [
             {
-              "fecha": "2026-11-14T06:00:00",
-              "valor": 243.08
-            },
-            {
               "fecha": "2026-11-14T14:00:00",
               "valor": 243.08
             },
@@ -43555,7 +43531,7 @@
               "valor": 207.89
             },
             {
-              "fecha": "2026-12-14T05:00:00",
+              "fecha": "2026-12-14T08:00:00",
               "valor": 207.89
             }
           ],
@@ -49484,7 +49460,7 @@
               "valor": 117.58
             },
             {
-              "fecha": "2026-12-14T05:00:00",
+              "fecha": "2026-12-14T08:00:00",
               "valor": 117.58
             }
           ],
@@ -55053,7 +55029,7 @@
               "valor": 104.1
             },
             {
-              "fecha": "2026-12-14T05:00:00",
+              "fecha": "2026-12-14T08:00:00",
               "valor": 104.1
             }
           ],
@@ -60310,7 +60286,7 @@
               "valor": 275.85
             },
             {
-              "fecha": "2026-12-14T05:00:00",
+              "fecha": "2026-12-14T08:00:00",
               "valor": 275.85
             }
           ],
@@ -65447,7 +65423,7 @@
               "valor": 80.04
             },
             {
-              "fecha": "2026-12-14T05:00:00",
+              "fecha": "2026-12-14T08:00:00",
               "valor": 80.04
             }
           ],
@@ -71160,7 +71136,7 @@
               "valor": 530
             },
             {
-              "fecha": "2026-12-14T05:00:00",
+              "fecha": "2026-12-14T08:00:00",
               "valor": 530
             }
           ],
@@ -76893,7 +76869,7 @@
               "valor": 402.67
             },
             {
-              "fecha": "2026-12-14T05:00:00",
+              "fecha": "2026-12-14T08:00:00",
               "valor": 402.67
             }
           ],
@@ -82606,7 +82582,7 @@
               "valor": 75.55
             },
             {
-              "fecha": "2026-12-14T05:00:00",
+              "fecha": "2026-12-14T08:00:00",
               "valor": 75.55
             }
           ],
@@ -88319,7 +88295,7 @@
               "valor": 268.85
             },
             {
-              "fecha": "2026-12-14T05:00:00",
+              "fecha": "2026-12-14T08:00:00",
               "valor": 268.85
             }
           ],
@@ -93736,7 +93712,7 @@
               "valor": 127.53
             },
             {
-              "fecha": "2026-12-14T05:00:00",
+              "fecha": "2026-12-14T08:00:00",
               "valor": 127.53
             }
           ],
@@ -99009,7 +98985,7 @@
               "valor": 420.28
             },
             {
-              "fecha": "2026-12-14T05:00:00",
+              "fecha": "2026-12-14T08:00:00",
               "valor": 420.28
             }
           ],
@@ -104426,7 +104402,7 @@
               "valor": 54.65
             },
             {
-              "fecha": "2026-12-14T05:00:00",
+              "fecha": "2026-12-14T08:00:00",
               "valor": 54.65
             }
           ],
@@ -110059,7 +110035,7 @@
               "valor": 164.55
             },
             {
-              "fecha": "2026-12-14T05:00:00",
+              "fecha": "2026-12-14T08:00:00",
               "valor": 164.55
             }
           ],
@@ -115332,7 +115308,7 @@
               "valor": 97.18
             },
             {
-              "fecha": "2026-12-14T05:00:00",
+              "fecha": "2026-12-14T08:00:00",
               "valor": 97.18
             }
           ],
@@ -120985,10 +120961,6 @@
       "serie_precio": {
         "1M": [
           {
-            "fecha": "2026-11-14T06:00:00",
-            "valor": 271.97
-          },
-          {
             "fecha": "2026-11-14T14:00:00",
             "valor": 271.97
           },
@@ -121381,7 +121353,7 @@
             "valor": 283.78
           },
           {
-            "fecha": "2026-12-14T05:00:00",
+            "fecha": "2026-12-14T08:00:00",
             "valor": 283.78
           }
         ],
