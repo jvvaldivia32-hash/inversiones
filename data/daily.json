@@ -1,24 +1,25 @@
 {
-  "generado": "2026-12-16T01:33:47.420491+00:00",
+  "generado": "2026-12-16T09:52:26.838184+00:00",
   "errores": [
     "Gemini no respondió: noticias sin resumen",
+    "Gemini no respondió: noticias agrupadas por palabras clave",
     "Banco Central: sin dato nuevo de ipsa (se muestra el anterior)",
     "Fintual: sin saldo nuevo (Fintual /goals respondió 401), falla desde 2026-12-04"
   ],
   "bloques": {
     "mundo": [
       {
-        "titulo_neutral": "Actividad manufacturera de Japon en diciembre",
+        "titulo_neutral": "Iniciacion de cobertura de WEX por Rothschild Redburn",
         "resumen": "",
         "articulos": [
           {
-            "titular": "Japan’s manufacturing activity accelerates in December, PMI data shows",
+            "titular": "WEX stock initiated at Neutral by Rothschild Redburn on fleet margin concerns",
             "extracto": "",
             "medio": "Investing.com",
             "grupo": "Investing.com",
             "lean": "centro",
-            "url": "https://www.investing.com/news/economic-indicators/japans-manufacturing-activity-accelerates-in-december-pmi-data-shows-5088695",
-            "fecha": "2026-12-16T01:22:39+00:00"
+            "url": "https://www.investing.com/news/analyst-ratings/wex-stock-initiated-at-neutral-by-rothschild-redburn-on-fleet-margin-concerns-93CH-5089333",
+            "fecha": "2026-12-16T09:45:03+00:00"
           }
         ],
         "leans_presentes": [
@@ -30,49 +31,17 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Relaciones comerciales entre Canada, Brasil y Mexico despues del G20",
+        "titulo_neutral": "Reiniciacion de cobertura de Skydance por Goldman Sachs",
         "resumen": "",
         "articulos": [
           {
-            "titular": "Canada, Brazil, Mexico to deepen trade ties after G20 talks",
+            "titular": "Skydance stock reinstated at Neutral by Goldman Sachs with $7.50 target",
             "extracto": "",
             "medio": "Investing.com",
             "grupo": "Investing.com",
             "lean": "centro",
-            "url": "https://www.investing.com/news/economy-news/brazil-canada-mexico-agree-to-deepen-cooperation-after-g20-talks-5088010",
-            "fecha": "2026-12-16T01:18:17+00:00"
-          },
-          {
-            "titular": "Canada, Brazil, Mexico to deepen trade ties after G20 talks - Reuters",
-            "extracto": "",
-            "medio": "Reuters",
-            "grupo": "Reuters",
-            "lean": "centro",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXFQaHBWYXpkVUpJLVdGZHFXc2w0VFRYV1hrMWtiSHJ6ak53YW5oSWwzejJWNHY0MHdmc0dnUURmS1JJY05mSk5BVTZWN19qNVJEc3dyVms4Z3o5ZnA4OE9RaEk5Nnl6ZE1lMjIyUFRnMUxNSUJIbWlIQmlsZnREZHBNWW9HR0FXLWo2WlFzQVRrQml4ZjJmTWd4aEJ3NEVka2JqVW1sajhkemduR05Odnp3?oc=5",
-            "fecha": "2026-12-15T23:58:39+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Investing.com",
-          "Reuters"
-        ],
-        "cobertura_unilateral": false
-      },
-      {
-        "titulo_neutral": "Venta de acciones de C3.ai por parte de su director ejecutivo",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "C3.ai CEO Thomas Siebel sells $2.6 million in company stock",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/insider-trading-news/c3ai-ceo-thomas-siebel-sells-26-million-in-company-stock-93CH-5088693",
-            "fecha": "2026-12-16T01:16:05+00:00"
+            "url": "https://www.investing.com/news/analyst-ratings/skydance-stock-reinstated-at-neutral-by-goldman-sachs-with-750-target-93CH-5089332",
+            "fecha": "2026-12-16T09:45:02+00:00"
           }
         ],
         "leans_presentes": [
@@ -84,109 +53,61 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Comportamiento de la bolsa de valores de Estados Unidos",
+        "titulo_neutral": "Baird rebaja la calificacion de Nebius Group",
         "resumen": "",
         "articulos": [
           {
-            "titular": "U.S. stock futures fall as rate hike fears, tech losses batter Wall St",
+            "titular": "Baird downgrades Nebius Group stock rating to Neutral on data center risks",
             "extracto": "",
             "medio": "Investing.com",
             "grupo": "Investing.com",
             "lean": "centro",
-            "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-as-rate-hike-fears-tech-losses-batter-wall-st-5088692",
-            "fecha": "2026-12-16T01:15:53+00:00"
-          },
-          {
-            "titular": "Oracle jumps but US stocks close down as energy shares weigh - Reuters",
-            "extracto": "",
-            "medio": "Reuters",
-            "grupo": "Reuters",
-            "lean": "centro",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5",
-            "fecha": "2026-12-16T00:00:49+00:00"
-          },
-          {
-            "titular": "Stocks fall with energy shares, US Treasury yields dip - Reuters",
-            "extracto": "",
-            "medio": "Reuters",
-            "grupo": "Reuters",
-            "lean": "centro",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
-            "fecha": "2026-12-15T23:55:11+00:00"
-          },
-          {
-            "titular": "Dow, Nasdaq turn negative for 2026 as sellers seize control of the stock market",
-            "extracto": "",
-            "medio": "MarketWatch",
-            "grupo": "MarketWatch",
-            "lean": "centro-derecha",
-            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=63d7f6ca-b8f3-4958-9ef9-6a11b12d9618&mod=mw_rss_bulletins",
-            "fecha": "2026-12-15T21:28:38+00:00"
-          },
-          {
-            "titular": "Dow ends nearly 800 points down, erases 2026 gains as U.S. stocks keep sliding",
-            "extracto": "",
-            "medio": "MarketWatch",
-            "grupo": "MarketWatch",
-            "lean": "centro-derecha",
-            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=0b96a2c1-ce6b-491d-83df-c031be9262f3&mod=mw_rss_bulletins",
-            "fecha": "2026-12-15T21:02:56+00:00"
+            "url": "https://www.investing.com/news/analyst-ratings/baird-downgrades-nebius-group-stock-rating-to-neutral-on-data-center-risks-93CH-5089331",
+            "fecha": "2026-12-16T09:44:54+00:00"
           }
         ],
         "leans_presentes": [
-          "centro",
-          "centro-derecha"
+          "centro"
         ],
         "grupos_presentes": [
-          "Investing.com",
-          "Reuters",
-          "MarketWatch"
-        ],
-        "cobertura_unilateral": false
-      },
-      {
-        "titulo_neutral": "Analisis tecnico de las acciones de Nvidia y Nasdaq",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Nasdaq-100 forms a ‘death cross’ — the latest worrying sign for tech stocks",
-            "extracto": "",
-            "medio": "MarketWatch",
-            "grupo": "MarketWatch",
-            "lean": "centro-derecha",
-            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=fba14b4c-66db-4a08-bc94-cecdfb4b1e2c&mod=mw_rss_bulletins",
-            "fecha": "2026-12-15T23:54:13+00:00"
-          },
-          {
-            "titular": "Nvidia’s stock has officially shed half its value in less than 50 trading days",
-            "extracto": "",
-            "medio": "MarketWatch",
-            "grupo": "MarketWatch",
-            "lean": "centro-derecha",
-            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=a0e246ec-78dc-4455-a0a6-3f9a6c829848&mod=mw_rss_bulletins",
-            "fecha": "2026-12-15T22:22:09+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro-derecha"
-        ],
-        "grupos_presentes": [
-          "MarketWatch"
+          "Investing.com"
         ],
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Testimonio de un soldado estadounidense sobre apuestas en Polymarket",
+        "titulo_neutral": "Goldman Sachs reinicia cobertura de FOX Corp",
         "resumen": "",
         "articulos": [
           {
-            "titular": "US soldier testifies Polymarket wagers on Maduro's ouster were bets on his own life - Reuters",
+            "titular": "FOX Corp. stock reinstated with Buy at Goldman Sachs on Roku deal",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/analyst-ratings/fox-corp-stock-reinstated-with-buy-at-goldman-sachs-on-roku-deal-93CH-5089329",
+            "fecha": "2026-12-16T09:44:53+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Fluctuaciones del dolar y la corona sueca",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides - Reuters",
             "extracto": "",
             "medio": "Reuters",
             "grupo": "Reuters",
             "lean": "centro",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdFBUZlhWU2xOa21oLU04eFRUbklYVWZ0TjNyRW53SEdDY1R2bmgwTmNZakk5Q3dNZHJpM2FhdEktMVU5LWRSTHZRdFlrR1p5aHYxUEtiS2htT19ZN00zbGxtOGNWdWFHUzZxazQybF95ajlWUnZieHFtTmFlLVdib1RUaWVBbEVxUDFBcDJveHlDcERVMzdwa1NId3RDMGFhbWpoY2hlM3V3R2ltaTUxYm9kVmZDVldJbTdZNkpxUzdzRnJ1SUdXOA?oc=5",
-            "fecha": "2026-12-15T22:41:20+00:00"
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5",
+            "fecha": "2026-12-16T09:37:05+00:00"
           }
         ],
         "leans_presentes": [
@@ -198,97 +119,97 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Corredor comercial TRIPP ampliado en el G20",
+        "titulo_neutral": "Movimientos en los mercados bursatiles globales",
         "resumen": "",
         "articulos": [
           {
-            "titular": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
+            "titular": "World stocks wobble as Santa rally hopes fade - Reuters",
             "extracto": "",
-            "medio": "Al Jazeera",
-            "grupo": "Al Jazeera",
-            "lean": "sin-clasificar",
-            "url": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
-            "fecha": "2026-12-15T22:40:47+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "sin-clasificar"
-        ],
-        "grupos_presentes": [
-          "Al Jazeera"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Inversiones en el sector de inteligencia artificial",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Investors flip the switch on the AI trade",
-            "extracto": "",
-            "medio": "Financial Times",
-            "grupo": "Financial Times",
+            "medio": "Reuters",
+            "grupo": "Reuters",
             "lean": "centro",
-            "url": "https://shows.acast.com/ftnewsbriefing/episodes/investors-flip-the-switch-on-the-ai-trade",
-            "fecha": "2026-11-23T05:00:00+00:00"
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
+            "fecha": "2026-12-16T09:25:52+00:00"
           }
         ],
         "leans_presentes": [
           "centro"
         ],
         "grupos_presentes": [
-          "Financial Times"
+          "Reuters"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Relaciones comerciales entre China y Estados Unidos",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "China enters 2027 with upper hand as US trade tensions rumble on - Reuters",
+            "extracto": "",
+            "medio": "Reuters",
+            "grupo": "Reuters",
+            "lean": "centro",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHdFVG9ram1mLVBaOVQ2b1RBd2g4YkRLSFR6VzhNMklHU1gzSXBneVl3Q19jWS1ISUFnSXNfTzFqWG1iME9yS0h4WDBYZUVLYVhIbHFzTmhrei0xX0VSWjdVV1M4NHNNcy1EUVM1a0FTUm8tSDBKZWExSGdmU3B4M3NUM3FsQkJjRVNQME56NzVUc0JsZUp4QlMzbGNHd1dVV3ZZYy11NXFFdw?oc=5",
+            "fecha": "2026-12-16T09:24:23+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Reuters"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Inflacion en el Reino Unido",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "UK inflation sticks at 3.6% ahead of expected BoE rate hike - Reuters",
+            "extracto": "",
+            "medio": "Reuters",
+            "grupo": "Reuters",
+            "lean": "centro",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMkRyS0FtSHkzcXF0d2JmR0tjbi1NU1JpUTVZMUJnQzZvX0VWNlBNMkstcmFrRTlFd1V5U1lWSEpUalFpQWV6elBxbWtYX1lha3gxaEFDUWtFSElaQ3NRSGhFb2xDdFNNN2l1a25Vdmc5VzNvNkI5Um1kaktkcEY2Z05SLUZCbloxbWp6YU1ZREY0dw?oc=5",
+            "fecha": "2026-12-16T08:43:16+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Reuters"
         ],
         "cobertura_unilateral": true
       }
     ],
     "chile": [
       {
-        "titulo_neutral": "Nacidos fuera de plazo",
+        "titulo_neutral": "Seremi de Vivienda rechaza reclamación de Clínica Alemana y deja en jaque proyecto de salud mental en Lo Barnechea",
         "resumen": "",
         "articulos": [
           {
-            "titular": "Nacidos fuera de plazo",
+            "titular": "Seremi de Vivienda rechaza reclamación de Clínica Alemana y deja en jaque proyecto de salud mental en Lo Barnechea",
             "extracto": "",
-            "medio": "CIPER",
-            "grupo": "sin fines de lucro",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
             "lean": "no aplica",
-            "url": "https://www.ciperchile.cl/2026/12/15/nacidos-fuera-de-plazo/?utm_source=rss&utm_medium=rss&utm_campaign=nacidos-fuera-de-plazo",
-            "fecha": "2026-12-16T01:25:24+00:00"
+            "url": "http://www.df.cl/empresas/salud/seremi-de-vivienda-rechaza-reclamacion-de-clinica-alemana-y-deja-en-jaque",
+            "fecha": "2026-12-16T09:48:39+00:00"
           }
         ],
         "leans_presentes": [
           "no aplica"
         ],
         "grupos_presentes": [
-          "sin fines de lucro"
+          "Claro"
         ],
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Anulacion de decreto del Parque Nacional Desierto Florido",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "“No se puso en conocimiento a las concesiones mineras”: Los motivos del Tribunal Ambiental para anular decreto que crea el Parque Nacional Desierto Florido",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/15/no-se-puso-en-conocimiento-a-las-concesiones-mineras-los-motivos-del-tribunal-ambiental-para-anular-decreto-que-crea-el-parque-nacional-desierto-florido/",
-            "fecha": "2026-12-16T01:22:45+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Memoria universitaria de Andronico Luksic Abaroa",
+        "titulo_neutral": "La inédita memoria universitaria de Andrónico Luksic Abaroa y las revelaciones de su hijo Jean-Paul",
         "resumen": "",
         "articulos": [
           {
@@ -298,7 +219,7 @@
             "grupo": "Claro",
             "lean": "no aplica",
             "url": "http://www.df.cl/empresas/mineria/jean-paul-luksic-abre-el-album-familiar-y-revela-detalles-desconocidos-del",
-            "fecha": "2026-12-16T00:53:06+00:00"
+            "fecha": "2026-12-16T09:44:18+00:00"
           }
         ],
         "leans_presentes": [
@@ -310,17 +231,58 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Reacciones politicas tras autocritica de Kast sobre desempleo",
+        "titulo_neutral": "En la penúltima reunión de Costa, el Banco Central sube la tasa clave por primera vez en cuatro años y posterga a 2028 regreso de la inflación a la meta",
         "resumen": "",
         "articulos": [
           {
-            "titular": "Oficialismo y oposición llaman a adoptar medidas frente al desempleo tras autocrítica de Kast",
+            "titular": "En la penúltima reunión de Costa, el Banco Central sube la tasa clave por primera vez en cuatro años y posterga a 2028 regreso de la inflación a la meta",
             "extracto": "",
             "medio": "Diario Financiero",
             "grupo": "Claro",
             "lean": "no aplica",
-            "url": "http://www.df.cl/economia-y-politica/congreso/oposicion-y-oficialismo-creen-que-autocritica-de-kast-no-sirve-si-no-va",
-            "fecha": "2026-12-16T00:51:01+00:00"
+            "url": "http://www.df.cl/economia-y-politica/macro/en-la-penultima-reunion-monetaria-de-rosanna-costa-el-banco-central-sube",
+            "fecha": "2026-12-16T09:43:29+00:00"
+          },
+          {
+            "titular": "MK4: indicación sobre doble autenticación para compras en internet levanta alarmas de CMF y Banco Central",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/mercados/bolsa-monedas/mk4-indicacion-sobre-doble-autenticacion-para-compras-en-internet-levanta",
+            "fecha": "2026-12-16T00:17:08+00:00"
+          },
+          {
+            "titular": "Comisión Investigadora del Caso Cerimedo cierra sin informe final; Quiroz dice que el IFE para cesantes es inconstitucional, y Banco Central sube la TPM para combatir la inflación",
+            "extracto": "",
+            "medio": "CIPER",
+            "grupo": "sin fines de lucro",
+            "lean": "no aplica",
+            "url": "https://www.ciperchile.cl/2026/12/15/radar-15-12-26/?utm_source=rss&utm_medium=rss&utm_campaign=radar-15-12-26",
+            "fecha": "2026-12-15T23:33:05+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "Claro",
+          "sin fines de lucro"
+        ],
+        "cobertura_unilateral": false
+      },
+      {
+        "titulo_neutral": "Reajuste del sector público: comisión de Hacienda del Senado elimina el IFE para cesantes y visa ampliación de la invariabilidad tributaria de la Ley de Reconstrucción",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Reajuste del sector público: comisión de Hacienda del Senado elimina el IFE para cesantes y visa ampliación de la invariabilidad tributaria de la Ley de Reconstrucción",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/economia-y-politica/laboral-personas/reajuste-del-sector-publico-comision-de-hacienda-del-senado-elimina-el-ife",
+            "fecha": "2026-12-16T09:34:47+00:00"
           }
         ],
         "leans_presentes": [
@@ -332,17 +294,61 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Cardenal Chomalí frente a su mayor desafío",
+        "titulo_neutral": "La de diciembre no sería la única: el mercado se abre a la opción de una nueva alza en la Tasa de Política Monetaria en enero",
         "resumen": "",
         "articulos": [
           {
-            "titular": "Cardenal Chomalí frente a su mayor desafío",
+            "titular": "La de diciembre no sería la única: el mercado se abre a la opción de una nueva alza en la Tasa de Política Monetaria en enero",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/economia-y-politica/macro/no-seria-la-unica-mercado-se-abre-a-la-opcion-de-una-nueva-alza-en-enero",
+            "fecha": "2026-12-16T09:31:53+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "Claro"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Aldo Morales, de Bice Inversiones: “Bancos y constructoras serían las principales en capturar el mejor ciclo económico de 2027”",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Aldo Morales, de Bice Inversiones: “Bancos y constructoras serían las principales en capturar el mejor ciclo económico de 2027”",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/mercados/bolsa-monedas/aldo-morales-subgerente-de-estudios-de-renta-variable-de-bice-inversiones",
+            "fecha": "2026-12-16T09:24:59+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "Claro"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Codelco según Fontaine y Quiroz, o de la ignorancia de lo público",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Codelco según Fontaine y Quiroz, o de la ignorancia de lo público",
             "extracto": "",
             "medio": "CIPER",
             "grupo": "sin fines de lucro",
             "lean": "no aplica",
-            "url": "https://www.ciperchile.cl/2026/12/15/cardenal-chomali-frente-a-su-mayor-desafio/?utm_source=rss&utm_medium=rss&utm_campaign=cardenal-chomali-frente-a-su-mayor-desafio",
-            "fecha": "2026-12-16T00:25:22+00:00"
+            "url": "https://www.ciperchile.cl/2026/12/16/codelco-segun-fontaine-y-quiroz-o-de-la-ignorancia-de-lo-publico/?utm_source=rss&utm_medium=rss&utm_campaign=codelco-segun-fontaine-y-quiroz-o-de-la-ignorancia-de-lo-publico",
+            "fecha": "2026-12-16T08:00:30+00:00"
           }
         ],
         "leans_presentes": [
@@ -354,141 +360,58 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Indicacion sobre doble autenticacion para compras en internet",
+        "titulo_neutral": "El supuesto de Quiroz y Teatinos 120",
         "resumen": "",
         "articulos": [
           {
-            "titular": "MK4: indicación sobre doble autenticación para compras en internet levanta alarmas de CMF y Banco Central",
-            "extracto": "",
-            "medio": "Diario Financiero",
-            "grupo": "Claro",
-            "lean": "no aplica",
-            "url": "http://www.df.cl/mercados/bolsa-monedas/mk4-indicacion-sobre-doble-autenticacion-para-compras-en-internet-levanta",
-            "fecha": "2026-12-16T00:17:08+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "Claro"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Debate y tramitacion del IFE para cesantes",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "IFE: El trasfondo de la rebelión oficialista que venía incubándose hace meses",
-            "extracto": "",
-            "medio": "Ex-Ante",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/politica/rebelion-ife-en-el-oficialismo/",
-            "fecha": "2026-12-16T00:11:43+00:00"
-          },
-          {
-            "titular": "IFE: Cronología de la revuelta oficialista que permitió la aprobación del proyecto del PC y del FA",
-            "extracto": "",
-            "medio": "Ex-Ante",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/politica/desmarque-oficialista-ife-del-pc-y-el-fa/",
-            "fecha": "2026-12-15T23:55:15+00:00"
-          },
-          {
-            "titular": "Comisión Investigadora del Caso Cerimedo cierra sin informe final; Quiroz dice que el IFE para cesantes es inconstitucional, y Banco Central sube la TPM para combatir la inflación",
+            "titular": "El supuesto de Quiroz y Teatinos 120",
             "extracto": "",
             "medio": "CIPER",
             "grupo": "sin fines de lucro",
             "lean": "no aplica",
-            "url": "https://www.ciperchile.cl/2026/12/15/radar-15-12-26/?utm_source=rss&utm_medium=rss&utm_campaign=radar-15-12-26",
-            "fecha": "2026-12-15T23:33:05+00:00"
-          },
-          {
-            "titular": "Reajuste del sector público: comisión de Hacienda del Senado elimina el IFE para cesantes y visa ampliación de la invariabilidad tributaria de la Ley de Reconstrucción",
-            "extracto": "",
-            "medio": "Diario Financiero",
-            "grupo": "Claro",
-            "lean": "no aplica",
-            "url": "http://www.df.cl/economia-y-politica/laboral-personas/reajuste-del-sector-publico-comision-de-hacienda-del-senado-elimina-el-ife",
-            "fecha": "2026-12-15T22:56:42+00:00"
+            "url": "https://www.ciperchile.cl/2026/12/16/el-supuesto-de-quiroz-y-teatinos-120/?utm_source=rss&utm_medium=rss&utm_campaign=el-supuesto-de-quiroz-y-teatinos-120",
+            "fecha": "2026-12-16T08:00:01+00:00"
           }
         ],
         "leans_presentes": [
           "no aplica"
         ],
         "grupos_presentes": [
-          "independiente",
-          "sin fines de lucro",
-          "Claro"
+          "sin fines de lucro"
         ],
-        "cobertura_unilateral": false
-      },
-      {
-        "titulo_neutral": "Decision del Banco Central sobre la tasa de interes y la inflacion",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "En penúltima reunión de Costa, Banco Central sube la tasa por primera vez en cuatro años y posterga a 2028 regreso de la inflación a la meta",
-            "extracto": "",
-            "medio": "Diario Financiero",
-            "grupo": "Claro",
-            "lean": "no aplica",
-            "url": "http://www.df.cl/economia-y-politica/macro/en-la-penultima-reunion-monetaria-de-rosanna-costa-el-banco-central-sube",
-            "fecha": "2026-12-15T23:59:34+00:00"
-          },
-          {
-            "titular": "Banco Central sorprende y sube a 4,75 la tasa de interés: Proyecta que inflación en 3% llegaría a mediados de 2028",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/15/banco-central-sorprende-y-sube-a-475-la-tasa-de-interes-proyecta-que-inflacion-en-3-llegaria-a-mediados-de-2028/",
-            "fecha": "2026-12-15T22:57:28+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "Claro",
-          "independiente"
-        ],
-        "cobertura_unilateral": false
+        "cobertura_unilateral": true
       }
     ],
     "actualidad": [
       {
-        "titular": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
+        "titular": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+        "medio": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+        "fecha": "2026-12-16T09:49:23+00:00"
+      },
+      {
+        "titular": "Japan’s yen continues slide, nearing low that triggered intervention",
         "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss",
-        "fecha": "2026-12-16T00:55:37+00:00"
+        "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
+        "fecha": "2026-12-16T09:44:09+00:00"
       },
       {
-        "titular": "Trump ‘totally rejects’ global AI rules, favours US-China approach",
-        "medio": "France24",
-        "url": "https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach",
-        "fecha": "2026-12-16T00:54:53+00:00"
-      },
-      {
-        "titular": "Nvidia CEO Huang disclosed more sexual encounters with foreign nationals, NYT reports - Reuters",
-        "medio": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
-        "fecha": "2026-12-16T00:54:34+00:00"
-      },
-      {
-        "titular": "Allstate investigates AI-driven cyberattacks, sees no material financial impact - Reuters",
-        "medio": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaG1IOFpQTmhZS25Nb28zMGJfY24yQ0lFWklZN1A0ZXBxOHVhc05Yem5sSm9iTWhwczlrdFM5MGw0Z2p4cTV0T0ZvNFBYNHJHNTBvb2hhRHlmVjdGa3pIYmdKcHFuR25kOGtvWGlZVjJBSk9PT0F5ZE03cGw3Z1ZtNnpsSmtTeXhFS3J3aFg5bFo4Z3h5QTZjOGF0WG53Um9nVFg0aXp5cWpNV21XT2w4cjhPLTZIM1dEZDFkeDhNd09vUGFGd0lIdHgxbw?oc=5",
-        "fecha": "2026-12-16T00:33:13+00:00"
-      },
-      {
-        "titular": "Former Spanish interior minister sentenced to 12 years in corruption case",
+        "titular": "Why have sanctions failed to make Iran and Russia back down?",
         "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss",
-        "fecha": "2026-12-16T00:32:03+00:00"
+        "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
+        "fecha": "2026-12-16T09:43:27+00:00"
+      },
+      {
+        "titular": "EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says - Reuters",
+        "medio": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVgzVVpEb2h5QTVYeTc2TDduU1Z0U1F3Z2tvcmg4LVNEcjZ1REtYVHNkUU81VjhXMDh0STBvTUlvU21nTHByLVNmLU9yQVNEc2RXeFVsTVRWSHlGb1RyUHhOamhNdG54LWVneFVOWWtMX3ZzWk1KTnd3ZXBsQWV3cFlSMVRGSnozN2lzWnIzdTZCMFdEdmpJbHF5bGYxRHpadGRaVWxiQVRfeEp1NjIxRG1Sd1gyYlljWk1fZGl2dktWQQ?oc=5",
+        "fecha": "2026-12-16T09:41:15+00:00"
+      },
+      {
+        "titular": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
+        "medio": "Al Jazeera",
+        "url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
+        "fecha": "2026-12-16T09:26:09+00:00"
       }
     ]
   },
@@ -694,6 +617,10 @@
           },
           {
             "fecha": "2026-12-16T01:00:00",
+            "valor": 255.67
+          },
+          {
+            "fecha": "2026-12-16T09:00:00",
             "valor": 255.67
           }
         ],
@@ -5665,7 +5592,7 @@
       "noticias": [
         {
           "titular": "Why Did Bristol-Myers Squibb Stock Fall?",
-          "extracto": "",
+          "extracto": "Las acciones de Bristol Myers Squibb sufrieron una caída del 8.4% el 14 de diciembre de 2026 tras el fracaso de un anticoagulante experimental en fase avanzada desarrollado junto a Johnson & Johnson. Este revés complica los planes de la compañía para compensar la pérdida de patentes de medicamentos más antiguos.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5674,7 +5601,7 @@
         },
         {
           "titular": "Johnson & Johnson (JNJ) Could Be 8% Overvalued Following Fresh Pipeline Updates",
-          "extracto": "",
+          "extracto": "Nuevos datos clínicos en áreas como oncología e inmunología han generado atención sobre Johnson & Johnson, mientras sus acciones registran caídas recientes tanto en el periodo semanal como mensual. Estos resultados mantienen a los inversores analizando el impacto potencial de su cartera de proyectos avanzados en el mercado bursátil.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5683,7 +5610,7 @@
         },
         {
           "titular": "Guggenheim Raises Its Johnson & Johnson Target to $295. Is It Still Too Low?",
-          "extracto": "",
+          "extracto": "La firma Guggenheim incrementó el precio objetivo para las acciones de Johnson & Johnson a 295 dólares tras la presentación de datos favorables sobre el mieloma durante el fin de semana. Esta nueva estimación se ubica significativamente por encima de la cotización actual del valor.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5692,7 +5619,7 @@
         },
         {
           "titular": "J&J Stock Falls 3% in a Week: Buy the Dip or Stay Cautious?",
-          "extracto": "",
+          "extracto": "Las acciones de Johnson & Johnson retrocedieron un 3% en una semana debido a que las previsiones de beneficios para 2027 no alcanzaron las expectativas previstas. Los analistas observan de cerca qué factores podrían impulsar un incremento más acelerado en las ventas hacia finales de la década.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5701,7 +5628,7 @@
         },
         {
           "titular": "BMY and JNJ's Milvexian Misses Primary Goal in Phase III Stroke Study",
-          "extracto": "",
+          "extracto": "Los títulos de Bristol Myers Squibb retrocedieron un 8.4% luego de que el fármaco milvexian no alcanzara los objetivos principales en un estudio sobre accidentes cerebrovasculares. Esta situación incrementa la relevancia de los próximos resultados previstos para principios de 2027 relacionados con la fibrilación auricular.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -6357,6 +6284,10 @@
           },
           {
             "fecha": "2026-12-16T01:00:00",
+            "valor": 93.33
+          },
+          {
+            "fecha": "2026-12-16T09:00:00",
             "valor": 93.33
           }
         ],
@@ -11328,7 +11259,7 @@
       "noticias": [
         {
           "titular": "Coca Cola (KO) Names Natacha McLeod Creative Director For Advanced Hydration",
-          "extracto": "Coca-Cola nombró a Natacha McLeod como nueva directora creativa para su división de hidratación avanzada en Norteamérica. Su liderazgo abarcará la estrategia visual y publicitaria de marcas clave para conectar con las tendencias de bienestar.",
+          "extracto": "Coca-Cola nombró a Natacha McLeod como nueva directora creativa para su división de hidratación avanzada en Norteamérica. Su gestión se enfocará en alinear marcas como vitaminwater y smartwater con tendencias de bienestar y cultura.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -11337,7 +11268,7 @@
         },
         {
           "titular": "Coca-Cola Stock Is Up 35% in 2026. Here's Why It Can Still Beat the Market in 2027.",
-          "extracto": "La compañía multinacional de bebidas registra un incremento constante tanto en sus ingresos como en sus ganancias financieras. Este desempeño refleja la estabilidad operativa general de la corporación.",
+          "extracto": "La compañía de bebidas ha reportado un incremento constante tanto en sus ingresos como en sus beneficios económicos.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -11346,7 +11277,7 @@
         },
         {
           "titular": "Can Coca-Cola's Emerging Markets Offset North America Weakness?",
-          "extracto": "Los mercados emergentes impulsan la expansión global de Coca-Cola, contrarrestando la desaceleración observada en el territorio norteamericano. Regiones como América Latina, África y Asia-Pacífico lideran este dinamismo comercial.",
+          "extracto": "El desarrollo comercial en regiones emergentes de América Latina, África y Asia-Pacifico impulsa la expansión global de Coca-Cola. Este dinamismo internacional compensa la desaceleración experimentada en el mercado norteamericano.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -11355,7 +11286,7 @@
         },
         {
           "titular": "What Morgan Stanley Sees in Coca-Cola (KO) for 2027",
-          "extracto": "Coca-Cola fue incluida en una clasificación de valores estables orientados a la obtención de ingresos fijos. Esta mención ocurre en un contexto de caída bursátil generalizada impulsada por temores inflacionarios y políticas de la Reserva Federal.",
+          "extracto": "Coca-Cola fue incluida en el séptimo puesto de una selección de acciones defensivas ideales para generar ingresos constantes. Este análisis financiero coincidió con una fuerte caída bursátil del índice Dow Jones provocada por preocupaciones inflacionarias.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -11364,7 +11295,7 @@
         },
         {
           "titular": "Coca-Cola, condom brand Manforce launch “men’s wellbeing” drink",
-          "extracto": "Una determinada marca comercial iniciará su comercialización en el país asiático de manera escalonada. Las primeras regiones seleccionadas para el despliegue inicial incluyen Uttar Pradesh, Bihar, Uttarakhand y la zona capitalina.",
+          "extracto": "La introducción de esta marca en el país asiático se realizará de forma escalonada. Las primeras regiones en recibir el producto serán Uttar Pradesh, Bihar, Uttarakhand y el territorio de la capital.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -12140,6 +12071,10 @@
           },
           {
             "fecha": "2026-12-16T01:00:00",
+            "valor": 128.4
+          },
+          {
+            "fecha": "2026-12-16T09:00:00",
             "valor": 128.4
           }
         ],
@@ -17815,7 +17750,7 @@
       "noticias": [
         {
           "titular": "Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyond)",
-          "extracto": "",
+          "extracto": "Durante el tercer trimestre, Thiel Macro convirtió a un fondo de semiconductores en su inversión principal. Este movimiento destaca el creciente interés financiero en el sector tecnológico.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -17824,7 +17759,7 @@
         },
         {
           "titular": "Should You Buy the iShares Semiconductor ETF After Its 38% Crash? The Answer Might Surprise You.",
-          "extracto": "",
+          "extracto": "Varias acciones de semiconductores que habían impulsado el auge de la inteligencia artificial están sufriendo fuertes caídas en su valor. Esto genera preocupación sobre la estabilidad del mercado tecnológico actual.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -17842,7 +17777,7 @@
         },
         {
           "titular": "Asian Stocks Climb While US Futures Slide After Fed Hike: Will Chip Rally Hold?",
-          "extracto": "",
+          "extracto": "Los mercados bursátiles asiáticos subieron este jueves gracias a la recuperación de los fabricantes de chips, mientras que los futuros en Estados Unidos registraron descensos. Las diferencias entre ambos mercados reflejan dinámicas económicas regionales distintas.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -17851,7 +17786,7 @@
         },
         {
           "titular": "Largest semiconductor ETFs by market cap",
-          "extracto": "",
+          "extracto": "El fondo SMH lidera el mercado de semiconductores con una capitalización significativamente mayor que la de su principal competidor, SOXX. Esta diferencia consolida a SMH como el fondo especializado más destacado en dicho sector.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -17867,10 +17802,6 @@
       "var_dia_pct": -1.1754,
       "serie_precio": {
         "1M": [
-          {
-            "fecha": "2026-11-16T02:00:00",
-            "valor": 227.82
-          },
           {
             "fecha": "2026-11-16T11:00:00",
             "valor": 227.82
@@ -18389,6 +18320,10 @@
           },
           {
             "fecha": "2026-12-16T01:00:00",
+            "valor": 207.68
+          },
+          {
+            "fecha": "2026-12-16T09:00:00",
             "valor": 207.68
           }
         ],
@@ -23972,7 +23907,7 @@
       "noticias": [
         {
           "titular": "Take-Two Interactive (TTWO) Stock Moves -1.18%: What You Should Know",
-          "extracto": "",
+          "extracto": "Las acciones de Take-Two Interactive experimentaron una ligera variación del uno por ciento durante la última jornada bursátil, cerrando en aproximadamente doscientos siete dólares. Este movimiento refleja la actividad diaria habitual en el mercado de valores para la compañía de videojuegos.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -23981,7 +23916,7 @@
         },
         {
           "titular": "Take-Two Is Still Down 19% in 2026 After the “Biggest Entertainment Launch in History.” Time to Buy?",
-          "extracto": "",
+          "extracto": "A pesar de que el nuevo título de la franquicia Grand Theft Auto alcanzó ventas millonarias en su debut, el valor de las acciones de la empresa registra una caída significativa en lo que va del año. Esta discrepancia destaca los desafíos financieros que enfrenta la firma más allá del éxito comercial inicial de sus productos principales.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -23990,7 +23925,7 @@
         },
         {
           "titular": "Take-Two's Game Pipeline Looks Strong: Can It Drive Revenue Growth?",
-          "extracto": "",
+          "extracto": "La empresa cuenta con una amplia cartera de futuros lanzamientos y contenido descargable que busca diversificar sus fuentes de ingresos. Estas iniciativas pretenden generar estabilidad económica a largo plazo más allá del impacto financiero de su título estrella.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -23999,7 +23934,7 @@
         },
         {
           "titular": "Five Years Of Sales Left Take-Two No Cash Over",
-          "extracto": "",
+          "extracto": "Las acciones del desarrollador de videojuegos sufrieron una fuerte caída al inicio de la semana, generando dudas sobre si representa una oportunidad de inversión favorable. Los analistas señalan que, aunque la empresa comercializa exitosamente sus productos, históricamente ha generado pocos beneficios netos para sus accionistas.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -24008,7 +23943,7 @@
         },
         {
           "titular": "Why Did Take-Two Stock Fall So Hard On Monday?",
-          "extracto": "",
+          "extracto": "El valor bursátil de la compañía experimentó un descenso notable que superó la caída general del índice S&P 500 durante la misma jornada. Esta bajada ocurrió sin que la corporación emitiera reportes de ganancias recientes ni comunicados oficiales que justificaran el movimiento en el mercado.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -24505,10 +24440,6 @@
       "var_dia_pct": -1.248,
       "serie_precio": {
         "1M": [
-          {
-            "fecha": "2026-11-16T02:00:00",
-            "valor": 693.38
-          },
           {
             "fecha": "2026-11-16T11:00:00",
             "valor": 693.38
@@ -25011,6 +24942,10 @@
           },
           {
             "fecha": "2026-12-16T01:00:00",
+            "valor": 633.02
+          },
+          {
+            "fecha": "2026-12-16T09:00:00",
             "valor": 633.02
           }
         ],
@@ -31093,8 +31028,17 @@
       },
       "noticias": [
         {
+          "titular": "This S&P 500 ETF Has an Underrated Buy-the-Dip Strategy That Most Investors Don't Know Exists",
+          "extracto": "Un fondo ponderado equitativamente del S&P 500 ajusta su cartera trimestralmente comprando las acciones rezagadas y reduciendo las ganadoras. Esta estrategia busca equilibrar la exposición en lugar de depender de las empresas más grandes.",
+          "medio": "Yahoo Finance",
+          "grupo": "sin-clasificar",
+          "lean": "sin-clasificar",
+          "url": "https://www.fool.com/investing/2026/12/16/this-sp-500-etf-has-underrated-buy-the-dip-strategy-most-investors-dont-know-exists/?.tsrc=rss",
+          "fecha": "2026-12-16T06:50:02+00:00"
+        },
+        {
           "titular": "The Stock Market Is on Track to Do Something This Quarter That Happened in Only 4 Others in the Last 23 Years. History Says What Happened Next.",
-          "extracto": "A diferencia de eventos previos ocurridos tras caídas de mercado, esta nueva situación bursátil comenzó justo antes de alcanzar un máximo histórico.",
+          "extracto": "A diferencia de ocasiones anteriores en las que este fenómeno ocurrió tras una recuperación bursátil, esta situación comenzó justo antes de alcanzar un máximo histórico en el mercado. Esto marca una diferencia notable en el comportamiento financiero previo.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -31103,7 +31047,7 @@
         },
         {
           "titular": "Billionaire Charles Schwab’s Schwab Investment Management Reported a $774 Billion 13F Portfolio, Up 3.1%, Led by Nvidia, Apple and Microsoft",
-          "extracto": "A pesar de gestionar miles de activos, la cartera masiva de Charles Schwab sigue fuertemente concentrada en pocas empresas tecnológicas, lo que podría generar una exposición mayor de la esperada en fondos indexados.",
+          "extracto": "El fondo de Charles Schwab gestiona miles de acciones, pero unas pocas grandes empresas tecnológicas acaparan la mayor parte del peso. Los inversores con fondos indexados comunes podrían asumir una concentración de riesgo mucho mayor de la que perciben.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -31112,7 +31056,7 @@
         },
         {
           "titular": "I've Been Investing for 25 Years. These 3 Rules Have Never Let Me Down.",
-          "extracto": "El control emocional sobre las decisiones financieras es un factor determinante para alcanzar el éxito como inversor a largo plazo.",
+          "extracto": "El control emocional es un factor fundamental para alcanzar el éxito financiero a largo plazo dentro de la gestión de inversiones. Mantener la disciplina mental ayuda a evitar decisiones impulsivas en el mercado.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -31121,21 +31065,12 @@
         },
         {
           "titular": "Vanguard's Value ETF Is Beating VOO for the First Time in 4 Years. History Says This Is What Happens Next.",
-          "extracto": "Los inversores deben tener precaución al adquirir acciones de empresas con bajo crecimiento que cotizan a precios elevados, incluso cuando se trata de negocios sólidos.",
+          "extracto": "Conviene tener precaución con aquellas empresas de crecimiento lento que presentan valoraciones elevadas, aunque su modelo de negocio sea sólido. Pagar demasiado por un buen negocio puede limitar el rendimiento financiero.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
           "url": "https://www.fool.com/investing/2026/12/15/vanguard-s-value-etf-is-beating-voo-for-the-first-time-in-4-years-history-says-this-is-what-happens-next/?.tsrc=rss",
           "fecha": "2026-12-15T18:35:01+00:00"
-        },
-        {
-          "titular": "If I Had Only $300 per Month to Invest in ETFs, This Is the Portfolio I'd Build",
-          "extracto": "Realizar aportaciones periódicas pequeñas a un fondo indexado económico se presenta como una estrategia financiera accesible y directa para acumular patrimonio.",
-          "medio": "Yahoo Finance",
-          "grupo": "sin-clasificar",
-          "lean": "sin-clasificar",
-          "url": "https://www.fool.com/investing/2026/12/13/if-i-had-only-300-per-month-to-invest-in-etfs-this-is-the-portfolio-id-build/?.tsrc=rss",
-          "fecha": "2026-12-14T00:20:02+00:00"
         }
       ]
     }
@@ -31189,10 +31124,6 @@
         },
         "serie_precio": {
           "1M": [
-            {
-              "fecha": "2026-11-16T02:00:00",
-              "valor": 523.88
-            },
             {
               "fecha": "2026-11-16T11:00:00",
               "valor": 523.88
@@ -31566,7 +31497,7 @@
               "valor": 422.28
             },
             {
-              "fecha": "2026-12-16T01:00:00",
+              "fecha": "2026-12-16T09:00:00",
               "valor": 422.28
             }
           ],
@@ -37735,7 +37666,7 @@
               "valor": 137.36
             },
             {
-              "fecha": "2026-12-16T01:00:00",
+              "fecha": "2026-12-16T09:00:00",
               "valor": 137.36
             }
           ],
@@ -43248,10 +43179,6 @@
         "serie_precio": {
           "1M": [
             {
-              "fecha": "2026-11-16T02:00:00",
-              "valor": 243.08
-            },
-            {
               "fecha": "2026-11-16T11:00:00",
               "valor": 243.08
             },
@@ -43636,7 +43563,7 @@
               "valor": 198.12
             },
             {
-              "fecha": "2026-12-16T01:00:00",
+              "fecha": "2026-12-16T09:00:00",
               "valor": 198.12
             }
           ],
@@ -49573,7 +49500,7 @@
               "valor": 103.45
             },
             {
-              "fecha": "2026-12-16T01:00:00",
+              "fecha": "2026-12-16T09:00:00",
               "valor": 103.45
             }
           ],
@@ -54846,7 +54773,7 @@
               "valor": 259.04
             },
             {
-              "fecha": "2026-12-16T01:00:00",
+              "fecha": "2026-12-16T09:00:00",
               "valor": 259.04
             }
           ],
@@ -59991,7 +59918,7 @@
               "valor": 79.2
             },
             {
-              "fecha": "2026-12-16T01:00:00",
+              "fecha": "2026-12-16T09:00:00",
               "valor": 79.2
             }
           ],
@@ -65712,7 +65639,7 @@
               "valor": 528.5
             },
             {
-              "fecha": "2026-12-16T01:00:00",
+              "fecha": "2026-12-16T09:00:00",
               "valor": 528.5
             }
           ],
@@ -71453,7 +71380,7 @@
               "valor": 401.79
             },
             {
-              "fecha": "2026-12-16T01:00:00",
+              "fecha": "2026-12-16T09:00:00",
               "valor": 401.79
             }
           ],
@@ -77174,7 +77101,7 @@
               "valor": 77.27
             },
             {
-              "fecha": "2026-12-16T01:00:00",
+              "fecha": "2026-12-16T09:00:00",
               "valor": 77.27
             }
           ],
@@ -82895,7 +82822,7 @@
               "valor": 262.57
             },
             {
-              "fecha": "2026-12-16T01:00:00",
+              "fecha": "2026-12-16T09:00:00",
               "valor": 262.57
             }
           ],
@@ -88320,7 +88247,7 @@
               "valor": 119.22
             },
             {
-              "fecha": "2026-12-16T01:00:00",
+              "fecha": "2026-12-16T09:00:00",
               "valor": 119.22
             }
           ],
@@ -93601,7 +93528,7 @@
               "valor": 415.79
             },
             {
-              "fecha": "2026-12-16T01:00:00",
+              "fecha": "2026-12-16T09:00:00",
               "valor": 415.79
             }
           ],
@@ -99026,7 +98953,7 @@
               "valor": 51.32
             },
             {
-              "fecha": "2026-12-16T01:00:00",
+              "fecha": "2026-12-16T09:00:00",
               "valor": 51.32
             }
           ],
@@ -104667,7 +104594,7 @@
               "valor": 161.1
             },
             {
-              "fecha": "2026-12-16T01:00:00",
+              "fecha": "2026-12-16T09:00:00",
               "valor": 161.1
             }
           ],
@@ -109948,7 +109875,7 @@
               "valor": 108.32
             },
             {
-              "fecha": "2026-12-16T01:00:00",
+              "fecha": "2026-12-16T09:00:00",
               "valor": 108.32
             }
           ],
@@ -115624,10 +115551,6 @@
       "serie_precio": {
         "1M": [
           {
-            "fecha": "2026-11-16T02:00:00",
-            "valor": 271.97
-          },
-          {
             "fecha": "2026-11-16T11:00:00",
             "valor": 271.97
           },
@@ -115996,7 +115919,7 @@
             "valor": 282.71
           },
           {
-            "fecha": "2026-12-16T01:00:00",
+            "fecha": "2026-12-16T09:00:00",
             "valor": 282.71
           }
         ],
