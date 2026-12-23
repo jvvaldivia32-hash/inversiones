@@ -1,15 +1,145 @@
 {
-  "generado": "2026-12-22T21:40:58.149822+00:00",
+  "generado": "2026-12-23T00:32:35.482494+00:00",
   "errores": [
-    "Reuters: feed sin respuesta o vacío",
-    "Gemini no respondió: noticias sin resumen",
     "Banco Central: sin dato nuevo de ipsa (se muestra el anterior)",
     "Fintual: sin saldo nuevo (Fintual /goals respondió 401), falla desde 2026-12-04"
   ],
   "bloques": {
     "mundo": [
       {
-        "titulo_neutral": "Proyección sobre la insolvencia del Seguro Social",
+        "titulo_neutral": "Actas de octubre del Banco de Japon muestran acuerdo sobre tipos de interes",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "BOJ board agreed to keep hiking rates, October minutes show",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/economy-news/boj-board-agreed-to-keep-hiking-rates-october-minutes-show-5101604",
+            "fecha": "2026-12-23T00:18:21+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Venta de acciones de Samsara por parte de Marc Andreessen",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Samsara director Marc Andreessen sells $38.9M in company stock",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/insider-trading-news/samsara-director-marc-andreessen-sells-389m-in-company-stock-93CH-5101625",
+            "fecha": "2026-12-23T00:16:10+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Aprobacion de agrupacion de acciones en Boxlight",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Boxlight approves 1-for-12 reverse stock split to meet Nasdaq rules",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/company-news/boxlight-approves-1for12-reverse-stock-split-to-meet-nasdaq-rules-93CH-5101603",
+            "fecha": "2026-12-23T00:04:26+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Movimiento en el precio de las acciones de Coles",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Why is Coles stock rising today?",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/stock-market-news/why-is-coles-stock-rising-today-93CH-5101597",
+            "fecha": "2026-12-23T00:01:40+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Beneficios no utilizados en suscripciones",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "You could have over $400 in unused perks hiding in your subscriptions",
+            "extracto": "",
+            "medio": "MarketWatch",
+            "grupo": "MarketWatch",
+            "lean": "centro-derecha",
+            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=e3723e03-427c-44f1-a4fb-dda380caa3ce&mod=mw_rss_bulletins",
+            "fecha": "2026-12-22T23:02:13+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro-derecha"
+        ],
+        "grupos_presentes": [
+          "MarketWatch"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Hito tecnico alcanzado por SpaceX",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
+            "extracto": "",
+            "medio": "MarketWatch",
+            "grupo": "MarketWatch",
+            "lean": "centro-derecha",
+            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=3e462bcd-5e90-4e05-a44d-ea1af558812c&mod=mw_rss_bulletins",
+            "fecha": "2026-12-22T22:16:33+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro-derecha"
+        ],
+        "grupos_presentes": [
+          "MarketWatch"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Prevision sobre la insolvencia de la Seguridad Social",
         "resumen": "",
         "articulos": [
           {
@@ -31,229 +161,92 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Bolsa de valores de Colombia cierra al alza",
-        "resumen": "",
+        "titulo_neutral": "Diversificacion comercial de Canada y situacion de los fabricantes",
+        "resumen": "Canadá está centrando sus esfuerzos comerciales en sectores libres de aranceles para diversificar sus mercados. Mientras tanto, el sector manufacturero del país atraviesa momentos de gran dificultad económica y operativa.",
         "articulos": [
           {
-            "titular": "Colombia stocks higher at close of trade; COLCAP up 0.64%",
+            "titular": "Canada diversifies trade in tariff-free sectors, while manufacturers struggle - Reuters",
             "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
+            "medio": "Reuters",
+            "grupo": "Reuters",
             "lean": "centro",
-            "url": "https://www.investing.com/news/stock-market-news/colombia-stocks-higher-at-close-of-trade-colcap-up-064-5101094",
-            "fecha": "2026-12-22T21:25:07+00:00"
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQTRfNVVoSG5EMTRLYklMck5xM2JXVnJ4eS1OSFYwU2MybkNjQmctRXpxOXFJYktkMWs4Ykd3Y24tM2xXLW1fVVZId0hGc3o0dktBOVl4YndpVjhoalNZQ3d6SnpYN01Fby1LLXozdDljQ2Q4TjZTWElpbGVpTGM2VzRsY1VaY1UwWW83TUdQTm8zYlMwTk8za0pBUUNzZzhfV2pfMDh6NFl5akZWLWFwaFZxZ3I0R2VwUS1tUA?oc=5",
+            "fecha": "2026-12-22T21:17:32+00:00"
           }
         ],
         "leans_presentes": [
           "centro"
         ],
         "grupos_presentes": [
-          "Investing.com"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Acciones de Nvidia encontradas en drones iraníes",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Nvidia chips found in Iranian drones attacking U.S. forces, NYT reports",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/stock-market-news/nvidia-chips-found-in-iranian-drones-attacking-us-forces-nyt-reports-5101093",
-            "fecha": "2026-12-22T21:25:00+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Investing.com"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Accionistas de Yext aprueban opción de acciones para el director ejecutivo",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Yext shareholders approve CEO performance-based stock option award",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/sec-filings/yext-shareholders-approve-ceo-performancebased-stock-option-award-93CH-5101092",
-            "fecha": "2026-12-22T21:24:09+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Investing.com"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Acciones tecnológicas y de semiconductores caen tras nuevas restricciones a la exportación en Estados Unidos",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Global chip stocks tumble after U.S. House passes sweeping export-control bill",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/stock-market-news/european-chip-stocks-slide-after-us-house-passes-sweeping-exportcontrol-bill-5099703",
-            "fecha": "2026-12-22T21:22:33+00:00"
-          },
-          {
-            "titular": "Dow ends flat, Nasdaq sharply lower as chip stocks fall on new export controls",
-            "extracto": "",
-            "medio": "MarketWatch",
-            "grupo": "MarketWatch",
-            "lean": "centro-derecha",
-            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=682a1b02-8d21-4248-944b-eb7e457000c0&mod=mw_rss_bulletins",
-            "fecha": "2026-12-22T21:06:23+00:00"
-          },
-          {
-            "titular": "Nasdaq leading stocks lower in final hour as rebound rally runs out of steam",
-            "extracto": "",
-            "medio": "MarketWatch",
-            "grupo": "MarketWatch",
-            "lean": "centro-derecha",
-            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=1a86c150-46c4-4cbe-ad08-96d85607aac7&mod=mw_rss_bulletins",
-            "fecha": "2026-12-22T20:09:05+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro",
-          "centro-derecha"
-        ],
-        "grupos_presentes": [
-          "Investing.com",
-          "MarketWatch"
-        ],
-        "cobertura_unilateral": false
-      },
-      {
-        "titulo_neutral": "Ciberseguridad y comercio de inteligencia artificial",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Cybersecurity is the next big AI trade after an ‘unprecedented’ wave of attacks",
-            "extracto": "",
-            "medio": "MarketWatch",
-            "grupo": "MarketWatch",
-            "lean": "centro-derecha",
-            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=d80422f0-12a3-4b26-83c8-6f1d787df766&mod=mw_rss_bulletins",
-            "fecha": "2026-12-22T18:32:54+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro-derecha"
-        ],
-        "grupos_presentes": [
-          "MarketWatch"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Ataque en Yemen deja 17 muertos",
-        "resumen": "Se ha registrado un cruce de acusaciones sobre la autoría de un ataque aéreo que impactó un asentamiento civil. Mientras las fuerzas hutíes culpan a la aviación de Arabia Saudita por el bombardeo, las autoridades oficiales sostienen que la destrucción fue causada por un proyectil balístico lanzado por los propios insurgentes.",
-        "articulos": [
-          {
-            "titular": "Houthis and Yemen government trade blame after strike kills 17",
-            "extracto": "",
-            "medio": "BBC",
-            "grupo": "BBC",
-            "lean": "centro",
-            "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-            "fecha": "2026-12-22T17:11:51+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "BBC"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Demanda de la Comisión Federal de Comercio de Estados Unidos contra Roblox",
-        "resumen": "Una agencia gubernamental de Estados Unidos ha presentado acusaciones contra la popular plataforma de videojuegos. Según el organismo regulador, la empresa ha antepuesto la obtención de beneficios económicos a la protección y seguridad de los menores de edad.",
-        "articulos": [
-          {
-            "titular": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-            "extracto": "",
-            "medio": "BBC",
-            "grupo": "BBC",
-            "lean": "centro",
-            "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-            "fecha": "2026-12-22T11:56:42+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "BBC"
+          "Reuters"
         ],
         "cobertura_unilateral": true
       }
     ],
     "chile": [
       {
-        "titulo_neutral": "Ratificacion de Juan Andres Fontaine en el Banco Central",
-        "resumen": "",
+        "titulo_neutral": "Aprobacion de ley de reajuste del sector publico",
+        "resumen": "Una comisión especial resolvió los desacuerdos legislativos permitiendo la aprobación de un reajuste salarial para el sector público. Como parte del entendimiento, se modificaron los subsidios estatales para incluir una bonificación familiar ampliada en lugar del seguro de cesantía discutido. Asimismo, se ajustó a la baja la asignación presupuestaria destinada a la señal televisiva pública.",
         "articulos": [
           {
-            "titular": "Por amplio margen, el Senado ratifica al economista Juan Andrés Fontaine como consejero del Banco Central",
+            "titular": "Congreso despacha a ley reajuste del sector público tras acuerdo que incorpora aporte a TVN y bono de hasta $100 mil por hijo",
+            "extracto": "",
+            "medio": "The Clinic",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.theclinic.cl/2026/12/22/congreso-despacha-a-ley-reajuste-del-sector-publico-tras-acuerdo-que-incorpora-aporte-a-tvn-y-bono-de-hasta-100-mil-por-hijo/",
+            "fecha": "2026-12-23T00:18:19+00:00"
+          },
+          {
+            "titular": "Congreso despacha a ley el reajuste del sector público con ampliación del bono a la niñez y capitalización de TVN",
             "extracto": "",
             "medio": "Diario Financiero",
             "grupo": "Claro",
             "lean": "no aplica",
-            "url": "http://www.df.cl/economia-y-politica/congreso/comision-de-hacienda-del-senado-respalda-nominacion-de-juan-andres-fontaine",
-            "fecha": "2026-12-22T21:39:59+00:00"
+            "url": "http://www.df.cl/economia-y-politica/laboral-personas/reajuste-del-sector-publico-mixta-zanja-debate-por-ife-laboral-con",
+            "fecha": "2026-12-22T23:44:26+00:00"
           }
         ],
         "leans_presentes": [
           "no aplica"
         ],
         "grupos_presentes": [
+          "independiente",
           "Claro"
         ],
-        "cobertura_unilateral": true
+        "cobertura_unilateral": false
       },
       {
-        "titulo_neutral": "Acuerdo entre Codelco y la actuacion del Gobierno",
+        "titulo_neutral": "Crisis ambiental por contaminacion del rio Mapocho y Los Bronces",
         "resumen": "",
         "articulos": [
           {
-            "titular": "Flavia Liberona de Fundación Terram: “Actuar dubitativo del Gobierno tiene que ver con muchas cosas”, entre ellas “el acuerdo con Codelco”",
+            "titular": "Qué está pasando con el tranque Pérez Caldera y por qué pasó a ser la principal preocupación en la crisis del Mapocho",
+            "extracto": "",
+            "medio": "The Clinic",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.theclinic.cl/2026/12/22/que-esta-pasando-con-el-tranque-perez-caldera-y-por-que-paso-a-ser-la-principal-preocupacion-en-la-crisis-del-mapocho/",
+            "fecha": "2026-12-23T00:00:00+00:00"
+          },
+          {
+            "titular": "Quiroz y crisis ambiental por Los Bronces: “Lo primero es la salud, lo que le pasa al Imacec, a la economía, todo eso después se arregla”",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/economia-y-politica/macro/quiroz-y-crisis-ambiental-lo-primero-es-la-salud-lo-que-le-pasa-al",
+            "fecha": "2026-12-22T23:42:12+00:00"
+          },
+          {
+            "titular": "Ministro Campos confirma riego con agua contaminada del Mapocho; fiscalía prepara citación a CEO mundial de Anglo American, y Congreso despacha a ley reforma al mercado de capitales",
             "extracto": "",
             "medio": "CIPER",
             "grupo": "sin fines de lucro",
             "lean": "no aplica",
-            "url": "https://www.ciperchile.cl/2026/12/22/flavia-liberona-de-fundacion-terram-actuar-dubitativo-del-gobierno-tiene-que-ver-con-muchas-cosas-entre-ellas-el-acuerdo-con-codelco/?utm_source=rss&utm_medium=rss&utm_campaign=flavia-liberona-de-fundacion-terram-actuar-dubitativo-del-gobierno-tiene-que-ver-con-muchas-cosas-entre-ellas-el-acuerdo-con-codelco",
-            "fecha": "2026-12-22T21:39:10+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "sin fines de lucro"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Crisis ambiental y reputacional en Los Bronces y acciones legales",
-        "resumen": "",
-        "articulos": [
+            "url": "https://www.ciperchile.cl/2026/12/22/radar-22-12-2026/?utm_source=rss&utm_medium=rss&utm_campaign=radar-22-12-2026",
+            "fecha": "2026-12-22T23:01:08+00:00"
+          },
           {
             "titular": "Cumbre reservada de la gran minería por crisis en Los Bronces: se advierte golpe reputacional al sector",
             "extracto": "",
@@ -261,7 +254,97 @@
             "grupo": "Claro",
             "lean": "no aplica",
             "url": "http://www.df.cl/empresas/mineria/sonami-convoca-a-directorio-extraordinario-por-la-crisis-de-anglo-american",
-            "fecha": "2026-12-22T21:36:26+00:00"
+            "fecha": "2026-12-22T22:49:23+00:00"
+          },
+          {
+            "titular": "Anglo American rebate dichos de la SMA: asegura que descargas se detuvieron y se abre a revisión de experto independiente",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/empresas/medio-ambiente/anglo-american-rebate-dichos-de-la-sma-asegura-que-descargas-se-detuvieron",
+            "fecha": "2026-12-22T22:49:09+00:00"
+          },
+          {
+            "titular": "Aguas Andinas enfrenta sobrecostos por emergencia de Los Bronces y buscará cobrarlos a la minera sin traspasarlos a los usuarios",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/empresas/industria/aguas-andinas-enfrenta-sobrecostos-por-emergencia-de-los-bronces-y-buscara",
+            "fecha": "2026-12-22T22:49:00+00:00"
+          },
+          {
+            "titular": "Ministro Mas tras nueva visita a Los Bronces: \"La emergencia todavía no se controla (...) falta mucho\"",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/empresas/medio-ambiente/ministro-mas-tras-nueva-visita-a-los-bronces-la-emergencia-todavia-no-se",
+            "fecha": "2026-12-22T22:48:37+00:00"
+          },
+          {
+            "titular": "Mañalich recomendó decretar Estado de Excepción Constitucional para la Cuenca del Mapocho",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/economia-y-politica/congreso/manalich-recomendo-decretar-estado-de-excepcion-constitucional-para-la",
+            "fecha": "2026-12-22T22:48:29+00:00"
+          },
+          {
+            "titular": "Equipo especial del Ministerio Público investiga derrame en Los Bronces: Se incautaron equipos y se estudia organigrama de la firma para determinar imputados",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/economia-y-politica/politica/ministerio-publico-presenta-equipo-especializado-contra-delitos-ambientales",
+            "fecha": "2026-12-22T22:48:20+00:00"
+          },
+          {
+            "titular": "SMA desmiente a Anglo American y confirma que Los Bronces sigue descargando 10 litros por segundo",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/empresas/medio-ambiente/sma-desmiente-a-anglo-american-y-confirma-que-los-bronces-sigue-descargando",
+            "fecha": "2026-12-22T22:48:04+00:00"
+          },
+          {
+            "titular": "El aterrizaje del CEO global de Anglo American en Chile: ofrece disculpas y asegura que \"hay mucho que hacer para asegurarnos de que esto no pase de nuevo\"",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/empresas/medio-ambiente/el-aterrizaje-del-ceo-global-de-anglo-american-en-chile-ofrece-disculpas-y",
+            "fecha": "2026-12-22T22:47:56+00:00"
+          },
+          {
+            "titular": "Arriesgan hasta 10 años de cárcel: CDE se querella contra CEO de Los Bronces y gerenta de Medio Ambiente de Anglo American",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/empresas/medio-ambiente/arriesgan-10-anos-de-carcel-cde-se-querella-contra-ceo-de-los-bronces-y",
+            "fecha": "2026-12-22T22:47:47+00:00"
+          },
+          {
+            "titular": "Expertos apuntan a que la crisis impactará en la recuperación de la producción de cobre en 2027",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/economia-y-politica/macro/expertos-apuntan-a-que-la-crisis-impactara-en-la-recuperacion-de-la",
+            "fecha": "2026-12-22T22:47:32+00:00"
+          },
+          {
+            "titular": "El mercado revisa escenarios: paralización de Los Bronces podría implicar una caída de la actividad económica durante enero",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/economia-y-politica/macro/el-mercado-revisa-escenarios-paralizacion-de-los-bronces-podria-implicar",
+            "fecha": "2026-12-22T22:47:24+00:00"
           },
           {
             "titular": "Fiscalía citará a declarar a CEO mundial de Anglo American por crisis en Los Bronces",
@@ -270,89 +353,8 @@
             "grupo": "Claro",
             "lean": "no aplica",
             "url": "http://www.df.cl/empresas/medio-ambiente/fiscalia-citara-a-declarar-a-ceo-mundial-de-anglo-american-por-crisis-en",
-            "fecha": "2026-12-22T21:30:03+00:00"
+            "fecha": "2026-12-22T22:39:35+00:00"
           },
-          {
-            "titular": "El intento del diputado Ruggero Cozzi (RN) de desmarcarse de su vínculo con Anglo American",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/22/el-intento-del-diputado-ruggero-cozzi-rn-de-desmarcarse-de-su-vinculo-con-anglo-american/",
-            "fecha": "2026-12-22T21:09:24+00:00"
-          },
-          {
-            "titular": "De las negociaciones con Codelco a la crisis de Los Bronces: las visitas del CEO global de Anglo American a Chile",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/22/de-las-negociaciones-con-codelco-a-la-crisis-de-los-bronces-las-visitas-del-ceo-global-de-anglo-american-a-chile/",
-            "fecha": "2026-12-22T20:57:37+00:00"
-          },
-          {
-            "titular": "DF al Cierre | CDE se querella contra ejecutivos de Anglo y SMA y empresa difieren sobre descargas",
-            "extracto": "",
-            "medio": "Diario Financiero",
-            "grupo": "Claro",
-            "lean": "no aplica",
-            "url": "http://www.df.cl/df-stream/podcast/df-al-cierre-cde-se-querella-contra-ejecutivos-de-anglo-y-sma-y-empresa",
-            "fecha": "2026-12-22T19:52:51+00:00"
-          },
-          {
-            "titular": "Los Bronces: Quién es quién en la plana mayor de Anglo American en Chile y lo que investiga la SMA",
-            "extracto": "",
-            "medio": "Ex-Ante",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/negocios/perfil-ejecutivos-los-bronces-anglo-chile/",
-            "fecha": "2026-12-22T19:30:31+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "Claro",
-          "independiente"
-        ],
-        "cobertura_unilateral": false
-      },
-      {
-        "titulo_neutral": "Iniciativas de empresas chilenas en el extranjero y regiones",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Empresa de Aysén Trivalora convierte residuos salmoneros en madera plástica y apunta a la industria agrícola y petrolera de Argentina",
-            "extracto": "",
-            "medio": "Diario Financiero",
-            "grupo": "Claro",
-            "lean": "no aplica",
-            "url": "http://www.df.cl/regiones/aysen/empresas/trivalora-la-empresa-que-convierte-residuos-salmoneros-de-aysen-en-madera",
-            "fecha": "2026-12-22T21:32:33+00:00"
-          },
-          {
-            "titular": "Firma de nutrición animal Segra invierte US$ 3,2 millones para ampliar 85% capacidad de su planta en Purranque",
-            "extracto": "",
-            "medio": "Diario Financiero",
-            "grupo": "Claro",
-            "lean": "no aplica",
-            "url": "http://www.df.cl/regiones/los-lagos/empresas/la-firma-de-nutricion-animal-segra-invierte-us-3-2-millones-para-ampliar",
-            "fecha": "2026-12-22T20:58:03+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "Claro"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Contaminacion del rio Mapocho y afectacion en laguna de Club de Golf Los Leones",
-        "resumen": "",
-        "articulos": [
           {
             "titular": "Club de Golf Los Leones reporta muerte de cisnes, patos y peces en su laguna tras contaminación del río Mapocho",
             "extracto": "",
@@ -360,80 +362,72 @@
             "grupo": "Claro",
             "lean": "no aplica",
             "url": "http://www.df.cl/empresas/industria/club-de-golf-los-leones-reporta-muerte-de-cisnes-patos-y-peces-en-su",
-            "fecha": "2026-12-22T21:21:45+00:00"
+            "fecha": "2026-12-22T22:37:53+00:00"
           },
           {
-            "titular": "Contaminación del río Mapocho: por qué las plantas de agua potable no están preparadas para eliminar el exceso de manganeso",
+            "titular": "“Perfectamente podría ser algún tipo de contaminación”: Experto analiza registro del Mapocho que ya mostraba intensa coloración verde en enero",
             "extracto": "",
             "medio": "The Clinic",
             "grupo": "independiente",
             "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/22/contaminacion-del-rio-mapocho-por-que-las-plantas-de-agua-potable-no-estan-preparadas-para-eliminar-el-exceso-de-manganeso/",
-            "fecha": "2026-12-22T20:50:17+00:00"
-          },
-          {
-            "titular": "¿Emergencia contenida? Las contradicciones del Gobierno ante la crisis ambiental que dejaron en evidencia la descoordinación del gabinete",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/22/emergencia-contenida-las-contradicciones-del-gobierno-ante-la-crisis-ambiental-que-dejaron-en-evidencia-la-descoordinacion-del-gabinete/",
-            "fecha": "2026-12-22T20:33:16+00:00"
+            "url": "https://www.theclinic.cl/2026/12/22/perfectamente-podria-ser-algun-tipo-de-contaminacion-experto-analiza-registro-del-mapocho-que-ya-mostraba-intensa-coloracion-verde-en-enero/",
+            "fecha": "2026-12-22T22:15:44+00:00"
           }
         ],
         "leans_presentes": [
           "no aplica"
         ],
         "grupos_presentes": [
+          "independiente",
           "Claro",
-          "independiente"
+          "sin fines de lucro"
         ],
         "cobertura_unilateral": false
       },
       {
-        "titulo_neutral": "Financiamiento y proyecto para TVN en el Congreso",
-        "resumen": "",
+        "titulo_neutral": "Aprobacion de la reforma al mercado de capitales",
+        "resumen": "La Cámara Baja aprobó de forma definitiva las modificaciones introducidas por el Senado a un importante proyecto financiero. Con esta votación, la iniciativa completó su tramitación en el Congreso y quedó lista para su promulgación oficial. Los analistas económicos centran ahora su atención en los detalles prácticos de su puesta en marcha.",
         "articulos": [
           {
-            "titular": "Cámara aprueba inyectar US$ 12 millones a TVN y aporte queda en manos del Senado",
+            "titular": "Aprobación de reforma al mercado de capitales: Las 10 claves del segundo gran proyecto económico de Quiroz",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/negocios/mk4-claves-gobierno-quiroz-reforma/",
+            "fecha": "2026-12-22T23:06:51+00:00"
+          },
+          {
+            "titular": "MK4 a ley: Congreso despacha la reforma al mercado de capitales tras aprobación en la Cámara de Diputados",
             "extracto": "",
             "medio": "Diario Financiero",
             "grupo": "Claro",
             "lean": "no aplica",
-            "url": "http://www.df.cl/empresas/industria/camara-aprueba-inyectar-us-12-millones-a-tvn-y-aporte-queda-en-manos-del",
-            "fecha": "2026-12-22T21:17:12+00:00"
-          },
-          {
-            "titular": "La rebelión republicana que puso contra las cuerdas el financiamiento de TVN, pese a las presiones del ministro Arenas",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/22/la-rebelion-republicana-que-puso-contra-las-cuerdas-el-financiamiento-de-tvn-pese-a-las-presiones-del-ministro-arenas/",
-            "fecha": "2026-12-22T21:02:06+00:00"
+            "url": "http://www.df.cl/mercados/bolsa-monedas/camara-de-diputados-aprueba-modificaciones-del-senado-y-despacha-mk4-a-ley",
+            "fecha": "2026-12-22T23:01:45+00:00"
           }
         ],
         "leans_presentes": [
           "no aplica"
         ],
         "grupos_presentes": [
-          "Claro",
-          "independiente"
+          "independiente",
+          "Claro"
         ],
         "cobertura_unilateral": false
       },
       {
-        "titulo_neutral": "Adquisicion de Agunsa Almacenes de Carga por grupo peruano Andino",
-        "resumen": "",
+        "titulo_neutral": "Ratificacion de Juan Andres Fontaine en el Banco Central",
+        "resumen": "Una ex autoridad gubernamental asumió el compromiso de velar estrictamente por la independencia de la entidad monetaria central. Se prevé que lidere dicha institución a partir de febrero próximo, una vez concluya el mandato de la actual directora.",
         "articulos": [
           {
-            "titular": "Grupo peruano Andino adquiere el 50% de Agunsa Almacenes de Carga para operar en el aeropuerto de Santiago",
+            "titular": "Por amplio margen, el Senado ratifica al economista Juan Andrés Fontaine como consejero del Banco Central",
             "extracto": "",
             "medio": "Diario Financiero",
             "grupo": "Claro",
             "lean": "no aplica",
-            "url": "http://www.df.cl/df-sud/grupo-peruano-andino-adquiere-el-50-de-agunsa-almacenes-de-carga-para",
-            "fecha": "2026-12-22T21:13:26+00:00"
+            "url": "http://www.df.cl/economia-y-politica/congreso/comision-de-hacienda-del-senado-respalda-nominacion-de-juan-andres-fontaine",
+            "fecha": "2026-12-22T22:42:31+00:00"
           }
         ],
         "leans_presentes": [
@@ -445,18 +439,53 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Evolucion del IPSA y mercados financieros",
-        "resumen": "",
+        "titulo_neutral": "Capitalizacion de TVN",
+        "resumen": "La Cámara Alta respaldó de forma definitiva el informe emanado de una comisión mixta, permitiendo que la iniciativa quede lista para su promulgación. Para recibir los fondos aprobados, la señal de televisión estatal deberá entregar informes financieros periódicos a la cartera de Hacienda. Además, la administración central se comprometió a impulsar una modificación estructural en los mecanismos de financiamiento del medio durante el año 2027.",
         "articulos": [
           {
-            "titular": "IPSA cierra con un leve repunte de último minuto pese a nueva tensión comercial y el recrudecimiento del conflicto en Medio Oriente",
+            "titular": "TVN recibirá hasta US$ 12 millones del Estado tras aprobación del Senado",
             "extracto": "",
             "medio": "Diario Financiero",
             "grupo": "Claro",
             "lean": "no aplica",
-            "url": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-3xvvu",
-            "fecha": "2026-12-22T21:10:35+00:00"
-          },
+            "url": "http://www.df.cl/empresas/industria/camara-aprueba-inyectar-us-12-millones-a-tvn-y-aporte-queda-en-manos-del",
+            "fecha": "2026-12-22T22:32:35+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "Claro"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Plazo para plan del Proyecto 5G de WOM",
+        "resumen": "Las autoridades sectoriales manifestaron confianza en concluir una importante iniciativa tecnológica hacia finales de diciembre, aunque reconocieron que existen circunstancias imprevistas bajo revisión. Por su parte, la empresa de telecomunicaciones involucrada proyecta finalizar la instalación total de la red durante el primer mes del próximo año.",
+        "articulos": [
+          {
+            "titular": "A días del plazo final: Subtel se abre a que WOM presente un plan para completar su Proyecto 5G en 2027",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/empresas/industria/a-dias-del-plazo-final-subtel-abre-la-puerta-a-un-plan-de-cumplimiento",
+            "fecha": "2026-12-22T22:20:13+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "Claro"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Riesgos de custodia de criptomonedas",
+        "resumen": "Un especialista en ciberseguridad señaló que la falta de confianza de los inversores locales en el mercado criptográfico no recae en el activo digital en sí. El experto indicó que las principales aprehensiones de los usuarios están relacionadas con la seguridad y solidez de las entidades encargadas de custodiar dichos fondos.",
+        "articulos": [
           {
             "titular": "Más allá de la caída del bitcoin: los riesgos de custodia que inquietan a los inversionistas chilenos",
             "extracto": "",
@@ -464,7 +493,7 @@
             "grupo": "Claro",
             "lean": "no aplica",
             "url": "http://www.df.cl/mercados/bolsa-monedas/mas-alla-de-la-caida-del-bitcoin-los-riesgos-de-custodia-que-inquietan-a",
-            "fecha": "2026-12-22T20:14:09+00:00"
+            "fecha": "2026-12-22T22:11:29+00:00"
           }
         ],
         "leans_presentes": [
@@ -478,34 +507,34 @@
     ],
     "actualidad": [
       {
-        "titular": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+        "titular": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+        "medio": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+        "fecha": "2026-12-23T00:18:25+00:00"
+      },
+      {
+        "titular": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+        "medio": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+        "fecha": "2026-12-23T00:00:00+00:00"
+      },
+      {
+        "titular": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation - Reuters",
+        "medio": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5",
+        "fecha": "2026-12-22T23:49:00+00:00"
+      },
+      {
+        "titular": "Trump confirms deal to sell historic building near White House to his library foundation",
         "medio": "BBC",
-        "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-        "fecha": "2026-12-22T21:32:03+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+        "fecha": "2026-12-22T23:41:27+00:00"
       },
       {
-        "titular": "Father tries to build a life in Spain after Israel killed his wife and son",
-        "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
-        "fecha": "2026-12-22T21:31:52+00:00"
-      },
-      {
-        "titular": "Are Hezbollah protests an existential fight?",
-        "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
-        "fecha": "2026-12-22T21:26:19+00:00"
-      },
-      {
-        "titular": "Blackouts and high prices dim Christmas in Cuba",
-        "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
-        "fecha": "2026-12-22T21:21:46+00:00"
-      },
-      {
-        "titular": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
-        "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
-        "fecha": "2026-12-22T21:19:02+00:00"
+        "titular": "Argentine court convicts six in Maradona homicide trial, doctor gets 10 years - Reuters",
+        "medio": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdXByLWtRc251cWFkSnQydHVTOU1nYU1zb096Nml3M2tXMXdpbERKM3d2dkFyZF9nTDl3S2xFczJIZEo4aWNsaVRrUmMyYUFxYzhiLTEyN3U4Y0VzR09tcDNmNlBKTmFRQjRtVml0UTBwdW1JejFmSEhMUVduNXl1NUxybERoVDBWZld1bjI5WTJkQlVES2FpeFVUTXhsalBhRFNmNjdhdnA?oc=5",
+        "fecha": "2026-12-22T23:20:49+00:00"
       }
     ]
   },
@@ -896,13 +925,13 @@
           {
             "fecha": "2026-12-22T21:00:00",
             "valor": 254.42
+          },
+          {
+            "fecha": "2026-12-23T00:00:00",
+            "valor": 254.42
           }
         ],
         "6M": [
-          {
-            "fecha": "2026-06-26",
-            "valor": 254.66
-          },
           {
             "fecha": "2026-06-29",
             "valor": 258.51
@@ -1189,6 +1218,10 @@
           },
           {
             "fecha": "2026-12-22",
+            "valor": 254.42
+          },
+          {
+            "fecha": "2026-12-23",
             "valor": 254.42
           }
         ],
@@ -1964,13 +1997,13 @@
           {
             "fecha": "2026-12-22",
             "valor": 254.42
+          },
+          {
+            "fecha": "2026-12-23",
+            "valor": 254.42
           }
         ],
         "1A": [
-          {
-            "fecha": "2025-12-23",
-            "valor": 205.78
-          },
           {
             "fecha": "2025-12-24",
             "valor": 207.78
@@ -2761,6 +2794,10 @@
           },
           {
             "fecha": "2026-12-22",
+            "valor": 254.42
+          },
+          {
+            "fecha": "2026-12-23",
             "valor": 254.42
           }
         ],
@@ -3802,7 +3839,7 @@
             "valor": 254.11
           },
           {
-            "fecha": "2026-12-22",
+            "fecha": "2026-12-23",
             "valor": 254.42
           }
         ],
@@ -5888,25 +5925,34 @@
             "valor": 254.11
           },
           {
-            "fecha": "2026-12-22",
+            "fecha": "2026-12-23",
             "valor": 254.42
           }
         ]
       },
       "riesgo_retorno": {
         "retorno_anual_pct": {
-          "1A": 22.735711739783238,
-          "3A": 17.840505132023754,
-          "5A": 8.628513677852112,
-          "10A": 8.264571889707684
+          "1A": 23.65486297210977,
+          "3A": 17.62339788918199,
+          "5A": 8.623590184563357,
+          "10A": 8.262213328331015
         },
-        "volatilidad_anual_pct": 24.284974261829724,
+        "volatilidad_anual_pct": 24.26559239513977,
         "caida_maxima_5a_pct": -22.06923034724888
       },
       "noticias": [
         {
+          "titular": "Johnson & Johnson (JNJ) Stock Could Be 47% Below Fair Value Despite Myeloma Trial Data",
+          "extracto": "Las acciones de Johnson & Johnson han experimentado un crecimiento notable impulsado por avances en oncología y tecnología médica, lo que genera dudas sobre si su valoración actual está justificada por su generación de efectivo.",
+          "medio": "Yahoo Finance",
+          "grupo": "sin-clasificar",
+          "lean": "sin-clasificar",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-stock-could-220950602.html?.tsrc=rss",
+          "fecha": "2026-12-22T22:09:50+00:00"
+        },
+        {
           "titular": "What Is Johnson & Johnson (JNJ) Betting On With Its $1.1 Billion AI Cancer Deal?",
-          "extracto": "Johnson y Johnson se asoció con VERAXA Biotech en un acuerdo de hasta mil cien millones de dólares para desarrollar terapias contra el cáncer mediante inteligencia artificial. La colaboración busca combinar plataformas tecnológicas de descubrimiento de anticuerpos con la experiencia comercial y de desarrollo oncológico de la farmacéutica.",
+          "extracto": "Johnson & Johnson cerró una alianza estratégica valorada en hasta mil cien millones de dólares con VERAXA Biotech para desarrollar terapias oncológicas avanzadas utilizando inteligencia artificial.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5915,7 +5961,7 @@
         },
         {
           "titular": "Sector Update: Healthcare Stocks Advance Late Afternoon",
-          "extracto": "Las acciones del sector sanitario registraron ganancias hacia el final de la tarde del martes, impulsadas por un incremento en el índice bursátil correspondiente. Este movimiento refleja una tendencia positiva general en el mercado de la salud durante dicha jornada.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5924,7 +5970,7 @@
         },
         {
           "titular": "Sector Update: Healthcare Stocks Higher Tuesday Afternoon",
-          "extracto": "El sector de la salud experimentó un repunte en la tarde del martes, reflejado en el aumento de los principales índices bursátiles especializados. Dicho incremento destaca el buen desempeño de las empresas farmacéuticas y de servicios médicos en ese periodo.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5933,21 +5979,12 @@
         },
         {
           "titular": "Texas Appeals Court Sides With Johnson & Johnson, Kenvue Inc. in Tylenol-Autism Case",
-          "extracto": "Un tribunal de apelaciones de Texas ratificó la decisión previa de desestimar una demanda en contra de la empresa Johnson y Johnson. Con este fallo, la compañía resulta favorecida al mantenerse la anulación del proceso judicial en su contra.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
           "url": "https://finance.yahoo.com/healthcare/articles/texas-appeals-court-sides-johnson-154754296.html?.tsrc=rss",
           "fecha": "2026-12-22T15:47:54+00:00"
-        },
-        {
-          "titular": "Tuesday’s Biggest Dividend Stock Calls from Wall Street: Accenture, Johnson & Johnson, Verizon and More",
-          "extracto": "Varias firmas financieras ajustaron sus calificaciones sobre importantes corporaciones como Verizon, Accenture y Chubb en Wall Street. Estos cambios de recomendación buscan orientar a los inversores sobre el riesgo y el valor real de los dividendos ofrecidos por estas compañías.",
-          "medio": "Yahoo Finance",
-          "grupo": "sin-clasificar",
-          "lean": "sin-clasificar",
-          "url": "https://247wallst.com/investing/2026/12/22/tuesdays-biggest-dividend-stock-calls-from-wall-street-accenture-johnson-johnson-verizon-and-more/?.tsrc=rss",
-          "fecha": "2026-12-22T13:54:15+00:00"
         }
       ],
       "fundamentales": {
@@ -6394,7 +6431,7 @@
         "payout_ratio_pct": 80.12139605462824,
         "maximo_52s": 285.91,
         "minimo_52s": 204.31,
-        "beta": 0.4202270028369328
+        "beta": 0.420229353782239
       }
     },
     {
@@ -6783,13 +6820,13 @@
           {
             "fecha": "2026-12-22T21:00:00",
             "valor": 93.28
+          },
+          {
+            "fecha": "2026-12-23T00:00:00",
+            "valor": 93.28
           }
         ],
         "6M": [
-          {
-            "fecha": "2026-06-26",
-            "valor": 82.63
-          },
           {
             "fecha": "2026-06-29",
             "valor": 82.65
@@ -7076,6 +7113,10 @@
           },
           {
             "fecha": "2026-12-22",
+            "valor": 93.28
+          },
+          {
+            "fecha": "2026-12-23",
             "valor": 93.28
           }
         ],
@@ -7851,13 +7892,13 @@
           {
             "fecha": "2026-12-22",
             "valor": 93.28
+          },
+          {
+            "fecha": "2026-12-23",
+            "valor": 93.28
           }
         ],
         "1A": [
-          {
-            "fecha": "2025-12-23",
-            "valor": 69.87
-          },
           {
             "fecha": "2025-12-24",
             "valor": 70.11
@@ -8648,6 +8689,10 @@
           },
           {
             "fecha": "2026-12-22",
+            "valor": 93.28
+          },
+          {
+            "fecha": "2026-12-23",
             "valor": 93.28
           }
         ],
@@ -9689,7 +9734,7 @@
             "valor": 93.38
           },
           {
-            "fecha": "2026-12-22",
+            "fecha": "2026-12-23",
             "valor": 93.28
           }
         ],
@@ -11775,25 +11820,34 @@
             "valor": 93.38
           },
           {
-            "fecha": "2026-12-22",
+            "fecha": "2026-12-23",
             "valor": 93.28
           }
         ]
       },
       "riesgo_retorno": {
         "retorno_anual_pct": {
-          "1A": 32.884423855024636,
-          "3A": 16.94316186662901,
-          "5A": 9.893324173154138,
-          "10A": 8.467109931214601
+          "1A": 33.53150736757413,
+          "3A": 16.63657295834917,
+          "5A": 9.887646702949437,
+          "10A": 8.464691340804166
         },
-        "volatilidad_anual_pct": 21.657886007334675,
+        "volatilidad_anual_pct": 21.646374928797346,
         "caida_maxima_5a_pct": -19.52221545952526
       },
       "noticias": [
         {
+          "titular": "Better Buy in 2027: Coca-Cola (KO) or PepsiCo (PEP)?",
+          "extracto": "",
+          "medio": "Yahoo Finance",
+          "grupo": "sin-clasificar",
+          "lean": "sin-clasificar",
+          "url": "https://www.fool.com/investing/2026/12/22/better-buy-in-2027-coca-cola-ko-or-pepsico-pep/?.tsrc=rss",
+          "fecha": "2026-12-22T21:45:02+00:00"
+        },
+        {
           "titular": "Coca-Cola (KO) Stock May Trade Near Fair Value After Nordic Bottling Shift",
-          "extracto": "Las acciones de Coca-Cola han registrado un fuerte crecimiento acumulado en cinco años, lo que genera dudas entre los inversores sobre si su valoración actual está justificada por sus futuros flujos de efectivo. El análisis bursátil actual se centra en determinar si la empresa podrá sostener este rendimiento a largo plazo.",
+          "extracto": "Las acciones de Coca-Cola han registrado un fuerte incremento plurianual, lo que genera dudas entre los inversores sobre si su valoración actual está justificada por los flujos de caja futuros. Este análisis de su desempeño a largo plazo es clave para determinar la sostenibilidad de su precio actual en el mercado.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -11802,7 +11856,7 @@
         },
         {
           "titular": "Green Tea Market Forecast to Grow from $18.0 Billion (2025) to $29.8 Billion by 2034, Profiling ITO EN, Coca-Cola, Kirin & 18 Other Key Players",
-          "extracto": "El mercado mundial del té verde está experimentando un aumento en su demanda impulsado por la creciente conciencia sobre la salud y la popularidad de nuevas variedades y formatos listos para consumir. La región de Asia-Pacífico se posiciona como la zona con mayor volumen de ventas a nivel global.",
+          "extracto": "El mercado global del té verde muestra un crecimiento impulsado por la mayor conciencia sobre la salud, la diversificación de sabores y la popularidad de los formatos listos para consumir. Un nuevo informe proyecta una expansión continua del sector hasta 2034, siendo la región de Asia-Pacífico la de mayor peso.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -11811,7 +11865,7 @@
         },
         {
           "titular": "Kimberly-Clark vs. Coca-Cola: Which Consumer Staples Company Is Seeing a Better Revenue Trend?",
-          "extracto": "Los ingresos trimestrales de Kimberly-Clark experimentaron caídas constantes durante varios periodos recientes, mientras que los de Coca-Cola alcanzaron su punto máximo a mediados de año.",
+          "extracto": "Durante los últimos periodos analizados, los ingresos de Kimberly-Clark experimentaron caídas constantes, mientras que las ventas de Coca-Cola alcanzaron su punto máximo a mediados de año. Esta evolución financiera refleja trayectorias divergentes entre ambas compañías de consumo masivo.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -11820,21 +11874,12 @@
         },
         {
           "titular": "Costco Or Coca-Cola Stock? 47x Vs 27x Profit",
-          "extracto": "Una comparativa financiera muestra que Costco cotiza a un múltiplo de beneficios superior al de Coca-Cola, aunque presenta un valor menor en relación con sus ventas totales debido a su modelo de negocio basado en membresías. Ambas compañías sufrieron descensos bursátiles significativos durante la crisis financiera de 2008 y 2009.",
+          "extracto": "Una comparativa financiera revela que Costco cotiza a un múltiplo de beneficios significativamente mayor que Coca-Cola, a pesar de registrar valoraciones más bajas en relación con sus ventas debido a su modelo de negocio basado en membresías. Ambas empresas mostraron una alta vulnerabilidad bursátil durante la crisis financiera global de 2008-2009.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
           "url": "https://www.trefis.com/stock/cost/articles/637232/costco-or-coca-cola-stock-47x-vs-27x-profit/2026-12-21?.tsrc=rss",
           "fecha": "2026-12-22T15:10:24+00:00"
-        },
-        {
-          "titular": "Better Dividend Stock to Buy Before the End of the Year With $1,000: Coca-Cola or Realty Income?",
-          "extracto": "Ambos títulos representan opciones de inversión atractivas en el mercado, aunque uno de ellos presenta mejores perspectivas fundamentales que el otro.",
-          "medio": "Yahoo Finance",
-          "grupo": "sin-clasificar",
-          "lean": "sin-clasificar",
-          "url": "https://www.fool.com/investing/2026/12/21/better-dividend-stock-to-buy-before-the-end-of-the-year-with-1000-coca-cola-or-realty-income/?.tsrc=rss",
-          "fecha": "2026-12-22T04:20:02+00:00"
         }
       ],
       "fundamentales": {
@@ -12365,7 +12410,7 @@
         "payout_ratio_pct": 61.764705882352935,
         "maximo_52s": 99.86,
         "minimo_52s": 67.54,
-        "beta": 0.5800753226722455
+        "beta": 0.5800766801106672
       }
     },
     {
@@ -12375,10 +12420,6 @@
       "var_dia_pct": -4.6841,
       "serie_precio": {
         "1M": [
-          {
-            "fecha": "2026-11-23T00:00:00",
-            "valor": 140.22
-          },
           {
             "fecha": "2026-11-24T00:00:00",
             "valor": 128.62
@@ -12778,13 +12819,13 @@
           {
             "fecha": "2026-12-22T21:00:00",
             "valor": 140.61
+          },
+          {
+            "fecha": "2026-12-23T00:00:00",
+            "valor": 140.61
           }
         ],
         "6M": [
-          {
-            "fecha": "2026-06-26",
-            "valor": 196.65
-          },
           {
             "fecha": "2026-06-29",
             "valor": 204.78
@@ -13303,6 +13344,10 @@
           },
           {
             "fecha": "2026-12-22",
+            "valor": 140.61
+          },
+          {
+            "fecha": "2026-12-23",
             "valor": 140.61
           }
         ],
@@ -14310,13 +14355,13 @@
           {
             "fecha": "2026-12-22",
             "valor": 140.61
+          },
+          {
+            "fecha": "2026-12-23",
+            "valor": 140.61
           }
         ],
         "1A": [
-          {
-            "fecha": "2025-12-23",
-            "valor": 101.65
-          },
           {
             "fecha": "2025-12-24",
             "valor": 102.05
@@ -15339,6 +15384,10 @@
           },
           {
             "fecha": "2026-12-22",
+            "valor": 140.61
+          },
+          {
+            "fecha": "2026-12-23",
             "valor": 140.61
           }
         ],
@@ -16384,7 +16433,7 @@
             "valor": 148.74
           },
           {
-            "fecha": "2026-12-22",
+            "fecha": "2026-12-23",
             "valor": 140.61
           }
         ],
@@ -18474,25 +18523,25 @@
             "valor": 148.74
           },
           {
-            "fecha": "2026-12-22",
+            "fecha": "2026-12-23",
             "valor": 140.61
           }
         ]
       },
       "riesgo_retorno": {
         "retorno_anual_pct": {
-          "1A": 38.86414137789802,
-          "3A": 30.45641009734432,
-          "5A": 18.54776705767851,
-          "10A": 26.344553048915298
+          "1A": 38.358338527549705,
+          "3A": 30.173853862816568,
+          "5A": 18.5367213490913,
+          "10A": 26.336447758622562
         },
-        "volatilidad_anual_pct": 55.672256834041754,
+        "volatilidad_anual_pct": 55.671911272535255,
         "caida_maxima_5a_pct": -44.9220046465317
       },
       "noticias": [
         {
           "titular": "Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund",
-          "extracto": "Amazon suministra capacidad de computacion a creadores de inteligencia artificial, mientras que el fondo iShares Semiconductor invierte en los fabricantes de chips que sustentan dichos centros de datos. Esta relacion conecta de forma directa el desarrollo tecnologico con la infraestructura fisica que lo hace posible.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18501,7 +18550,7 @@
         },
         {
           "titular": "S&P 500 Sectors Look Mixed Heading Into Year-End — Here’s What Will Change That in Early 2027",
-          "extracto": "Los once sectores bursatiles muestran resultados diversos durante el año 2026. Analizar estos rendimientos junto con fondos cotizados especificos permite evaluar con mayor precision el estado general del mercado accionario estadounidense.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18510,7 +18559,7 @@
         },
         {
           "titular": "Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyond)",
-          "extracto": "La firma Thiel Macro convirtio un fondo especializado en semiconductores en su inversion principal durante el tercer trimestre. Esta decision destaca la relevancia estrategica que poseen los fabricantes de microprocesadores para los grandes inversores.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18518,22 +18567,22 @@
           "fecha": "2026-12-13T10:32:02+00:00"
         },
         {
-          "titular": "Should You Buy the iShares Semiconductor ETF After Its 38% Crash? The Answer Might Surprise You.",
-          "extracto": "Numerosas empresas de semiconductores que impulsaron previamente el crecimiento de la inteligencia artificial experimentan caidas significativas en su valor bursatil. Este fenomeno refleja la alta volatilidad que afecta al sector tecnologico actual.",
-          "medio": "Yahoo Finance",
-          "grupo": "sin-clasificar",
-          "lean": "sin-clasificar",
-          "url": "https://www.fool.com/investing/2026/12/12/should-you-buy-ishares-semiconductor-etf-after-38-crash-answer-surprise-you/?.tsrc=rss",
-          "fecha": "2026-12-12T13:55:02+00:00"
-        },
-        {
           "titular": "3 ETFs That Hold Micron In Very Different Ways",
-          "extracto": "Invertir directamente en Micron Technology expone el patrimonio a fluctuaciones severas derivadas de sus elevados costos operativos y ganancias no monetarias. En contraste, adquirir la empresa a traves de un fondo diversificado ayuda a mitigar el impacto de dichos riesgos especificos.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-hold-micron-very-151002594.html?.tsrc=rss",
           "fecha": "2026-12-22T15:10:02+00:00"
+        },
+        {
+          "titular": "Stocks Pressured as Chipmakers Retreat on US Export Restrictions",
+          "extracto": "",
+          "medio": "Yahoo Finance",
+          "grupo": "sin-clasificar",
+          "lean": "sin-clasificar",
+          "url": "https://www.barchart.com/story/news/9396412/stocks-pressured-as-chipmakers-retreat-on-us-export-restrictions?.tsrc=rss",
+          "fecha": "2026-12-22T15:07:24+00:00"
         }
       ]
     },
@@ -18544,14 +18593,6 @@
       "var_dia_pct": 1.0573,
       "serie_precio": {
         "1M": [
-          {
-            "fecha": "2026-11-22T22:00:00",
-            "valor": 210
-          },
-          {
-            "fecha": "2026-11-22T23:00:00",
-            "valor": 210
-          },
           {
             "fecha": "2026-11-23T03:00:00",
             "valor": 210
@@ -19111,13 +19152,13 @@
           {
             "fecha": "2026-12-22T21:00:00",
             "valor": 212.19
+          },
+          {
+            "fecha": "2026-12-23T00:00:00",
+            "valor": 212.19
           }
         ],
         "6M": [
-          {
-            "fecha": "2026-06-26",
-            "valor": 238.53
-          },
           {
             "fecha": "2026-06-29",
             "valor": 247.15
@@ -19608,6 +19649,10 @@
           },
           {
             "fecha": "2026-12-22",
+            "valor": 212.19
+          },
+          {
+            "fecha": "2026-12-23",
             "valor": 212.19
           }
         ],
@@ -20587,13 +20632,13 @@
           {
             "fecha": "2026-12-22",
             "valor": 212.19
+          },
+          {
+            "fecha": "2026-12-23",
+            "valor": 212.19
           }
         ],
         "1A": [
-          {
-            "fecha": "2025-12-23",
-            "valor": 249.23
-          },
           {
             "fecha": "2025-12-24",
             "valor": 251.6
@@ -21588,6 +21633,10 @@
           },
           {
             "fecha": "2026-12-22",
+            "valor": 212.19
+          },
+          {
+            "fecha": "2026-12-23",
             "valor": 212.19
           }
         ],
@@ -22629,7 +22678,7 @@
             "valor": 210.01
           },
           {
-            "fecha": "2026-12-22",
+            "fecha": "2026-12-23",
             "valor": 212.19
           }
         ],
@@ -24715,25 +24764,43 @@
             "valor": 210.01
           },
           {
-            "fecha": "2026-12-22",
+            "fecha": "2026-12-23",
             "valor": 212.19
           }
         ]
       },
       "riesgo_retorno": {
         "retorno_anual_pct": {
-          "1A": -14.648404077576316,
-          "3A": 9.42227283053052,
-          "5A": 3.583592509759681,
-          "10A": 15.756260504412056
+          "1A": -14.87115610068498,
+          "3A": 9.703978890704445,
+          "5A": 3.581595240064317,
+          "10A": 15.751613941559771
         },
-        "volatilidad_anual_pct": 40.29626585597333,
+        "volatilidad_anual_pct": 40.2948228875396,
         "caida_maxima_5a_pct": -44.49876376713868
       },
       "noticias": [
         {
+          "titular": "Take Two Interactive Software (TTWO) Issued Takedowns Over An Unofficial AI Built PC Build",
+          "extracto": "Take-Two Interactive ha emitido avisos de retirada contra una versión no oficial para PC de Grand Theft Auto VI desarrollada por aficionados mediante inteligencia artificial. La compañía busca frenar la distribución ilegal de este proyecto que adaptaba código filtrado previamente.",
+          "medio": "Yahoo Finance",
+          "grupo": "sin-clasificar",
+          "lean": "sin-clasificar",
+          "url": "https://finance.yahoo.com/technology/ai/articles/two-interactive-software-ttwo-issued-231417329.html?.tsrc=rss",
+          "fecha": "2026-12-22T23:14:17+00:00"
+        },
+        {
+          "titular": "Take-Two Interactive (TTWO) Rises As Market Takes a Dip: Key Facts",
+          "extracto": "Las acciones de Take-Two Interactive experimentaron un incremento del 1,05% al cerrar su última sesión bursátil en 212,18 dólares.",
+          "medio": "Yahoo Finance",
+          "grupo": "sin-clasificar",
+          "lean": "sin-clasificar",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-ttwo-rises-market-215004117.html?.tsrc=rss",
+          "fecha": "2026-12-22T21:50:04+00:00"
+        },
+        {
           "titular": "MSGM vs. TTWO: Which Stock Is the Better Value Option?",
-          "extracto": "Se evalua cual de las dos acciones de videojuegos ofrece una opcion de valor mas atractiva para los inversores.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -24742,7 +24809,7 @@
         },
         {
           "titular": "Unity vs. Take-Two: Which Gaming Stock Is the Better Buy Right Now?",
-          "extracto": "Ambas empresas de videojuegos llegan a 2027 con catalizadores importantes, enfrentando el impulso publicitario de Unity frente al esperado lanzamiento de GTA VI por parte de Take-Two.",
+          "extracto": "Los analistas comparan el rendimiento bursátil de dos empresas del sector de los videojuegos ante catalizadores importantes previstos para 2027. Por un lado se valora el crecimiento publicitario basado en inteligencia artificial y por otro el esperado lanzamiento comercial de un título principal.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -24751,30 +24818,12 @@
         },
         {
           "titular": "Wall Street Analysts Believe Take-Two (TTWO) Could Rally 39.61%: Here's is How to Trade",
-          "extracto": "Las estimaciones de los analistas financieros sugieren un potencial de crecimiento significativo para los titulos de Take-Two, respaldado por revisiones al alza en las expectativas de ganancias.",
+          "extracto": "Las estimaciones financieras para Take-Two sugieren un potencial de revalorización significativo en el valor de sus acciones. Este optimismo se ve respaldado por revisiones al alza en las previsiones de beneficios por parte de los expertos del sector.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
           "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-believe-two-135504542.html?.tsrc=rss",
           "fecha": "2026-12-22T13:55:04+00:00"
-        },
-        {
-          "titular": "Take-Two Is Down 19% From Its July High Despite GTA VI’s Record Launch. Will $200 Hold?",
-          "extracto": "A pesar de registrar ventas historicas sin precedentes durante su primer dia en el mercado, el valor de las acciones de Take-Two ha disminuido notablemente desde su pico alcanzado en julio.",
-          "medio": "Yahoo Finance",
-          "grupo": "sin-clasificar",
-          "lean": "sin-clasificar",
-          "url": "https://www.tikr.com/blog/take-two-is-down-23-from-its-july-high-despite-gta-vis-record-launch-will-200-hold?ref=yahoofinance&tlnk=yf-261221-9w4648rm&.tsrc=rss",
-          "fecha": "2026-12-21T10:13:29+00:00"
-        },
-        {
-          "titular": "Ramsey: ‘13% of America Took the Day Off to Play a Video Game’ as GTA 6 Sells a Record $3.79 Billion in One Day",
-          "extracto": "El lanzamiento de un nuevo titulo genero controversia publica y debate financiero, mientras los accionistas de la empresa experimentaban perdidas a pesar de la magnitud del evento.",
-          "medio": "Yahoo Finance",
-          "grupo": "sin-clasificar",
-          "lean": "sin-clasificar",
-          "url": "https://247wallst.com/personal-finance/2026/12/19/ramsey-13-of-america-took-the-day-off-to-play-a-video-game-as-gta-6-sells-a-record-3-79-billion-in-one-day/?.tsrc=rss",
-          "fecha": "2026-12-19T10:07:44+00:00"
         }
       ],
       "fundamentales": {
@@ -25256,7 +25305,7 @@
         "payout_ratio_pct": null,
         "maximo_52s": 258.41,
         "minimo_52s": 189.69,
-        "beta": 0.6698034142132007
+        "beta": 0.669808846262623
       }
     },
     {
@@ -25266,14 +25315,6 @@
       "var_dia_pct": -0.3807,
       "serie_precio": {
         "1M": [
-          {
-            "fecha": "2026-11-22T22:00:00",
-            "valor": 635.54
-          },
-          {
-            "fecha": "2026-11-22T23:00:00",
-            "valor": 635.54
-          },
           {
             "fecha": "2026-11-23T03:00:00",
             "valor": 635.54
@@ -25821,13 +25862,13 @@
           {
             "fecha": "2026-12-22T21:00:00",
             "valor": 669.94
+          },
+          {
+            "fecha": "2026-12-23T00:00:00",
+            "valor": 669.94
           }
         ],
         "6M": [
-          {
-            "fecha": "2026-06-26",
-            "valor": 670.26
-          },
           {
             "fecha": "2026-06-29",
             "valor": 681.01
@@ -26482,6 +26523,10 @@
           },
           {
             "fecha": "2026-12-22",
+            "valor": 669.94
+          },
+          {
+            "fecha": "2026-12-23",
             "valor": 669.94
           }
         ],
@@ -27625,13 +27670,13 @@
           {
             "fecha": "2026-12-22",
             "valor": 669.94
+          },
+          {
+            "fecha": "2026-12-23",
+            "valor": 669.94
           }
         ],
         "1A": [
-          {
-            "fecha": "2025-12-23",
-            "valor": 632.67
-          },
           {
             "fecha": "2025-12-24",
             "valor": 634.78
@@ -28791,6 +28836,10 @@
           {
             "fecha": "2026-12-22",
             "valor": 669.94
+          },
+          {
+            "fecha": "2026-12-23",
+            "valor": 669.94
           }
         ],
         "5A": [
@@ -29835,7 +29884,7 @@
             "valor": 670.7
           },
           {
-            "fecha": "2026-12-22",
+            "fecha": "2026-12-23",
             "valor": 669.94
           }
         ],
@@ -31925,25 +31974,25 @@
             "valor": 670.7
           },
           {
-            "fecha": "2026-12-22",
+            "fecha": "2026-12-23",
             "valor": 669.94
           }
         ]
       },
       "riesgo_retorno": {
         "retorno_anual_pct": {
-          "1A": 6.3897865507513085,
-          "3A": 15.452897021279966,
-          "5A": 9.146009680502676,
-          "10A": 12.585481369537455
+          "1A": 5.895058318756408,
+          "3A": 15.410252214665942,
+          "5A": 9.140778667251626,
+          "10A": 12.581819927401906
         },
-        "volatilidad_anual_pct": 15.792109595973546,
+        "volatilidad_anual_pct": 15.785933849865938,
         "caida_maxima_5a_pct": -24.800146597338333
       },
       "noticias": [
         {
           "titular": "Nvidia Through VOO: About $108,000 Per $2 Million",
-          "extracto": "",
+          "extracto": "Invertir simultáneamente en un fondo indexado como VOO y en acciones individuales de Nvidia genera una concentración de riesgo excesiva debido al peso que ya tiene la tecnológica en el fondo. Esta superposición amplifica las pérdidas cuando Nvidia sufre caídas drásticas en el mercado bursátil.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -31952,7 +32001,7 @@
         },
         {
           "titular": "Is VOO Still the Best S&P 500 ETF to Own in 2027? Here's My Honest Assessment.",
-          "extracto": "",
+          "extracto": "El fondo cotizado en bolsa VOO se ha consolidado históricamente como la opción preferida para seguir el índice S&P 500, pero su idoneidad actual podría no ajustarse a las necesidades de todos los perfiles de inversores.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -31961,7 +32010,7 @@
         },
         {
           "titular": "VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million",
-          "extracto": "",
+          "extracto": "A pesar de seguir un mismo índice y ofrecer rendimientos casi idénticos, dos fondos cotizados experimentaron comportamientos muy divergentes por parte del mercado. Este fenómeno destaca la importancia de evaluar las comisiones y los costes operativos al seleccionar un fondo.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -31970,7 +32019,7 @@
         },
         {
           "titular": "VOO Lost 93% Measured In Nvidia Over Ten Years",
-          "extracto": "",
+          "extracto": "El crecimiento histórico de Nvidia ha superado ampliamente el rendimiento general del fondo VOO a lo largo de una década, aumentando significativamente su peso dentro del índice. En la actualidad, las grandes empresas tecnológicas representan una proporción muy elevada de los activos totales del fondo.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -31979,7 +32028,7 @@
         },
         {
           "titular": "Vanguard's Growth ETF Is Down for 2026. Here's the Price I Expect It to Reach in 5 Years.",
-          "extracto": "",
+          "extracto": "Una proyección financiera a cinco años sugiere que las valoraciones actuales de los beneficios de los fondos podrían disminuir en el futuro. Este supuesto es clave para calcular las expectativas de rentabilidad a mediano plazo.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32012,8 +32061,8 @@
     ],
     "chile": {
       "ipsa": 10881.0331432727,
-      "uf": 41606.18,
-      "dolar": 1005.62,
+      "uf": 41614.21,
+      "dolar": 1010.87,
       "tpm": 4.75,
       "ipc_12m": 4.83486006326395,
       "fuente": "Banco Central de Chile",
@@ -32038,14 +32087,6 @@
         },
         "serie_precio": {
           "1M": [
-            {
-              "fecha": "2026-11-22T22:00:00",
-              "valor": 484.52
-            },
-            {
-              "fecha": "2026-11-22T23:00:00",
-              "valor": 484.52
-            },
             {
               "fecha": "2026-11-23T03:00:00",
               "valor": 484.52
@@ -32297,13 +32338,13 @@
             {
               "fecha": "2026-12-22T21:00:00",
               "valor": 458.91
+            },
+            {
+              "fecha": "2026-12-23T00:00:00",
+              "valor": 458.91
             }
           ],
           "6M": [
-            {
-              "fecha": "2026-06-26",
-              "valor": 372.97
-            },
             {
               "fecha": "2026-06-29",
               "valor": 368.57
@@ -32950,6 +32991,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 458.91
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 458.91
             }
           ],
@@ -34085,13 +34130,13 @@
             {
               "fecha": "2026-12-22",
               "valor": 458.91
+            },
+            {
+              "fecha": "2026-12-23",
+              "valor": 458.91
             }
           ],
           "1A": [
-            {
-              "fecha": "2025-12-23",
-              "valor": 486.85
-            },
             {
               "fecha": "2025-12-24",
               "valor": 488.02
@@ -35243,6 +35288,10 @@
             {
               "fecha": "2026-12-22",
               "valor": 458.91
+            },
+            {
+              "fecha": "2026-12-23",
+              "valor": 458.91
             }
           ],
           "5A": [
@@ -36287,7 +36336,7 @@
               "valor": 452.15
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 458.91
             }
           ],
@@ -38377,7 +38426,7 @@
               "valor": 452.15
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 458.91
             }
           ]
@@ -38522,13 +38571,13 @@
             {
               "fecha": "2026-12-22T21:00:00",
               "valor": 139.21
+            },
+            {
+              "fecha": "2026-12-23T00:00:00",
+              "valor": 139.21
             }
           ],
           "6M": [
-            {
-              "fecha": "2026-06-26",
-              "valor": 141.39
-            },
             {
               "fecha": "2026-06-29",
               "valor": 138.68
@@ -38995,6 +39044,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 139.21
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 139.21
             }
           ],
@@ -39950,13 +40003,13 @@
             {
               "fecha": "2026-12-22",
               "valor": 139.21
+            },
+            {
+              "fecha": "2026-12-23",
+              "valor": 139.21
             }
           ],
           "1A": [
-            {
-              "fecha": "2025-12-23",
-              "valor": 143.68
-            },
             {
               "fecha": "2025-12-24",
               "valor": 143.74
@@ -40927,6 +40980,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 139.21
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 139.21
             }
           ],
@@ -41968,7 +42025,7 @@
               "valor": 139.37
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 139.21
             }
           ],
@@ -44054,7 +44111,7 @@
               "valor": 139.37
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 139.21
             }
           ]
@@ -44072,14 +44129,6 @@
         },
         "serie_precio": {
           "1M": [
-            {
-              "fecha": "2026-11-22T22:00:00",
-              "valor": 217.71
-            },
-            {
-              "fecha": "2026-11-22T23:00:00",
-              "valor": 217.71
-            },
             {
               "fecha": "2026-11-23T03:00:00",
               "valor": 217.71
@@ -44343,13 +44392,13 @@
             {
               "fecha": "2026-12-22T21:00:00",
               "valor": 205.89
+            },
+            {
+              "fecha": "2026-12-23T00:00:00",
+              "valor": 205.89
             }
           ],
           "6M": [
-            {
-              "fecha": "2026-06-26",
-              "valor": 202.73
-            },
             {
               "fecha": "2026-06-29",
               "valor": 206.43
@@ -44912,6 +44961,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 205.89
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 205.89
             }
           ],
@@ -45963,13 +46016,13 @@
             {
               "fecha": "2026-12-22",
               "valor": 205.89
+            },
+            {
+              "fecha": "2026-12-23",
+              "valor": 205.89
             }
           ],
           "1A": [
-            {
-              "fecha": "2025-12-23",
-              "valor": 352.42
-            },
             {
               "fecha": "2025-12-24",
               "valor": 352.98
@@ -47037,6 +47090,10 @@
             {
               "fecha": "2026-12-22",
               "valor": 205.89
+            },
+            {
+              "fecha": "2026-12-23",
+              "valor": 205.89
             }
           ],
           "5A": [
@@ -48077,7 +48134,7 @@
               "valor": 205.09
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 205.89
             }
           ],
@@ -50163,7 +50220,7 @@
               "valor": 205.09
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 205.89
             }
           ]
@@ -50181,10 +50238,6 @@
         },
         "serie_precio": {
           "1M": [
-            {
-              "fecha": "2026-11-22T23:00:00",
-              "valor": 103
-            },
             {
               "fecha": "2026-11-23T14:00:00",
               "valor": 103.45
@@ -50316,13 +50369,13 @@
             {
               "fecha": "2026-12-22T21:00:00",
               "valor": 105.98
+            },
+            {
+              "fecha": "2026-12-23T00:00:00",
+              "valor": 105.98
             }
           ],
           "6M": [
-            {
-              "fecha": "2026-06-26",
-              "valor": 94.12
-            },
             {
               "fecha": "2026-06-29",
               "valor": 92.71
@@ -50693,6 +50746,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 105.98
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 105.98
             }
           ],
@@ -51552,13 +51609,13 @@
             {
               "fecha": "2026-12-22",
               "valor": 105.98
+            },
+            {
+              "fecha": "2026-12-23",
+              "valor": 105.98
             }
           ],
           "1A": [
-            {
-              "fecha": "2025-12-23",
-              "valor": 124.54
-            },
             {
               "fecha": "2025-12-24",
               "valor": 124.81
@@ -52433,6 +52490,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 105.98
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 105.98
             }
           ],
@@ -53474,7 +53535,7 @@
               "valor": 104.93
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 105.98
             }
           ],
@@ -55560,7 +55621,7 @@
               "valor": 104.93
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 105.98
             }
           ]
@@ -55578,10 +55639,6 @@
         },
         "serie_precio": {
           "1M": [
-            {
-              "fecha": "2026-11-22T23:00:00",
-              "valor": 83.45
-            },
             {
               "fecha": "2026-11-23T14:00:00",
               "valor": 83.66
@@ -55713,13 +55770,13 @@
             {
               "fecha": "2026-12-22T21:00:00",
               "valor": 83.04
+            },
+            {
+              "fecha": "2026-12-23T00:00:00",
+              "valor": 83.04
             }
           ],
           "6M": [
-            {
-              "fecha": "2026-06-26",
-              "valor": 88.56
-            },
             {
               "fecha": "2026-06-29",
               "valor": 88.66
@@ -56210,6 +56267,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 83.04
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 83.04
             }
           ],
@@ -57189,13 +57250,13 @@
             {
               "fecha": "2026-12-22",
               "valor": 83.04
+            },
+            {
+              "fecha": "2026-12-23",
+              "valor": 83.04
             }
           ],
           "1A": [
-            {
-              "fecha": "2025-12-23",
-              "valor": 79.79
-            },
             {
               "fecha": "2025-12-24",
               "valor": 80.45
@@ -58190,6 +58251,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 83.04
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 83.04
             }
           ],
@@ -59231,7 +59296,7 @@
               "valor": 82.24
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 83.04
             }
           ],
@@ -61317,7 +61382,7 @@
               "valor": 82.24
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 83.04
             }
           ]
@@ -61335,10 +61400,6 @@
         },
         "serie_precio": {
           "1M": [
-            {
-              "fecha": "2026-11-22T23:00:00",
-              "valor": 510.45
-            },
             {
               "fecha": "2026-11-23T14:00:00",
               "valor": 546.68
@@ -61470,13 +61531,13 @@
             {
               "fecha": "2026-12-22T21:00:00",
               "valor": 574.32
+            },
+            {
+              "fecha": "2026-12-23T00:00:00",
+              "valor": 574.32
             }
           ],
           "6M": [
-            {
-              "fecha": "2026-06-26",
-              "valor": 997.47
-            },
             {
               "fecha": "2026-06-29",
               "valor": 1033.19
@@ -61971,6 +62032,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 574.32
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 574.32
             }
           ],
@@ -62954,13 +63019,13 @@
             {
               "fecha": "2026-12-22",
               "valor": 574.32
+            },
+            {
+              "fecha": "2026-12-23",
+              "valor": 574.32
             }
           ],
           "1A": [
-            {
-              "fecha": "2025-12-23",
-              "valor": 582.42
-            },
             {
               "fecha": "2025-12-24",
               "valor": 583.76
@@ -63959,6 +64024,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 574.32
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 574.32
             }
           ],
@@ -65004,7 +65073,7 @@
               "valor": 571.11
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 574.32
             }
           ],
@@ -67094,7 +67163,7 @@
               "valor": 571.11
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 574.32
             }
           ]
@@ -67112,10 +67181,6 @@
         },
         "serie_precio": {
           "1M": [
-            {
-              "fecha": "2026-11-22T23:00:00",
-              "valor": 399.05
-            },
             {
               "fecha": "2026-11-23T14:00:00",
               "valor": 414.71
@@ -67247,13 +67312,13 @@
             {
               "fecha": "2026-12-22T21:00:00",
               "valor": 431.72
+            },
+            {
+              "fecha": "2026-12-23T00:00:00",
+              "valor": 431.72
             }
           ],
           "6M": [
-            {
-              "fecha": "2026-06-26",
-              "valor": 404.7
-            },
             {
               "fecha": "2026-06-29",
               "valor": 405.97
@@ -67744,6 +67809,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 431.72
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 431.72
             }
           ],
@@ -68723,13 +68792,13 @@
             {
               "fecha": "2026-12-22",
               "valor": 431.72
+            },
+            {
+              "fecha": "2026-12-23",
+              "valor": 431.72
             }
           ],
           "1A": [
-            {
-              "fecha": "2025-12-23",
-              "valor": 577.34
-            },
             {
               "fecha": "2025-12-24",
               "valor": 577.15
@@ -69724,6 +69793,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 431.72
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 431.72
             }
           ],
@@ -70765,7 +70838,7 @@
               "valor": 417.49
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 431.72
             }
           ],
@@ -72851,7 +72924,7 @@
               "valor": 417.49
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 431.72
             }
           ]
@@ -72869,10 +72942,6 @@
         },
         "serie_precio": {
           "1M": [
-            {
-              "fecha": "2026-11-22T23:00:00",
-              "valor": 87.61
-            },
             {
               "fecha": "2026-11-23T14:00:00",
               "valor": 91.54
@@ -73004,13 +73073,13 @@
             {
               "fecha": "2026-12-22T21:00:00",
               "valor": 78.9
+            },
+            {
+              "fecha": "2026-12-23T00:00:00",
+              "valor": 78.9
             }
           ],
           "6M": [
-            {
-              "fecha": "2026-06-26",
-              "valor": 98.34
-            },
             {
               "fecha": "2026-06-29",
               "valor": 99.97
@@ -73501,6 +73570,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 78.9
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 78.9
             }
           ],
@@ -74480,13 +74553,13 @@
             {
               "fecha": "2026-12-22",
               "valor": 78.9
+            },
+            {
+              "fecha": "2026-12-23",
+              "valor": 78.9
             }
           ],
           "1A": [
-            {
-              "fecha": "2025-12-23",
-              "valor": 154.36
-            },
             {
               "fecha": "2025-12-24",
               "valor": 152.59
@@ -75481,6 +75554,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 78.9
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 78.9
             }
           ],
@@ -76522,7 +76599,7 @@
               "valor": 79.49
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 78.9
             }
           ],
@@ -78608,7 +78685,7 @@
               "valor": 79.49
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 78.9
             }
           ]
@@ -78626,10 +78703,6 @@
         },
         "serie_precio": {
           "1M": [
-            {
-              "fecha": "2026-11-22T23:00:00",
-              "valor": 265.29
-            },
             {
               "fecha": "2026-11-23T14:00:00",
               "valor": 277.65
@@ -78761,13 +78834,13 @@
             {
               "fecha": "2026-12-22T21:00:00",
               "valor": 289.92
+            },
+            {
+              "fecha": "2026-12-23T00:00:00",
+              "valor": 289.92
             }
           ],
           "6M": [
-            {
-              "fecha": "2026-06-26",
-              "valor": 337.39
-            },
             {
               "fecha": "2026-06-29",
               "valor": 353.65
@@ -79170,6 +79243,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 289.92
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 289.92
             }
           ],
@@ -80061,13 +80138,13 @@
             {
               "fecha": "2026-12-22",
               "valor": 289.92
+            },
+            {
+              "fecha": "2026-12-23",
+              "valor": 289.92
             }
           ],
           "1A": [
-            {
-              "fecha": "2025-12-23",
-              "valor": 314.35
-            },
             {
               "fecha": "2025-12-24",
               "valor": 314.09
@@ -80974,6 +81051,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 289.92
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 289.92
             }
           ],
@@ -81999,7 +82080,7 @@
               "valor": 282.49
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 289.92
             }
           ],
@@ -84069,7 +84150,7 @@
               "valor": 282.49
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 289.92
             }
           ]
@@ -84087,10 +84168,6 @@
         },
         "serie_precio": {
           "1M": [
-            {
-              "fecha": "2026-11-22T23:00:00",
-              "valor": 125.53
-            },
             {
               "fecha": "2026-11-23T14:00:00",
               "valor": 164.95
@@ -84222,13 +84299,13 @@
             {
               "fecha": "2026-12-22T21:00:00",
               "valor": 134.93
+            },
+            {
+              "fecha": "2026-12-23T00:00:00",
+              "valor": 134.93
             }
           ],
           "6M": [
-            {
-              "fecha": "2026-06-26",
-              "valor": 192.53
-            },
             {
               "fecha": "2026-06-29",
               "valor": 194.97
@@ -84583,6 +84660,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 134.93
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 134.93
             }
           ],
@@ -85426,13 +85507,13 @@
             {
               "fecha": "2026-12-22",
               "valor": 134.93
+            },
+            {
+              "fecha": "2026-12-23",
+              "valor": 134.93
             }
           ],
           "1A": [
-            {
-              "fecha": "2025-12-23",
-              "valor": 189.21
-            },
             {
               "fecha": "2025-12-24",
               "valor": 188.61
@@ -86291,6 +86372,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 134.93
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 134.93
             }
           ],
@@ -87316,7 +87401,7 @@
               "valor": 141.22
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 134.93
             }
           ],
@@ -89386,7 +89471,7 @@
               "valor": 141.22
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 134.93
             }
           ]
@@ -89404,10 +89489,6 @@
         },
         "serie_precio": {
           "1M": [
-            {
-              "fecha": "2026-11-22T23:00:00",
-              "valor": 424.39
-            },
             {
               "fecha": "2026-11-23T14:00:00",
               "valor": 445.4
@@ -89539,13 +89620,13 @@
             {
               "fecha": "2026-12-22T21:00:00",
               "valor": 475.64
+            },
+            {
+              "fecha": "2026-12-23T00:00:00",
+              "valor": 475.64
             }
           ],
           "6M": [
-            {
-              "fecha": "2026-06-26",
-              "valor": 521.58
-            },
             {
               "fecha": "2026-06-29",
               "valor": 539.49
@@ -89948,6 +90029,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 475.64
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 475.64
             }
           ],
@@ -90839,13 +90924,13 @@
             {
               "fecha": "2026-12-22",
               "valor": 475.64
+            },
+            {
+              "fecha": "2026-12-23",
+              "valor": 475.64
             }
           ],
           "1A": [
-            {
-              "fecha": "2025-12-23",
-              "valor": 214.9
-            },
             {
               "fecha": "2025-12-24",
               "valor": 215.04
@@ -91752,6 +91837,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 475.64
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 475.64
             }
           ],
@@ -92777,7 +92866,7 @@
               "valor": 512.84
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 475.64
             }
           ],
@@ -94847,7 +94936,7 @@
               "valor": 512.84
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 475.64
             }
           ]
@@ -94865,10 +94954,6 @@
         },
         "serie_precio": {
           "1M": [
-            {
-              "fecha": "2026-11-22T23:00:00",
-              "valor": 51.28
-            },
             {
               "fecha": "2026-11-23T14:00:00",
               "valor": 57.98
@@ -95000,13 +95085,13 @@
             {
               "fecha": "2026-12-22T21:00:00",
               "valor": 56.87
+            },
+            {
+              "fecha": "2026-12-23T00:00:00",
+              "valor": 56.87
             }
           ],
           "6M": [
-            {
-              "fecha": "2026-06-26",
-              "valor": 128.32
-            },
             {
               "fecha": "2026-06-29",
               "valor": 131.72
@@ -95481,6 +95566,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 56.87
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 56.87
             }
           ],
@@ -96444,13 +96533,13 @@
             {
               "fecha": "2026-12-22",
               "valor": 56.87
+            },
+            {
+              "fecha": "2026-12-23",
+              "valor": 56.87
             }
           ],
           "1A": [
-            {
-              "fecha": "2025-12-23",
-              "valor": 36.35
-            },
             {
               "fecha": "2025-12-24",
               "valor": 36.16
@@ -97429,6 +97518,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 56.87
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 56.87
             }
           ],
@@ -98454,7 +98547,7 @@
               "valor": 58.8
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 56.87
             }
           ],
@@ -100524,7 +100617,7 @@
               "valor": 58.8
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 56.87
             }
           ]
@@ -100542,10 +100635,6 @@
         },
         "serie_precio": {
           "1M": [
-            {
-              "fecha": "2026-11-22T23:00:00",
-              "valor": 180.62
-            },
             {
               "fecha": "2026-11-23T14:00:00",
               "valor": 183.73
@@ -100677,13 +100766,13 @@
             {
               "fecha": "2026-12-22T21:00:00",
               "valor": 154.69
+            },
+            {
+              "fecha": "2026-12-23T00:00:00",
+              "valor": 154.69
             }
           ],
           "6M": [
-            {
-              "fecha": "2026-06-26",
-              "valor": 158.37
-            },
             {
               "fecha": "2026-06-29",
               "valor": 157.93
@@ -101038,6 +101127,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 154.69
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 154.69
             }
           ],
@@ -101881,13 +101974,13 @@
             {
               "fecha": "2026-12-22",
               "valor": 154.69
+            },
+            {
+              "fecha": "2026-12-23",
+              "valor": 154.69
             }
           ],
           "1A": [
-            {
-              "fecha": "2025-12-23",
-              "valor": 263.43
-            },
             {
               "fecha": "2025-12-24",
               "valor": 265.26
@@ -102746,6 +102839,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 154.69
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 154.69
             }
           ],
@@ -103771,7 +103868,7 @@
               "valor": 157.66
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 154.69
             }
           ],
@@ -105841,7 +105938,7 @@
               "valor": 157.66
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 154.69
             }
           ]
@@ -105859,10 +105956,6 @@
         },
         "serie_precio": {
           "1M": [
-            {
-              "fecha": "2026-11-22T23:00:00",
-              "valor": 101.19
-            },
             {
               "fecha": "2026-11-23T14:00:00",
               "valor": 114.67
@@ -105994,13 +106087,13 @@
             {
               "fecha": "2026-12-22T21:00:00",
               "valor": 118.06
+            },
+            {
+              "fecha": "2026-12-23T00:00:00",
+              "valor": 118.06
             }
           ],
           "6M": [
-            {
-              "fecha": "2026-06-26",
-              "valor": 148.53
-            },
             {
               "fecha": "2026-06-29",
               "valor": 147.76
@@ -106475,6 +106568,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 118.06
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 118.06
             }
           ],
@@ -107438,13 +107535,13 @@
             {
               "fecha": "2026-12-22",
               "valor": 118.06
+            },
+            {
+              "fecha": "2026-12-23",
+              "valor": 118.06
             }
           ],
           "1A": [
-            {
-              "fecha": "2025-12-23",
-              "valor": 195.34
-            },
             {
               "fecha": "2025-12-24",
               "valor": 197.49
@@ -108423,6 +108520,10 @@
             },
             {
               "fecha": "2026-12-22",
+              "valor": 118.06
+            },
+            {
+              "fecha": "2026-12-23",
               "valor": 118.06
             }
           ],
@@ -109448,7 +109549,7 @@
               "valor": 120.46
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 118.06
             }
           ],
@@ -111518,7 +111619,7 @@
               "valor": 120.46
             },
             {
-              "fecha": "2026-12-22",
+              "fecha": "2026-12-23",
               "valor": 118.06
             }
           ]
@@ -111702,14 +111803,6 @@
       "precio": 283.91,
       "serie_precio": {
         "1M": [
-          {
-            "fecha": "2026-11-22T22:00:00",
-            "valor": 273.24
-          },
-          {
-            "fecha": "2026-11-22T23:00:00",
-            "valor": 273.24
-          },
           {
             "fecha": "2026-11-23T03:00:00",
             "valor": 273.24
@@ -111961,13 +112054,13 @@
           {
             "fecha": "2026-12-22T21:00:00",
             "valor": 283.91
+          },
+          {
+            "fecha": "2026-12-23T00:00:00",
+            "valor": 283.91
           }
         ],
         "6M": [
-          {
-            "fecha": "2026-06-26",
-            "valor": 269.76
-          },
           {
             "fecha": "2026-06-29",
             "valor": 267.18
@@ -112622,6 +112715,10 @@
           },
           {
             "fecha": "2026-12-22",
+            "valor": 283.91
+          },
+          {
+            "fecha": "2026-12-23",
             "valor": 283.91
           }
         ],
@@ -113765,13 +113862,13 @@
           {
             "fecha": "2026-12-22",
             "valor": 283.91
+          },
+          {
+            "fecha": "2026-12-23",
+            "valor": 283.91
           }
         ],
         "1A": [
-          {
-            "fecha": "2025-12-23",
-            "valor": 310.84
-          },
           {
             "fecha": "2025-12-24",
             "valor": 313.33
@@ -114931,6 +115028,10 @@
           {
             "fecha": "2026-12-22",
             "valor": 283.91
+          },
+          {
+            "fecha": "2026-12-23",
+            "valor": 283.91
           }
         ],
         "5A": [
@@ -115975,7 +116076,7 @@
             "valor": 282.6
           },
           {
-            "fecha": "2026-12-22",
+            "fecha": "2026-12-23",
             "valor": 283.91
           }
         ],
@@ -118065,7 +118166,7 @@
             "valor": 282.6
           },
           {
-            "fecha": "2026-12-22",
+            "fecha": "2026-12-23",
             "valor": 283.91
           }
         ]
@@ -118095,209 +118196,209 @@
     "MCD": "Restaurantes y ocio"
   },
   "capm": {
-    "rf_pct": 3.53,
-    "rf_fecha": "2025-12-22",
+    "rf_pct": 3.52,
+    "rf_fecha": "2025-12-23",
     "mercado": "VOO",
     "por_ticker": {
       "JNJ": {
         "beta": -0.12,
-        "retorno_1a_pct": 22.72,
-        "mercado_1a_pct": 6.39,
-        "esperado_capm_pct": 3.18,
-        "diferencia_pts": 19.53,
-        "volatilidad_pct": 20.45,
-        "desde": "2025-12-22",
-        "hasta": "2026-12-22"
+        "retorno_1a_pct": 23.64,
+        "mercado_1a_pct": 5.89,
+        "esperado_capm_pct": 3.24,
+        "diferencia_pts": 20.4,
+        "volatilidad_pct": 20.43,
+        "desde": "2025-12-23",
+        "hasta": "2026-12-23"
       },
       "KO": {
-        "beta": -0.18,
-        "retorno_1a_pct": 32.86,
-        "mercado_1a_pct": 6.39,
-        "esperado_capm_pct": 3.03,
-        "diferencia_pts": 29.83,
-        "volatilidad_pct": 19.56,
-        "desde": "2025-12-22",
-        "hasta": "2026-12-22"
+        "beta": -0.17,
+        "retorno_1a_pct": 33.51,
+        "mercado_1a_pct": 5.89,
+        "esperado_capm_pct": 3.11,
+        "diferencia_pts": 30.4,
+        "volatilidad_pct": 19.55,
+        "desde": "2025-12-23",
+        "hasta": "2026-12-23"
       },
       "SOXX": {
         "beta": 2.65,
-        "retorno_1a_pct": 38.83,
-        "mercado_1a_pct": 6.39,
-        "esperado_capm_pct": 11.1,
-        "diferencia_pts": 27.73,
+        "retorno_1a_pct": 38.33,
+        "mercado_1a_pct": 5.89,
+        "esperado_capm_pct": 9.81,
+        "diferencia_pts": 28.52,
         "volatilidad_pct": 55.48,
-        "desde": "2025-12-22",
-        "hasta": "2026-12-22"
+        "desde": "2025-12-23",
+        "hasta": "2026-12-23"
       },
       "TTWO": {
         "beta": 0.64,
-        "retorno_1a_pct": -14.64,
-        "mercado_1a_pct": 6.39,
-        "esperado_capm_pct": 5.35,
-        "diferencia_pts": -19.99,
+        "retorno_1a_pct": -14.86,
+        "mercado_1a_pct": 5.89,
+        "esperado_capm_pct": 5.03,
+        "diferencia_pts": -19.89,
         "volatilidad_pct": 38.53,
-        "desde": "2025-12-22",
-        "hasta": "2026-12-22"
+        "desde": "2025-12-23",
+        "hasta": "2026-12-23"
       },
       "VOO": {
         "beta": 1.0,
-        "retorno_1a_pct": 6.39,
-        "mercado_1a_pct": 6.39,
-        "esperado_capm_pct": 6.39,
+        "retorno_1a_pct": 5.89,
+        "mercado_1a_pct": 5.89,
+        "esperado_capm_pct": 5.89,
         "diferencia_pts": 0.0,
-        "volatilidad_pct": 15.79,
-        "desde": "2025-12-22",
-        "hasta": "2026-12-22"
+        "volatilidad_pct": 15.78,
+        "desde": "2025-12-23",
+        "hasta": "2026-12-23"
       },
       "MSFT": {
         "beta": 1.01,
-        "retorno_1a_pct": -5.36,
-        "mercado_1a_pct": 6.39,
-        "esperado_capm_pct": 6.41,
-        "diferencia_pts": -11.77,
+        "retorno_1a_pct": -5.74,
+        "mercado_1a_pct": 5.89,
+        "esperado_capm_pct": 5.91,
+        "diferencia_pts": -11.65,
         "volatilidad_pct": 35.07,
-        "desde": "2025-12-22",
-        "hasta": "2026-12-22"
+        "desde": "2025-12-23",
+        "hasta": "2026-12-23"
       },
       "PEP": {
-        "beta": -0.16,
-        "retorno_1a_pct": -5.33,
-        "mercado_1a_pct": 6.39,
-        "esperado_capm_pct": 3.08,
-        "diferencia_pts": -8.41,
-        "volatilidad_pct": 22.66,
-        "desde": "2025-12-22",
-        "hasta": "2026-12-22"
+        "beta": -0.15,
+        "retorno_1a_pct": -3.11,
+        "mercado_1a_pct": 5.89,
+        "esperado_capm_pct": 3.16,
+        "diferencia_pts": -6.27,
+        "volatilidad_pct": 22.51,
+        "desde": "2025-12-23",
+        "hasta": "2026-12-23"
       },
       "ADBE": {
         "beta": 0.26,
-        "retorno_1a_pct": -42.41,
-        "mercado_1a_pct": 6.39,
-        "esperado_capm_pct": 4.26,
-        "diferencia_pts": -46.67,
-        "volatilidad_pct": 41.32,
-        "desde": "2025-12-22",
-        "hasta": "2026-12-22"
+        "retorno_1a_pct": -41.58,
+        "mercado_1a_pct": 5.89,
+        "esperado_capm_pct": 4.13,
+        "diferencia_pts": -45.71,
+        "volatilidad_pct": 41.3,
+        "desde": "2025-12-23",
+        "hasta": "2026-12-23"
       },
       "ABT": {
         "beta": 0.02,
-        "retorno_1a_pct": -15.35,
-        "mercado_1a_pct": 6.39,
-        "esperado_capm_pct": 3.59,
-        "diferencia_pts": -18.94,
-        "volatilidad_pct": 29.14,
-        "desde": "2025-12-22",
-        "hasta": "2026-12-22"
+        "retorno_1a_pct": -14.9,
+        "mercado_1a_pct": 5.89,
+        "esperado_capm_pct": 3.57,
+        "diferencia_pts": -18.47,
+        "volatilidad_pct": 29.13,
+        "desde": "2025-12-23",
+        "hasta": "2026-12-23"
       },
       "NEE": {
         "beta": 0.16,
-        "retorno_1a_pct": 3.75,
-        "mercado_1a_pct": 6.39,
-        "esperado_capm_pct": 3.99,
-        "diferencia_pts": -0.24,
+        "retorno_1a_pct": 4.07,
+        "mercado_1a_pct": 5.89,
+        "esperado_capm_pct": 3.9,
+        "diferencia_pts": 0.17,
         "volatilidad_pct": 22.47,
-        "desde": "2025-12-22",
-        "hasta": "2026-12-22"
+        "desde": "2025-12-23",
+        "hasta": "2026-12-23"
       },
       "CAT": {
         "beta": 1.77,
         "retorno_1a_pct": -1.39,
-        "mercado_1a_pct": 6.39,
-        "esperado_capm_pct": 8.57,
-        "diferencia_pts": -9.96,
+        "mercado_1a_pct": 5.89,
+        "esperado_capm_pct": 7.71,
+        "diferencia_pts": -9.1,
         "volatilidad_pct": 44.81,
-        "desde": "2025-12-22",
-        "hasta": "2026-12-22"
+        "desde": "2025-12-23",
+        "hasta": "2026-12-23"
       },
       "ISRG": {
         "beta": 0.84,
-        "retorno_1a_pct": -25.54,
-        "mercado_1a_pct": 6.39,
-        "esperado_capm_pct": 5.94,
-        "diferencia_pts": -31.48,
+        "retorno_1a_pct": -25.22,
+        "mercado_1a_pct": 5.89,
+        "esperado_capm_pct": 5.52,
+        "diferencia_pts": -30.74,
         "volatilidad_pct": 36.91,
-        "desde": "2025-12-22",
-        "hasta": "2026-12-22"
+        "desde": "2025-12-23",
+        "hasta": "2026-12-23"
       },
       "NOW": {
         "beta": 0.85,
-        "retorno_1a_pct": -49.64,
-        "mercado_1a_pct": 6.39,
-        "esperado_capm_pct": 5.96,
-        "diferencia_pts": -55.6,
-        "volatilidad_pct": 65.98,
-        "desde": "2025-12-22",
-        "hasta": "2026-12-22"
+        "retorno_1a_pct": -48.89,
+        "mercado_1a_pct": 5.89,
+        "esperado_capm_pct": 5.54,
+        "diferencia_pts": -54.43,
+        "volatilidad_pct": 65.97,
+        "desde": "2025-12-23",
+        "hasta": "2026-12-23"
       },
       "GOOGL": {
         "beta": 1.26,
-        "retorno_1a_pct": -6.41,
-        "mercado_1a_pct": 6.39,
-        "esperado_capm_pct": 7.14,
-        "diferencia_pts": -13.55,
-        "volatilidad_pct": 36.82,
-        "desde": "2025-12-22",
-        "hasta": "2026-12-22"
+        "retorno_1a_pct": -7.77,
+        "mercado_1a_pct": 5.89,
+        "esperado_capm_pct": 6.51,
+        "diferencia_pts": -14.28,
+        "volatilidad_pct": 36.78,
+        "desde": "2025-12-23",
+        "hasta": "2026-12-23"
       },
       "NVDA": {
-        "beta": 2.74,
-        "retorno_1a_pct": -26.54,
-        "mercado_1a_pct": 6.39,
-        "esperado_capm_pct": 11.35,
-        "diferencia_pts": -37.89,
-        "volatilidad_pct": 58.16,
-        "desde": "2025-12-22",
-        "hasta": "2026-12-22"
+        "beta": 2.73,
+        "retorno_1a_pct": -28.69,
+        "mercado_1a_pct": 5.89,
+        "esperado_capm_pct": 10.0,
+        "diferencia_pts": -38.69,
+        "volatilidad_pct": 58.06,
+        "desde": "2025-12-23",
+        "hasta": "2026-12-23"
       },
       "AMD": {
-        "beta": 3.21,
-        "retorno_1a_pct": 121.28,
-        "mercado_1a_pct": 6.39,
-        "esperado_capm_pct": 12.71,
-        "diferencia_pts": 108.57,
+        "beta": 3.22,
+        "retorno_1a_pct": 121.33,
+        "mercado_1a_pct": 5.89,
+        "esperado_capm_pct": 11.15,
+        "diferencia_pts": 110.18,
         "volatilidad_pct": 81.72,
-        "desde": "2025-12-22",
-        "hasta": "2026-12-22"
+        "desde": "2025-12-23",
+        "hasta": "2026-12-23"
       },
       "INTC": {
         "beta": 3.07,
-        "retorno_1a_pct": 56.37,
-        "mercado_1a_pct": 6.39,
-        "esperado_capm_pct": 12.3,
-        "diferencia_pts": 44.07,
+        "retorno_1a_pct": 56.45,
+        "mercado_1a_pct": 5.89,
+        "esperado_capm_pct": 10.81,
+        "diferencia_pts": 45.65,
         "volatilidad_pct": 89.13,
-        "desde": "2025-12-22",
-        "hasta": "2026-12-22"
+        "desde": "2025-12-23",
+        "hasta": "2026-12-23"
       },
       "CRM": {
         "beta": 0.45,
-        "retorno_1a_pct": -41.54,
-        "mercado_1a_pct": 6.39,
-        "esperado_capm_pct": 4.81,
-        "diferencia_pts": -46.36,
+        "retorno_1a_pct": -41.28,
+        "mercado_1a_pct": 5.89,
+        "esperado_capm_pct": 4.59,
+        "diferencia_pts": -45.87,
         "volatilidad_pct": 45.65,
-        "desde": "2025-12-22",
-        "hasta": "2026-12-22"
+        "desde": "2025-12-23",
+        "hasta": "2026-12-23"
       },
       "ORCL": {
         "beta": 2.07,
-        "retorno_1a_pct": -40.49,
-        "mercado_1a_pct": 6.39,
-        "esperado_capm_pct": 9.44,
-        "diferencia_pts": -49.93,
-        "volatilidad_pct": 63.77,
-        "desde": "2025-12-22",
-        "hasta": "2026-12-22"
+        "retorno_1a_pct": -39.56,
+        "mercado_1a_pct": 5.89,
+        "esperado_capm_pct": 8.44,
+        "diferencia_pts": -48.0,
+        "volatilidad_pct": 63.75,
+        "desde": "2025-12-23",
+        "hasta": "2026-12-23"
       },
       "MCD": {
         "beta": 0.05,
-        "retorno_1a_pct": -10.22,
-        "mercado_1a_pct": 6.39,
-        "esperado_capm_pct": 3.67,
-        "diferencia_pts": -13.89,
-        "volatilidad_pct": 20.32,
-        "desde": "2025-12-22",
-        "hasta": "2026-12-22"
+        "retorno_1a_pct": -8.66,
+        "mercado_1a_pct": 5.89,
+        "esperado_capm_pct": 3.65,
+        "diferencia_pts": -12.31,
+        "volatilidad_pct": 20.25,
+        "desde": "2025-12-23",
+        "hasta": "2026-12-23"
       }
     },
     "correlaciones": {
@@ -118330,62 +118431,62 @@
           -0.307,
           -0.096,
           0.18,
-          -0.006,
+          -0.005,
           -0.273,
           0.346,
           0.293,
-          0.255,
-          0.29,
+          0.254,
+          0.289,
           0.051,
           0.013,
           0.105,
-          -0.061,
-          -0.145,
+          -0.06,
+          -0.146,
           0.331,
           -0.254,
           0.117,
-          0.011
+          0.012
         ],
         [
           0.233,
           1.0,
-          -0.241,
+          -0.242,
           -0.292,
           0.801,
-          0.115,
+          0.117,
           -0.239,
           0.353,
-          -0.018,
-          0.073,
-          0.204,
+          -0.019,
+          0.071,
+          0.202,
           0.379,
           -0.154,
           0.65,
-          0.007,
+          0.009,
           0.199,
-          0.138,
+          0.135,
           -0.27,
           0.296,
-          0.1
+          0.101
         ],
         [
           -0.307,
-          -0.241,
+          -0.242,
           1.0,
           0.612,
           -0.201,
-          0.31,
+          0.311,
           0.704,
           0.016,
           -0.222,
-          -0.257,
-          -0.213,
+          -0.258,
+          -0.215,
           0.177,
           0.007,
           -0.023,
-          0.496,
+          0.497,
           0.428,
-          -0.259,
+          -0.262,
           0.827,
           0.05,
           0.661
@@ -118400,14 +118501,14 @@
           0.545,
           -0.001,
           -0.016,
-          -0.196,
-          -0.194,
+          -0.197,
+          -0.195,
           -0.068,
           0.211,
           -0.092,
-          0.459,
+          0.46,
           0.29,
-          -0.176,
+          -0.178,
           0.738,
           -0.014,
           0.648
@@ -118427,34 +118528,34 @@
           0.524,
           -0.239,
           0.82,
-          0.048,
+          0.049,
           0.319,
-          0.023,
+          0.022,
           -0.227,
           0.375,
-          0.157
+          0.158
         ],
         [
-          -0.006,
-          0.115,
-          0.31,
+          -0.005,
+          0.117,
+          0.311,
           0.412,
           0.107,
           1.0,
-          0.282,
-          0.302,
-          0.022,
-          -0.024,
-          0.003,
+          0.283,
+          0.303,
+          0.025,
+          -0.023,
+          0.007,
           0.23,
-          0.086,
-          0.289,
-          0.394,
-          0.33,
-          -0.026,
+          0.087,
+          0.29,
+          0.392,
+          0.331,
+          -0.021,
           0.341,
           0.233,
-          0.577
+          0.576
         ],
         [
           -0.273,
@@ -118462,18 +118563,18 @@
           0.704,
           0.545,
           -0.167,
-          0.282,
+          0.283,
           1.0,
           -0.002,
-          -0.151,
+          -0.152,
           -0.146,
-          -0.273,
+          -0.274,
           0.084,
           -0.073,
           -0.049,
-          0.478,
+          0.479,
           0.313,
-          -0.256,
+          -0.258,
           0.783,
           -0.014,
           0.566
@@ -118484,87 +118585,87 @@
           0.016,
           -0.001,
           0.322,
-          0.302,
+          0.303,
           -0.002,
           1.0,
-          0.082,
-          0.184,
-          0.314,
+          0.081,
+          0.183,
+          0.315,
           0.394,
-          0.063,
+          0.062,
           0.253,
-          0.17,
+          0.171,
           0.182,
           0.186,
           0.029,
           0.284,
-          0.375
+          0.376
         ],
         [
           0.293,
-          -0.018,
+          -0.019,
           -0.222,
           -0.016,
           -0.025,
-          0.022,
-          -0.151,
-          0.082,
+          0.025,
+          -0.152,
+          0.081,
           1.0,
-          0.459,
-          0.377,
+          0.458,
+          0.374,
           -0.19,
-          0.331,
+          0.33,
+          -0.086,
+          -0.114,
+          -0.272,
+          0.384,
+          -0.266,
           -0.084,
-          -0.117,
-          -0.27,
-          0.386,
-          -0.265,
-          -0.084,
-          -0.086
+          -0.085
         ],
         [
-          0.255,
-          0.073,
-          -0.257,
-          -0.196,
+          0.254,
+          0.071,
+          -0.258,
+          -0.197,
           0.017,
-          -0.024,
+          -0.023,
           -0.146,
-          0.184,
-          0.459,
+          0.183,
+          0.458,
           1.0,
-          0.47,
+          0.469,
           -0.064,
-          0.267,
-          -0.093,
-          -0.21,
-          -0.374,
+          0.266,
+          -0.094,
+          -0.208,
+          -0.376,
           0.581,
           -0.315,
-          -0.125,
-          -0.13
+          -0.124,
+          -0.129
         ],
         [
-          0.29,
-          0.204,
-          -0.213,
-          -0.194,
+          0.289,
+          0.202,
+          -0.215,
+          -0.195,
           0.066,
-          0.003,
-          -0.273,
-          0.314,
-          0.377,
-          0.47,
+          0.007,
+          -0.274,
+          0.315,
+          0.374,
+          0.469,
           1.0,
-          0.091,
-          0.29,
-          -0.002,
-          -0.098,
-          -0.242,
-          0.485,
+          0.093,
+          0.289,
+          -0.004,
+          -0.093,
+          -0.245,
+          0.479,
           -0.261,
-          0.021,
-          0.039
+          0.022,
+          0.042
         ],
         [
           0.051,
@@ -118577,13 +118678,13 @@
           0.394,
           -0.19,
           -0.064,
-          0.091,
+          0.093,
           1.0,
-          -0.103,
+          -0.102,
           0.482,
           0.274,
           0.469,
-          -0.073,
+          -0.072,
           0.123,
           0.34,
           0.454
@@ -118594,21 +118695,21 @@
           0.007,
           0.211,
           -0.239,
-          0.086,
+          0.087,
           -0.073,
-          0.063,
-          0.331,
-          0.267,
-          0.29,
-          -0.103,
+          0.062,
+          0.33,
+          0.266,
+          0.289,
+          -0.102,
           1.0,
           -0.241,
-          0.042,
+          0.043,
           -0.193,
-          0.366,
+          0.367,
           -0.03,
-          0.003,
-          0.117
+          0.004,
+          0.118
         ],
         [
           0.105,
@@ -118616,87 +118717,87 @@
           -0.023,
           -0.092,
           0.82,
-          0.289,
+          0.29,
           -0.049,
           0.253,
-          -0.084,
-          -0.093,
-          -0.002,
+          -0.086,
+          -0.094,
+          -0.004,
           0.482,
           -0.241,
           1.0,
-          0.108,
+          0.109,
           0.389,
-          -0.019,
+          -0.022,
           -0.066,
-          0.329,
-          0.212
+          0.33,
+          0.213
         ],
         [
-          -0.061,
-          0.007,
-          0.496,
-          0.459,
-          0.048,
-          0.394,
-          0.478,
-          0.17,
-          -0.117,
-          -0.21,
-          -0.098,
+          -0.06,
+          0.009,
+          0.497,
+          0.46,
+          0.049,
+          0.392,
+          0.479,
+          0.171,
+          -0.114,
+          -0.208,
+          -0.093,
           0.274,
-          0.042,
-          0.108,
+          0.043,
+          0.109,
           1.0,
-          0.48,
-          -0.212,
-          0.665,
+          0.482,
+          -0.204,
+          0.666,
           0.126,
           0.753
         ],
         [
-          -0.145,
+          -0.146,
           0.199,
           0.428,
           0.29,
           0.319,
-          0.33,
+          0.331,
           0.313,
           0.182,
-          -0.27,
-          -0.374,
-          -0.242,
+          -0.272,
+          -0.376,
+          -0.245,
           0.469,
           -0.193,
           0.389,
-          0.48,
+          0.482,
           1.0,
-          -0.271,
+          -0.276,
           0.473,
-          0.182,
-          0.533
+          0.183,
+          0.534
         ],
         [
           0.331,
-          0.138,
-          -0.259,
-          -0.176,
-          0.023,
-          -0.026,
-          -0.256,
+          0.135,
+          -0.262,
+          -0.178,
+          0.022,
+          -0.021,
+          -0.258,
           0.186,
-          0.386,
+          0.384,
           0.581,
-          0.485,
-          -0.073,
-          0.366,
-          -0.019,
-          -0.212,
-          -0.271,
+          0.479,
+          -0.072,
+          0.367,
+          -0.022,
+          -0.204,
+          -0.276,
           1.0,
-          -0.351,
+          -0.353,
           -0.078,
-          -0.105
+          -0.102
         ],
         [
           -0.254,
@@ -118707,18 +118808,18 @@
           0.341,
           0.783,
           0.029,
-          -0.265,
+          -0.266,
           -0.315,
           -0.261,
           0.123,
           -0.03,
           -0.066,
-          0.665,
+          0.666,
           0.473,
-          -0.351,
+          -0.353,
           1.0,
           0.004,
-          0.757
+          0.758
         ],
         [
           0.117,
@@ -118730,37 +118831,37 @@
           -0.014,
           0.284,
           -0.084,
-          -0.125,
-          0.021,
+          -0.124,
+          0.022,
           0.34,
-          0.003,
-          0.329,
+          0.004,
+          0.33,
           0.126,
-          0.182,
+          0.183,
           -0.078,
           0.004,
           1.0,
           0.272
         ],
         [
-          0.011,
-          0.1,
+          0.012,
+          0.101,
           0.661,
           0.648,
-          0.157,
-          0.577,
+          0.158,
+          0.576,
           0.566,
-          0.375,
-          -0.086,
-          -0.13,
-          0.039,
+          0.376,
+          -0.085,
+          -0.129,
+          0.042,
           0.454,
-          0.117,
-          0.212,
+          0.118,
+          0.213,
           0.753,
-          0.533,
-          -0.105,
-          0.757,
+          0.534,
+          -0.102,
+          0.758,
           0.272,
           1.0
         ]
