@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-27T07:21:36.813329+00:00",
+  "generado": "2026-12-27T13:59:11.368715+00:00",
   "errores": [
     "Gemini no respondió: noticias sin resumen",
     "Banco Central: sin dato nuevo de ipsa (se muestra el anterior)",
@@ -8,17 +8,39 @@
   "bloques": {
     "mundo": [
       {
-        "titulo_neutral": "China securities group urges coordinated support to stabilize stock market: report",
+        "titulo_neutral": "Economic calendar: New Year’s Eve brings jobless-claims data",
         "resumen": "",
         "articulos": [
           {
-            "titular": "China securities group urges coordinated support to stabilize stock market: report",
+            "titular": "Economic calendar: New Year’s Eve brings jobless-claims data",
+            "extracto": "",
+            "medio": "MarketWatch",
+            "grupo": "MarketWatch",
+            "lean": "centro-derecha",
+            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=b128a44a-18a1-47bf-a167-9d622d525edc&mod=mw_rss_bulletins",
+            "fecha": "2026-12-27T13:56:01+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro-derecha"
+        ],
+        "grupos_presentes": [
+          "MarketWatch"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Dimision del gobernador del banco central de Israel",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Israel’s central bank governor Amir Yaron announces his resignation",
             "extracto": "",
             "medio": "Investing.com",
             "grupo": "Investing.com",
             "lean": "centro",
-            "url": "https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185",
-            "fecha": "2026-12-27T06:41:51+00:00"
+            "url": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
+            "fecha": "2026-12-27T13:42:19+00:00"
           }
         ],
         "leans_presentes": [
@@ -30,26 +52,39 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Ataques ciberneticos asistidos por inteligencia artificial afectan a empresas de pago en China",
+        "titulo_neutral": "China completes US trade barrier probes, holds back findings - Reuters",
         "resumen": "",
         "articulos": [
           {
-            "titular": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+            "titular": "China completes US trade barrier probes, holds back findings - Reuters",
             "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
+            "medio": "Reuters",
+            "grupo": "Reuters",
             "lean": "centro",
-            "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
-            "fecha": "2026-12-27T05:36:19+00:00"
-          },
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
+            "fecha": "2026-12-27T13:33:26+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Reuters"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Goldman’s 10 questions for 2026: What they predicted vs. what actually happened",
+        "resumen": "",
+        "articulos": [
           {
-            "titular": "China payment accounts hit by AI-assisted cyberattacks, Caixin reports",
+            "titular": "Goldman’s 10 questions for 2026: What they predicted vs. what actually happened",
             "extracto": "",
             "medio": "Investing.com",
             "grupo": "Investing.com",
             "lean": "centro",
-            "url": "https://www.investing.com/news/economy-news/china-payment-accounts-hit-by-aiassisted-cyberattacks-caixin-reports-5104181",
-            "fecha": "2026-12-27T04:20:41+00:00"
+            "url": "https://www.investing.com/news/economy-news/goldmans-10-questions-for-2026-what-they-predicted-vs-what-actually-happened-5104195",
+            "fecha": "2026-12-27T13:27:13+00:00"
           }
         ],
         "leans_presentes": [
@@ -61,17 +96,61 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Israel kills Hezbollah military commander near Beirut",
+        "titulo_neutral": "Ataques de Israel en el este de Líbano",
         "resumen": "",
         "articulos": [
           {
-            "titular": "Israel kills Hezbollah military commander near Beirut",
+            "titular": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
             "extracto": "",
             "medio": "Investing.com",
             "grupo": "Investing.com",
             "lean": "centro",
-            "url": "https://www.investing.com/news/stock-market-news/israel-kills-hezbollah-military-commander-near-beirut-93CH-5104182",
-            "fecha": "2026-12-27T05:28:25+00:00"
+            "url": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
+            "fecha": "2026-12-27T13:18:22+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "What you should be worrying about instead of a stock-market-wide crash",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "What you should be worrying about instead of a stock-market-wide crash",
+            "extracto": "",
+            "medio": "MarketWatch",
+            "grupo": "MarketWatch",
+            "lean": "centro-derecha",
+            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=3e9a5c93-75e2-427b-b6df-85b7dc02d536&mod=mw_rss_bulletins",
+            "fecha": "2026-12-27T13:18:10+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro-derecha"
+        ],
+        "grupos_presentes": [
+          "MarketWatch"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.66%",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.66%",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193",
+            "fecha": "2026-12-27T12:45:04+00:00"
           }
         ],
         "leans_presentes": [
@@ -103,131 +182,105 @@
           "MarketWatch"
         ],
         "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "PSL's overseas splurge driven by market reality, says Multan franchise owner - Reuters",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "PSL's overseas splurge driven by market reality, says Multan franchise owner - Reuters",
-            "extracto": "",
-            "medio": "Reuters",
-            "grupo": "Reuters",
-            "lean": "centro",
-            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdklJejd6am82OGpjRVVXeWNCOXUwVHRoRmRFLTN1aVgwMzEyeG5WZG1uS0R6SzZHc2wxd2NrMTY3MzhFYzV4Q1pVYkp5TXhrd2x4SFd6TVZVSmRKQ0JmYm5zSlVxNEFwM1NNNFliUl9lSUc4WDJIUGFsY2p4UzR6OU52ZDRBbjBSSjZKSE1JMFVTVTRiRjFWLVA4S3Vxc19CWldnVmtVaF9EZUJFbFh5TGZzZzZWb2NuYXZHbnhBcHF6TVk?oc=5",
-            "fecha": "2026-12-26T10:55:45+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Reuters"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Sound smart at your holiday table with these MarketWatch conversation starters",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Sound smart at your holiday table with these MarketWatch conversation starters",
-            "extracto": "",
-            "medio": "MarketWatch",
-            "grupo": "MarketWatch",
-            "lean": "centro-derecha",
-            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=dceb2301-a661-4fbb-9871-9f290b3fa3b4&mod=mw_rss_bulletins",
-            "fecha": "2026-12-24T22:44:07+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro-derecha"
-        ],
-        "grupos_presentes": [
-          "MarketWatch"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Mortgage rates inch higher above 7%, offering no help for home buyers in 2027",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Mortgage rates inch higher above 7%, offering no help for home buyers in 2027",
-            "extracto": "",
-            "medio": "MarketWatch",
-            "grupo": "MarketWatch",
-            "lean": "centro-derecha",
-            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=0084c92b-4024-4dd4-b256-7d8ef7415832&mod=mw_rss_bulletins",
-            "fecha": "2026-12-24T20:41:16+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro-derecha"
-        ],
-        "grupos_presentes": [
-          "MarketWatch"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Diesel drops below $5 a gallon for first time since July, easing inflation fears",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Diesel drops below $5 a gallon for first time since July, easing inflation fears",
-            "extracto": "",
-            "medio": "MarketWatch",
-            "grupo": "MarketWatch",
-            "lean": "centro-derecha",
-            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=a5471530-acf3-4136-92e7-2f9fa6e6135c&mod=mw_rss_bulletins",
-            "fecha": "2026-12-24T19:37:59+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro-derecha"
-        ],
-        "grupos_presentes": [
-          "MarketWatch"
-        ],
-        "cobertura_unilateral": true
       }
     ],
     "chile": [
       {
-        "titulo_neutral": "Números reciclados, identidades expuestas",
-        "resumen": "",
+        "titulo_neutral": "Declaraciones de Daniel Mas sobre las propuestas de Boric y la crisis de Anglo American",
+        "resumen": "El Presidente Kast y Boric mantuvieron una conversacion telefonica para coordinar propuestas frente a la emergencia en el rio Mapocho. En paralelo, el ministro Daniel Mas asumio un rol central en la gestion de la crisis generada por Anglo American, enfrentando cuestionamientos sobre la respuesta gubernamental.",
         "articulos": [
           {
-            "titular": "Números reciclados, identidades expuestas",
+            "titular": "“Haría el llamado a trabajar en conjunto”: Ministro Mas por propuestas enviadas por Boric ante emergencia del Mapocho",
             "extracto": "",
-            "medio": "CIPER",
-            "grupo": "sin fines de lucro",
+            "medio": "The Clinic",
+            "grupo": "independiente",
             "lean": "no aplica",
-            "url": "https://www.ciperchile.cl/2026/12/26/numero-reciclados-identidades-expuestas/?utm_source=rss&utm_medium=rss&utm_campaign=numero-reciclados-identidades-expuestas",
-            "fecha": "2026-12-27T01:42:06+00:00"
+            "url": "https://www.theclinic.cl/2026/12/27/haria-el-llamado-a-trabajar-en-conjunto-ministro-mas-por-propuestas-enviadas-por-boric-ante-emergencia-del-mapocho/",
+            "fecha": "2026-12-27T13:49:40+00:00"
+          },
+          {
+            "titular": "Daniel Mas: “La empresa (Anglo American) no ha estado a la altura; sus ejecutivos, el directorio, toda la línea que toma decisiones no ha estado a la altura”",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/nacional/daniel-mas-apunta-a-anglo-american/",
+            "fecha": "2026-12-27T12:28:19+00:00"
+          },
+          {
+            "titular": "Perfil de Kike Mujica al ministro Daniel Mas en medio de la crisis por Anglo American: ¿Sobrevivirá el designado?",
+            "extracto": "",
+            "medio": "The Clinic",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.theclinic.cl/2026/12/27/perfil-de-kike-mujica-al-ministro-daniel-mas-en-medio-de-la-crisis-por-anglo-american-sobrevivira-el-designado/",
+            "fecha": "2026-12-27T11:00:00+00:00"
           }
         ],
         "leans_presentes": [
           "no aplica"
         ],
         "grupos_presentes": [
-          "sin fines de lucro"
+          "independiente"
         ],
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Laurence Golborne, ex ministro de Minería y caso los Bronces: “Le hace un daño tremendo al sector. Pagan justos por pecadores”",
+        "titulo_neutral": "Modificación de la ley de sillas o alzadores para menores en California",
+        "resumen": "Una nueva normativa en California modifica los requisitos de seguridad infantil para vehiculos a partir de 2027. La medida establece que el paso al cinturon de seguridad estara condicionado a la aprobacion de un examen postural especifico en lugar de aplicarse automaticamente por edad.",
+        "articulos": [
+          {
+            "titular": "Hasta los 16 años si no pasan un test: California decidió aumentar la edad de menores que deben usar silla o alzador",
+            "extracto": "",
+            "medio": "The Clinic",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.theclinic.cl/2026/12/27/hasta-los-16-anos-como-california-decidio-aumentar-la-edad-de-menores-que-deben-usar-silla-o-alzador/",
+            "fecha": "2026-12-27T13:29:18+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "independiente"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "No subestimen a Francisca Toledo. Por Beatriz Veneta",
         "resumen": "",
         "articulos": [
           {
-            "titular": "Laurence Golborne, ex ministro de Minería y caso los Bronces: “Le hace un daño tremendo al sector. Pagan justos por pecadores”",
+            "titular": "No subestimen a Francisca Toledo. Por Beatriz Veneta",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/opinion/no-subestimen-francisca-toledo-veneta/",
+            "fecha": "2026-12-27T12:49:25+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "independiente"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Ciberataques en países asiáticos",
+        "resumen": "Diversas instituciones financieras de la region han ordenado el retorno de su personal de vacaciones durante el fin de semana. El objetivo es fortalecer los mecanismos de defensa digital ante el incremento en la sofisticacion y frecuencia de los ciberataques impulsados por inteligencia artificial.",
+        "articulos": [
+          {
+            "titular": "Los países asiáticos se enfrentan a nuevos ciberataques a medida que los piratas informáticos amplían sus objetivos.",
             "extracto": "",
             "medio": "Diario Financiero",
             "grupo": "Claro",
             "lean": "no aplica",
-            "url": "http://www.df.cl/laurence-golborne-ex-ministro-de-mineria-y-caso-los-bronces-le-hace-un",
-            "fecha": "2026-12-27T00:00:48+00:00"
+            "url": "http://www.df.cl/internacional/multinacionales/los-paises-asiaticos-se-enfrentan-a-nuevos-ciberataques-a-medida-que-los",
+            "fecha": "2026-12-27T12:38:00+00:00"
           }
         ],
         "leans_presentes": [
@@ -239,9 +292,49 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "La huella de Anglo American en Chile: los 40 años de expansión de la gigante del cobre detrás de la crisis del Mapocho",
+        "titulo_neutral": "Declaraciones sobre Inteligencia Artificial de la Directora Ejecutiva de Microsoft Latam",
         "resumen": "",
         "articulos": [
+          {
+            "titular": "Directora Ejecutiva Microsoft Latam: “Es exagerado decir que con la IA se va a extinguir la humanidad; es como de película”",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/df-mas/personaje/directora-ejecutiva-microsoft-latam-es-exagerado-decir-que-con-la-ia-se",
+            "fecha": "2026-12-27T12:15:30+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "Claro"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Crisis operacional y ambiental en la mina Los Bronces y el río Mapocho",
+        "resumen": "El director ejecutivo de Anglo American viajo a Chile en el contexto de la grave emergencia ambiental provocada en el rio Mapocho por las faenas de Los Bronces. Tras sostener reuniones con autoridades y declarar ante la fiscalia, el alto ejecutivo abandono el pais mientras crecen las criticas internacionales y locales hacia la gestion de la minera.",
+        "articulos": [
+          {
+            "titular": "Los Bronces puertas adentro, en la nefasta semana en que hizo crisis su operación",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/df-mas/por-dentro/los-bronces-puertas-adentro-en-la-nefasta-semana-en-que-hizo-crisis-su",
+            "fecha": "2026-12-27T12:03:23+00:00"
+          },
+          {
+            "titular": "Laurence Golborne, ex ministro de Minería y caso los Bronces: “Le hace un daño tremendo al sector. Pagan justos por pecadores”",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/laurence-golborne-ex-ministro-de-mineria-y-caso-los-bronces-le-hace-un",
+            "fecha": "2026-12-27T00:00:48+00:00"
+          },
           {
             "titular": "La huella de Anglo American en Chile: los 40 años de expansión de la gigante del cobre detrás de la crisis del Mapocho",
             "extracto": "",
@@ -250,20 +343,7 @@
             "lean": "no aplica",
             "url": "https://www.ex-ante.cl/negocios/anglo-american-en-chile-crisis-los-bronces/",
             "fecha": "2026-12-27T00:00:45+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Cómo la prensa británica ha abordado la crisis de Los Bronces y Anglo American",
-        "resumen": "",
-        "articulos": [
+          },
           {
             "titular": "Cómo la prensa británica ha abordado la crisis de Los Bronces y Anglo American",
             "extracto": "",
@@ -272,20 +352,7 @@
             "lean": "no aplica",
             "url": "https://www.ex-ante.cl/internacional/prensa-inglesa-crisis-anglo-american/",
             "fecha": "2026-12-26T23:55:19+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Extensión de la paralización de la mina Los Bronces ordenada por el Tribunal Ambiental",
-        "resumen": "",
-        "articulos": [
+          },
           {
             "titular": "Los Bronces y crisis del río Mapocho: extienden paralización de la mina hasta el 15 de enero",
             "extracto": "",
@@ -295,73 +362,6 @@
             "url": "https://www.ex-ante.cl/nacional/paralizacion-los-bronces-15-enero/",
             "fecha": "2026-12-26T23:50:40+00:00"
           },
-          {
-            "titular": "Tribunal ambiental ordena extender paralización Los Bronces hasta el 15 de enero",
-            "extracto": "",
-            "medio": "Diario Financiero",
-            "grupo": "Claro",
-            "lean": "no aplica",
-            "url": "http://www.df.cl/empresas/mineria/sma-pide-extender-paralizacion-de-los-bronces-mientras-gobierno-reabre-las",
-            "fecha": "2026-12-26T23:25:03+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente",
-          "Claro"
-        ],
-        "cobertura_unilateral": false
-      },
-      {
-        "titulo_neutral": "El cisne negro",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "El cisne negro",
-            "extracto": "",
-            "medio": "Ex-Ante",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/opinion/el-cisne-negro-kenneth-bunker/",
-            "fecha": "2026-12-26T23:45:44+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Héctor Soto sobre Clint Eastwood: “Su gran legado es el rescate del cine clásico”",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Héctor Soto sobre Clint Eastwood: “Su gran legado es el rescate del cine clásico”",
-            "extracto": "",
-            "medio": "Ex-Ante",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/cultura/hector-soto-clint-eastwood-legado-cine/",
-            "fecha": "2026-12-26T23:40:37+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Quién es José Sáez, el gerente de Aguas Andinas que enfrenta la emergencia del Mapocho desatada por Los Bronces",
-        "resumen": "",
-        "articulos": [
           {
             "titular": "Quién es José Sáez, el gerente de Aguas Andinas que enfrenta la emergencia del Mapocho desatada por Los Bronces",
             "extracto": "",
@@ -376,6 +376,51 @@
           "no aplica"
         ],
         "grupos_presentes": [
+          "Claro",
+          "independiente"
+        ],
+        "cobertura_unilateral": false
+      },
+      {
+        "titulo_neutral": "¿Va aprendiendo el gobierno a tocar la guitarra?",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "¿Va aprendiendo el gobierno a tocar la guitarra?",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/opinion/gobierno-tocar-guitarra-munoz-riveros/",
+            "fecha": "2026-12-27T11:41:07+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "independiente"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Asociación para la creación del restaurante Montenegro en Vitacura",
+        "resumen": "Dos reconocidos operadores gastronomicos decidieron unirse en lugar de competir por un codiciado local en un exclusivo sector de Vitacura. Junto a un destacado chef, integraron sus experiencias para inaugurar un nuevo restaurante enfocado en cocina mediterranea y parrilladas.",
+        "articulos": [
+          {
+            "titular": "No se conocían, los separan veinte años, pero querían  el mismo local de Vitacura: cómo se armó la dupla de socios del restaurante Montenegro",
+            "extracto": "",
+            "medio": "The Clinic",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.theclinic.cl/2026/12/27/no-se-conocian-los-separan-veinte-anos-pero-querian-el-mismo-local-de-vitacura-como-se-armo-la-dupla-de-socios-del-restaurante-montenegro/",
+            "fecha": "2026-12-27T11:26:00+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
           "independiente"
         ],
         "cobertura_unilateral": true
@@ -383,34 +428,34 @@
     ],
     "actualidad": [
       {
-        "titular": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers - Reuters",
+        "titular": "Hezbollah commander killed near Beirut",
+        "medio": "France24",
+        "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+        "fecha": "2026-12-27T13:36:18+00:00"
+      },
+      {
+        "titular": "El Niño-linked heatwave in Bolivia kills 13, president says",
+        "medio": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+        "fecha": "2026-12-27T13:34:38+00:00"
+      },
+      {
+        "titular": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
         "medio": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSW1pYkRzYnRRTGFFckQwanlvckxNTGNkWjR5YjJBcThTazJTYU5RT3ZYanlOWmZZa1BwaDMxRzJydTlTUVkzeTFNOFVCT2UxSTZlTmFReEx0X0l0RHdZZ1M5MW1DUDBRTmJQQWw2bE5nS0N5VllvQlZZTnA2Yzdab2xWbXhFdzFQUlE0TkNETUljdnhVRWdyNXNIVlU3a3hWVk5sQzFNeVZfTTVYMjZ3c1diSk44U0ROamJEWUV6NVlRZVhJcEY3eHA0MjE?oc=5",
-        "fecha": "2026-12-27T07:12:09+00:00"
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+        "fecha": "2026-12-27T13:17:48+00:00"
       },
       {
-        "titular": "Trump has not lost his power to shape US politics",
-        "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
-        "fecha": "2026-12-27T07:04:44+00:00"
+        "titular": "Ex PM Hasina to return to Bangladesh",
+        "medio": "France24",
+        "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
+        "fecha": "2026-12-27T13:17:31+00:00"
       },
       {
-        "titular": "One killed as two trains collide in northern Egypt",
-        "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
-        "fecha": "2026-12-27T06:59:13+00:00"
-      },
-      {
-        "titular": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
-        "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
-        "fecha": "2026-12-27T06:58:06+00:00"
-      },
-      {
-        "titular": "Jake Middleton helps Flames edge Canucks, snap winless drought - Reuters",
-        "medio": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS2xwZVg2MXIxanA1dm42NmxsTG9uYUdUZ1hxcXh2NWtTQlgtQXIxQ3FFS21IeXdBTzhTUUgxRkktOU50TFJYUWtHXzhOc0p2akc4RXRobVB5SDBKZ0lqT3JPeWZaY0ZEQUxqOGhpYnNjcE44NzZ6cVZWTWxLWnFTd0VNQUR3eXNWdFZRRUc5S0tQTkhNc2g2NThpc0NQamxyNUZmcmJ1Wk5hZGxtaWRQaWJ3N0FIZw?oc=5",
-        "fecha": "2026-12-27T06:56:25+00:00"
+        "titular": "Voting underway in Serbia",
+        "medio": "France24",
+        "url": "https://www.france24.com/en/voting-underway-in-serbia",
+        "fecha": "2026-12-27T13:16:36+00:00"
       }
     ]
   },
@@ -908,6 +953,10 @@
           },
           {
             "fecha": "2026-12-27T07:00:00",
+            "valor": 257.76
+          },
+          {
+            "fecha": "2026-12-27T13:00:00",
             "valor": 257.76
           }
         ],
@@ -5955,7 +6004,7 @@
       "noticias": [
         {
           "titular": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
-          "extracto": "Un grupo de cinco empresas conocidas como Reyes de los Dividendos demuestra una sólida capacidad histórica para superar las inevitables caídas del mercado bursátil. Estas compañías ofrecen estabilidad financiera a los inversores durante periodos económicos difíciles.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5964,7 +6013,7 @@
         },
         {
           "titular": "He Inherited Family Money, Wrote Science Fiction in Tahiti and Set One Goal in 1995: Live on His Dividends. They Paid About $14,200 That Year and $86,600 in 2017",
-          "extracto": "Una estrategia de inversión basada en dividendos creada en la década de 1990 sigue siendo funcional, aunque en la actualidad requiere una cantidad de capital significativamente mayor para generar ingresos equivalentes. Asimismo, el plan enfrenta vulnerabilidades ocultas que pueden afectar su efectividad a largo plazo.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5973,7 +6022,7 @@
         },
         {
           "titular": "Need $3,200 a Month When You Retire at 65? Here’s How Much You Need in Your Portfolio.",
-          "extracto": "Coordinar la edad de jubilación con el momento de solicitar la seguridad social altera considerablemente los objetivos financieros personales. Una simulación financiera con seis empresas de dividendos y un capital inicial analiza si es posible sostener un presupuesto exclusivamente mediante estas rentas.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5982,7 +6031,7 @@
         },
         {
           "titular": "What Is Johnson & Johnson (JNJ) Signaling With Its New Blood Cancer Data?",
-          "extracto": "Johnson y Johnson divulgó avances clínicos recientes sobre diversos tratamientos oncológicos y autoinmunes, incluyendo resultados de ensayos para varias moléculas en desarrollo. Además, la compañía obtuvo importantes designaciones regulatorias internacionales que respaldan sus programas de investigación en enfermedades hematológicas.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5991,7 +6040,7 @@
         },
         {
           "titular": "If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide",
-          "extracto": "Grandes corporaciones del sector salud como Johnson y Johnson, Abbott y AbbVie ofrecen productos médicos esenciales que resultan atractivos para estrategias de inversión defensivas. El análisis de estas firmas evalúa su papel dentro de una cartera prudente y destaca los riesgos asociados a cada una.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -6939,6 +6988,10 @@
           },
           {
             "fecha": "2026-12-27T07:00:00",
+            "valor": 94.07
+          },
+          {
+            "fecha": "2026-12-27T13:00:00",
             "valor": 94.07
           }
         ],
@@ -11985,8 +12038,17 @@
       },
       "noticias": [
         {
+          "titular": "“He Told Us About Coca-Cola And Egged Us On To Buy The Stock.” Ty Cobb’s Baseball Salary Never Topped $40,000, But When He Died In 1961, His Estate Was Worth An Estimated $11.78 Million, All Because Of Two Stocks",
+          "extracto": "",
+          "medio": "Yahoo Finance",
+          "grupo": "sin-clasificar",
+          "lean": "sin-clasificar",
+          "url": "https://247wallst.com/investing/2026/12/27/he-told-us-about-coca-cola-and-egged-us-on-to-buy-the-stock-ty-cobbs-baseball-salary-never-topped-40000-but-when-he-died-in-1961-his-estate-was-worth-an-estimated-11-78-million-all-becaus/?.tsrc=rss",
+          "fecha": "2026-12-27T11:32:39+00:00"
+        },
+        {
           "titular": "Coca-Cola's Dividend Yield Is Near Its Lowest Since 2008. Here's the Annual Return I Expect Over the Next Decade.",
-          "extracto": "Inversores anteriores que adquirieron acciones con rendimientos de dividendos comparables experimentaron un crecimiento de pagos significativamente mayor. Esta desaceleracion actual en el incremento de los dividendos afecta el atractivo a largo plazo para quienes buscan ingresos recurrentes.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -11995,7 +12057,7 @@
         },
         {
           "titular": "Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends",
-          "extracto": "El fuerte incremento en el valor bursatil de esta destacada empresa de bebidas ha encarecido la adquisicion de sus tradicionales fuentes de ingresos. Como resultado, los nuevos inversionistas deben pagar un precio superior por cada unidad de dividendo obtenida.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -12004,7 +12066,7 @@
         },
         {
           "titular": "The Ultimate Set-It-and-Forget-It Dividend Stock for 2027",
-          "extracto": "Coca-Cola acumula mas de seis decadas consecutivas incrementando la retribucion a sus accionistas. Diversos analistas evaluan los factores clave que garantizan la continuidad de esta tendencia positiva para los proximos anos.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -12013,21 +12075,12 @@
         },
         {
           "titular": "How Raised Earnings Outlook At Coca Cola Stock Has Changed Its Investment Story",
-          "extracto": "La corporacion elevo sus expectativas financieras para 2026 tras registrar una demanda firme y concretar nuevas alianzas comerciales estrategicas. Este solido desempeño operativo fortalece las proyecciones de flujo de caja y mejora las perspectivas de crecimiento para los accionistas.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
           "url": "https://finance.yahoo.com/markets/stocks/articles/raised-earnings-outlook-coca-cola-151125019.html?.tsrc=rss",
           "fecha": "2026-12-24T15:11:25+00:00"
-        },
-        {
-          "titular": "Coca-Cola Stock Prediction: A New All-Time High Is Within Reach",
-          "extracto": "Diversos factores macroeconómicos y corporativos generan incertidumbre sobre el futuro bursátil de Coca-Cola, a pesar de sus recientes resultados financieros positivos. Los analistas debaten si la empresa podrá superar estos obstáculos para alcanzar nuevos máximos en su cotización.",
-          "medio": "Yahoo Finance",
-          "grupo": "sin-clasificar",
-          "lean": "sin-clasificar",
-          "url": "https://247wallst.com/investing/2026/12/23/coca-cola-stock-prediction-a-new-all-time-high-is-within-reach/?.tsrc=rss",
-          "fecha": "2026-12-23T18:03:11+00:00"
         }
       ],
       "fundamentales": {
@@ -13066,6 +13119,10 @@
           },
           {
             "fecha": "2026-12-27T07:00:00",
+            "valor": 141.76
+          },
+          {
+            "fecha": "2026-12-27T13:00:00",
             "valor": 141.76
           }
         ],
@@ -18816,8 +18873,17 @@
       },
       "noticias": [
         {
+          "titular": "Worried About a Recession? 2 Dividend Stocks Investors Can Count on No Matter What 2027 Brings",
+          "extracto": "Las acciones de primera calidad con dividendos sirven para estabilar las carteras y reducir la volatilidad del mercado. Su inclusion es fundamental para mantener inversiones equilibradas a largo plazo.",
+          "medio": "Yahoo Finance",
+          "grupo": "sin-clasificar",
+          "lean": "sin-clasificar",
+          "url": "https://www.fool.com/investing/2026/12/27/worried-about-a-recession-2-dividend-stocks-investors-can-count-on-no-matter-what-2027-brings/?.tsrc=rss",
+          "fecha": "2026-12-27T11:40:02+00:00"
+        },
+        {
           "titular": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
-          "extracto": "Los fondos cotizados del sector tecnológico muestran un rendimiento inferior al del mercado general y se alejan de sus máximos recientes. Esta situación refleja un momento de menor dinamismo para las inversiones centradas en la tecnología.",
+          "extracto": "Los fondos cotizados del sector tecnologico experimentan una baja respecto a sus maximos recientes y muestran un rendimiento inferior al resto del mercado. Esta situacion refleja cautela entre los inversores de tecnologia.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18826,7 +18892,7 @@
         },
         {
           "titular": "Which Funds With Semiconductor Exposure Fit Big Techs AI Buildout?",
-          "extracto": "Grandes empresas tecnológicas han incrementado sus presupuestos proyectados para 2026, lo que genera dudas sobre las diferencias entre los distintos fondos de semiconductores. Analizar estas opciones es clave para los inversores debido al impacto real que dichos gastos tendrán en la demanda de microchips.",
+          "extracto": "El incremento presupuestario de las principales empresas tecnologicas para inteligencia artificial plantea dudas sobre que fondo de semiconductores ofrece la exposicion mas adecuada. La evolucion de la demanda dependera de que estas inversiones se traduzcan en despliegues reales de infraestructura.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18835,7 +18901,7 @@
         },
         {
           "titular": "Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund",
-          "extracto": "Amazon ofrece capacidad de cálculo a los creadores de inteligencia artificial, mientras que un fondo cotizado especializado en semiconductores invierte en los fabricantes de los circuitos integrados necesarios para estos centros de datos. Ambas actividades forman parte de la infraestructura esencial para el desarrollo tecnológico actual.",
+          "extracto": "Amazon suministra capacidad de computacion a creadores de inteligencia artificial mientras que determinados fondos sectoriales invierten en los fabricantes de procesadores. Esta relacion conecta el software avanzado con el hardware necesario para los centros de datos.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18844,21 +18910,12 @@
         },
         {
           "titular": "S&P 500 Sectors Look Mixed Heading Into Year-End — Here’s What Will Change That in Early 2027",
-          "extracto": "Los sectores económicos registran resultados variados durante el año 2026, reflejando un comportamiento dispar en los mercados bursátiles. Para evaluar el estado general de la bolsa estadounidense, resulta útil analizar los rendimientos sectoriales junto con fondos cotizados específicos.",
+          "extracto": "Los sectores economicos muestran resultados variados durante el ano actual, lo que requiere el uso de fondos especificos para medir el pulso de la economia estadounidense. Estos indicadores permiten evaluar el comportamiento bursatil general.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
           "url": "https://www.barchart.com/story/news/9357256/s-p-500-sectors-look-mixed-heading-into-year-end-heres-what-will-change-that-in-early-2027?.tsrc=rss",
           "fecha": "2026-12-18T22:43:41+00:00"
-        },
-        {
-          "titular": "Intel Stock Is Having Its Worst Quarter Since at Least 1980",
-          "extracto": "Las acciones de Intel cayeron con fuerza a pesar de haber reportado resultados financieros muy positivos en el trimestre. Una perspectiva financiera débil, un accidente grave en una planta y las dudas sobre su división de fabricación provocaron la huida de los inversores.",
-          "medio": "Yahoo Finance",
-          "grupo": "sin-clasificar",
-          "lean": "sin-clasificar",
-          "url": "https://247wallst.com/investing/2026/12/26/intel-stock-is-having-its-worst-quarter-since-at-least-1980/?.tsrc=rss",
-          "fecha": "2026-12-26T14:37:33+00:00"
         }
       ]
     },
@@ -19463,6 +19520,10 @@
           },
           {
             "fecha": "2026-12-27T07:00:00",
+            "valor": 211.25
+          },
+          {
+            "fecha": "2026-12-27T13:00:00",
             "valor": 211.25
           }
         ],
@@ -25122,7 +25183,7 @@
       "noticias": [
         {
           "titular": "How Would You Fix Take-Two's Profit Margin?",
-          "extracto": "A pesar de generar miles de millones en ingresos anuales, las acciones de Take-Two Interactive han registrado un rendimiento inferior al del índice S&P 500 durante los últimos cinco años. Esto refleja un contraste entre el crecimiento financiero de la empresa y la apreciación de su valor bursátil.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25131,7 +25192,7 @@
         },
         {
           "titular": "Wall Street Bulls Look Optimistic About Take-Two (TTWO): Should You Buy?",
-          "extracto": "Los analistas financieros mantienen recomendaciones favorables para adquirir acciones de Take-Two, aunque persisten dudas sobre la confiabilidad de estas evaluaciones bursátiles. Esta situación genera debate entre los inversores acerca de la conveniencia real de sumar el título a sus carteras.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25140,7 +25201,7 @@
         },
         {
           "titular": "Take Two Interactive Software (TTWO) Issued Takedowns Over An Unofficial AI Built PC Build",
-          "extracto": "La empresa Take-Two exigió la eliminación de una adaptación no oficial para PC de Grand Theft Auto VI creada por aficionados mediante inteligencia artificial. La iniciativa busca proteger los derechos de propiedad intelectual de la compañía frenando la distribución de material no autorizado.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25149,7 +25210,7 @@
         },
         {
           "titular": "Take-Two Interactive (TTWO) Rises As Market Takes a Dip: Key Facts",
-          "extracto": "Las acciones de Take-Two experimentaron un repunte leve del uno por ciento al cierre de la última jornada bursátil. Este movimiento diario refleja las fluctuaciones habituales en la cotización de la empresa dentro del mercado de valores.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25158,7 +25219,7 @@
         },
         {
           "titular": "MSGM vs. TTWO: Which Stock Is the Better Value Option?",
-          "extracto": "Se analiza el desempeño financiero de Take-Two en comparación con MSGM para determinar cuál de ambas opciones representa una mejor alternativa de valor para los inversores. El estudio busca identificar qué compañía ofrece perspectivas más atractivas en función de sus métricas actuales.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -26241,6 +26302,10 @@
           },
           {
             "fecha": "2026-12-27T07:00:00",
+            "valor": 680.68
+          },
+          {
+            "fecha": "2026-12-27T13:00:00",
             "valor": 680.68
           }
         ],
@@ -32400,7 +32465,7 @@
       "noticias": [
         {
           "titular": "Vanguard's overlooked ETF races ahead of VOO but hides a risk",
-          "extracto": "La diferencia entre los precios actuales y los beneficios corporativos encarece de manera significativa la participación en el mercado financiero.",
+          "extracto": "La diferencia entre los precios actuales y los beneficios corporativos encarece significativamente la participación en el mercado. Esto complica la entrada de nuevos participantes debido a valoraciones poco alineadas con las ganancias.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32409,7 +32474,7 @@
         },
         {
           "titular": "Nvidia Through VOO: About $108,000 Per $2 Million",
-          "extracto": "La concentración de Nvidia en fondos como VOO y en carteras personales multiplica la exposición al riesgo ante caídas drásticas en el valor de dicha tecnológica.",
+          "extracto": "Inversores que combinan fondos indexados amplios como VOO con posiciones directas en Nvidia asumen una concentración de riesgo muy elevada. Las fuertes caídas de esta empresa tecnológica impactan de manera desproporcionada en el patrimonio global de las carteras.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32418,7 +32483,7 @@
         },
         {
           "titular": "Is VOO Still the Best S&P 500 ETF to Own in 2027? Here's My Honest Assessment.",
-          "extracto": "Aunque el fondo VOO ha sido históricamente la opción preferida para seguir el índice S&P 500, su idoneidad actual puede variar según el perfil de cada inversor.",
+          "extracto": "El fondo cotizado VOO ha sido históricamente la opción preferida para replicar el índice S&P 500, pero su idoneidad actual es cuestionada por diversos analistas. Los cambios en la composición del mercado sugieren que los inversores deben reevaluar sus estrategias de diversificación.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32427,7 +32492,7 @@
         },
         {
           "titular": "VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million",
-          "extracto": "Dos fondos cotizados con el mismo rendimiento y índice subyacente atrajeron un comportamiento inversor opuesto, evidenciado por sus comisiones y fluctuaciones recientes.",
+          "extracto": "Dos fondos que replican idénticos índices con rendimientos similares experimentaron comportamientos de flujo de capital completamente opuestos por parte de los inversores. Un análisis de las comisiones y costes operativos revela los motivos que llevan a preferir la opción más tradicional.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32436,7 +32501,7 @@
         },
         {
           "titular": "VOO Lost 93% Measured In Nvidia Over Ten Years",
-          "extracto": "El crecimiento exponencial de empresas tecnológicas como Nvidia ha incrementado notablemente su peso dentro de fondos diversificados como VOO a lo largo de los años.",
+          "extracto": "A pesar de la alta rentabilidad histórica de VOO, su rendimiento palidece al compararse con el crecimiento exponencial de Nvidia en la última década. El peso de las grandes tecnológicas dentro del fondo ha aumentado considerablemente, concentrando gran parte del valor total en pocas empresas.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32688,7 +32753,7 @@
               "valor": 466.63
             },
             {
-              "fecha": "2026-12-27T07:00:00",
+              "fecha": "2026-12-27T13:00:00",
               "valor": 466.63
             }
           ],
@@ -38953,7 +39018,7 @@
               "valor": 141.93
             },
             {
-              "fecha": "2026-12-27T07:00:00",
+              "fecha": "2026-12-27T13:00:00",
               "valor": 141.93
             }
           ],
@@ -44746,7 +44811,7 @@
               "valor": 209.3
             },
             {
-              "fecha": "2026-12-27T07:00:00",
+              "fecha": "2026-12-27T13:00:00",
               "valor": 209.3
             }
           ],
@@ -50751,7 +50816,7 @@
               "valor": 108.03
             },
             {
-              "fecha": "2026-12-27T07:00:00",
+              "fecha": "2026-12-27T13:00:00",
               "valor": 108.03
             }
           ],
@@ -56180,7 +56245,7 @@
               "valor": 83.95
             },
             {
-              "fecha": "2026-12-27T07:00:00",
+              "fecha": "2026-12-27T13:00:00",
               "valor": 83.95
             }
           ],
@@ -61969,7 +62034,7 @@
               "valor": 588.78
             },
             {
-              "fecha": "2026-12-27T07:00:00",
+              "fecha": "2026-12-27T13:00:00",
               "valor": 588.78
             }
           ],
@@ -67778,7 +67843,7 @@
               "valor": 438.28
             },
             {
-              "fecha": "2026-12-27T07:00:00",
+              "fecha": "2026-12-27T13:00:00",
               "valor": 438.28
             }
           ],
@@ -73567,7 +73632,7 @@
               "valor": 80.26
             },
             {
-              "fecha": "2026-12-27T07:00:00",
+              "fecha": "2026-12-27T13:00:00",
               "valor": 80.26
             }
           ],
@@ -79356,7 +79421,7 @@
               "valor": 292.91
             },
             {
-              "fecha": "2026-12-27T07:00:00",
+              "fecha": "2026-12-27T13:00:00",
               "valor": 292.91
             }
           ],
@@ -84849,7 +84914,7 @@
               "valor": 141.83
             },
             {
-              "fecha": "2026-12-27T07:00:00",
+              "fecha": "2026-12-27T13:00:00",
               "valor": 141.83
             }
           ],
@@ -90198,7 +90263,7 @@
               "valor": 481.1
             },
             {
-              "fecha": "2026-12-27T07:00:00",
+              "fecha": "2026-12-27T13:00:00",
               "valor": 481.1
             }
           ],
@@ -95691,7 +95756,7 @@
               "valor": 57.07
             },
             {
-              "fecha": "2026-12-27T07:00:00",
+              "fecha": "2026-12-27T13:00:00",
               "valor": 57.07
             }
           ],
@@ -101400,7 +101465,7 @@
               "valor": 156.67
             },
             {
-              "fecha": "2026-12-27T07:00:00",
+              "fecha": "2026-12-27T13:00:00",
               "valor": 156.67
             }
           ],
@@ -106749,7 +106814,7 @@
               "valor": 120.04
             },
             {
-              "fecha": "2026-12-27T07:00:00",
+              "fecha": "2026-12-27T13:00:00",
               "valor": 120.04
             }
           ],
@@ -112692,7 +112757,7 @@
             "valor": 287.03
           },
           {
-            "fecha": "2026-12-27T07:00:00",
+            "fecha": "2026-12-27T13:00:00",
             "valor": 287.03
           }
         ],
