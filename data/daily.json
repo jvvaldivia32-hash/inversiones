@@ -1,11 +1,42 @@
 {
-  "generado": "2026-12-27T00:04:45.397277+00:00",
+  "generado": "2026-12-27T00:55:12.883602+00:00",
   "errores": [
     "Banco Central: sin dato nuevo de ipsa (se muestra el anterior)",
     "Fintual: sin saldo nuevo (Fintual /goals respondió 401), falla desde 2026-12-04"
   ],
   "bloques": {
     "mundo": [
+      {
+        "titulo_neutral": "SK Hynix inicia la produccion de chips HBM4E",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+            "fecha": "2026-12-27T00:42:15+00:00"
+          },
+          {
+            "titular": "SK Hynix begins mass production of next-generation HBM4E chips",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173",
+            "fecha": "2026-12-27T00:25:33+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com"
+        ],
+        "cobertura_unilateral": true
+      },
       {
         "titulo_neutral": "Iraq puts security forces on highest alert after militia threat",
         "resumen": "",
@@ -17,7 +48,7 @@
             "grupo": "Investing.com",
             "lean": "centro",
             "url": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146",
-            "fecha": "2026-12-26T23:42:22+00:00"
+            "fecha": "2026-12-27T00:00:18+00:00"
           }
         ],
         "leans_presentes": [
@@ -29,7 +60,7 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Hackeo a Coinbase",
+        "titulo_neutral": "Coinbase says hackers exploited bug to steal corporate cash",
         "resumen": "",
         "articulos": [
           {
@@ -40,37 +71,6 @@
             "lean": "centro",
             "url": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169",
             "fecha": "2026-12-26T23:30:24+00:00"
-          },
-          {
-            "titular": "Coinbase hit by Christmas Day hack via deposit bug",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168",
-            "fecha": "2026-12-26T22:21:26+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Investing.com"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
-            "fecha": "2026-12-26T21:20:03+00:00"
           }
         ],
         "leans_presentes": [
@@ -194,8 +194,8 @@
     ],
     "chile": [
       {
-        "titulo_neutral": "Paralizacion y medidas judiciales de la mina Los Bronces tras contaminacion del rio Mapocho",
-        "resumen": "La crisis ambiental generada por los vertidos de la minera Anglo American en el río Mapocho ha provocado repercusiones políticas, sanitarias y empresariales en Chile. El Gobierno ha fiscalizado las operaciones, exigido reparaciones y evaluado los daños, mientras que la empresa defiende la estabilidad de sus tranques y enfrenta cuestionamientos sobre su gobernanza.",
+        "titulo_neutral": "Declaraciones de Laurence Golborne sobre el caso Los Bronces",
+        "resumen": "Una figura histórica vinculada al rescate minero en Chile cuestiona el funcionamiento interno de la corporación minera Anglo American. Aunque advierte sobre la necesidad de exigir responsabilidades, señala que las decisiones drásticas sobre la industria deben tomarse con prudencia económica y social.",
         "articulos": [
           {
             "titular": "Laurence Golborne, ex ministro de Minería y caso los Bronces: “Le hace un daño tremendo al sector. Pagan justos por pecadores”",
@@ -205,7 +205,20 @@
             "lean": "no aplica",
             "url": "http://www.df.cl/laurence-golborne-ex-ministro-de-mineria-y-caso-los-bronces-le-hace-un",
             "fecha": "2026-12-27T00:00:48+00:00"
-          },
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "Claro"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Reportajes y análisis sobre la trayectoria y operaciones de Anglo American en Chile",
+        "resumen": "La contaminación del río Mapocho provocada por la faena Los Bronces generó una grave crisis ambiental que motivó la visita urgente del máximo ejecutivo de la compañía al país. La situación desató cuestionamientos sobre los estándares de gobernanza corporativa de la firma extranjera y puso en alerta a distintos gremios empresariales chilenos.",
+        "articulos": [
           {
             "titular": "La huella de Anglo American en Chile: los 40 años de expansión de la gigante del cobre detrás de la crisis del Mapocho",
             "extracto": "",
@@ -225,58 +238,22 @@
             "fecha": "2026-12-26T23:55:19+00:00"
           },
           {
-            "titular": "Los Bronces y crisis del río Mapocho: extienden paralización de la mina hasta el 15 de enero",
+            "titular": "El cisne negro",
             "extracto": "",
             "medio": "Ex-Ante",
             "grupo": "independiente",
             "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/nacional/paralizacion-los-bronces-15-enero/",
-            "fecha": "2026-12-26T23:50:40+00:00"
+            "url": "https://www.ex-ante.cl/opinion/el-cisne-negro-kenneth-bunker/",
+            "fecha": "2026-12-26T23:45:44+00:00"
           },
           {
-            "titular": "Quién es José Sáez, el gerente de Aguas Andinas que enfrenta la emergencia del Mapocho desatada por Los Bronces",
-            "extracto": "",
-            "medio": "Ex-Ante",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/negocios/ejecutivo-aguas-andinas-crisis-los-bronces/",
-            "fecha": "2026-12-26T23:35:03+00:00"
-          },
-          {
-            "titular": "Emanuel Ibarra: “Anglo American ha estado lejos de actuar con el estándar técnico de la gran minería”",
+            "titular": "Turismo estatal: una microhistoria",
             "extracto": "",
             "medio": "Diario Financiero",
             "grupo": "Claro",
             "lean": "no aplica",
-            "url": "http://www.df.cl/df-mas/personaje/emanuel-ibarra-anglo-american-ha-estado-lejos-de-actuar-con-el-estandar",
-            "fecha": "2026-12-26T23:26:06+00:00"
-          },
-          {
-            "titular": "Tribunal ambiental ordena extender paralización Los Bronces hasta el 15 de enero",
-            "extracto": "",
-            "medio": "Diario Financiero",
-            "grupo": "Claro",
-            "lean": "no aplica",
-            "url": "http://www.df.cl/empresas/mineria/sma-pide-extender-paralizacion-de-los-bronces-mientras-gobierno-reabre-las",
-            "fecha": "2026-12-26T23:25:03+00:00"
-          },
-          {
-            "titular": "Experto advierte que contaminación del Mapocho puede detonar ecoansiedad y entrega claves para enfrentarla",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/26/experto-advierte-que-contaminacion-del-mapocho-puede-detonar-ecoansiedad-y-entrega-claves-para-enfrentarla/",
-            "fecha": "2026-12-26T21:00:00+00:00"
-          },
-          {
-            "titular": "Evaluar Estado de Catástrofe y compensaciones: Gabriel Boric contactó a Presidente Kast ante contaminación del río Mapocho",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/26/evaluar-estado-de-catastrofe-y-compensaciones-gabriel-boric-contacto-a-presidente-kast-para-apoyar-en-catastrofe-del-mapocho/",
-            "fecha": "2026-12-26T20:52:21+00:00"
+            "url": "http://www.df.cl/df-mas/opinion/turismo-estatal-una-microhistoria",
+            "fecha": "2026-12-26T19:02:57+00:00"
           },
           {
             "titular": "Los Bronces puertas adentro, en la nefasta semana en que hizo crisis su operación",
@@ -286,88 +263,52 @@
             "lean": "no aplica",
             "url": "http://www.df.cl/df-mas/por-dentro/los-bronces-puertas-adentro-en-la-nefasta-semana-en-que-hizo-crisis-su",
             "fecha": "2026-12-26T16:15:36+00:00"
-          },
-          {
-            "titular": "Anglo American confirma la estabilidad física del tranque Pérez Caldera: aseguran que resistiría terremoto 9,2",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/26/anglo-american-confirma-la-estabilidad-fisica-del-tranque-perez-caldera-aseguran-que-resistiria-terremoto-92/",
-            "fecha": "2026-12-26T15:50:04+00:00"
-          },
-          {
-            "titular": "Anglo American señala que tranque Pérez Caldera se encuentra estable y cumpliendo los criterios de seguridad",
-            "extracto": "",
-            "medio": "Ex-Ante",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/nacional/anglo-american-tranque-perez-caldera/",
-            "fecha": "2026-12-26T15:42:55+00:00"
-          },
-          {
-            "titular": "Gobierno levanta prohibición de venta de lechugas de zonas afectadas, tras reapertura de bocatomas",
-            "extracto": "",
-            "medio": "Ex-Ante",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/nacional/levantan-prohibicion-venta-lechugas/",
-            "fecha": "2026-12-26T13:17:46+00:00"
-          },
-          {
-            "titular": "Gobierno informa disminución de manganeso en río Mapocho: “Anglo American va a tener que reparar todos los daños que ha hecho”",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/26/gobierno-informa-disminucion-de-manganeso-en-rio-mapocho-anglo-american-va-a-tener-que-reparar-todos-los-danos-que-ha-hecho/",
-            "fecha": "2026-12-26T13:11:30+00:00"
-          },
-          {
-            "titular": "Acuerdo por US$ 5 mil millones entre Anglo American y Codelco queda en riesgo ante posible sanción a minera Los Bronces",
-            "extracto": "",
-            "medio": "CIPER",
-            "grupo": "sin fines de lucro",
-            "lean": "no aplica",
-            "url": "https://www.ciperchile.cl/2026/12/26/acuerdo-por-us-5-mil-millones-entre-anglo-american-y-codelco-queda-en-riesgo-ante-posible-sancion-a-minera-los-bronces/?utm_source=rss&utm_medium=rss&utm_campaign=acuerdo-por-us-5-mil-millones-entre-anglo-american-y-codelco-queda-en-riesgo-ante-posible-sancion-a-minera-los-bronces",
-            "fecha": "2026-12-26T13:00:08+00:00"
           }
         ],
         "leans_presentes": [
           "no aplica"
         ],
         "grupos_presentes": [
-          "Claro",
           "independiente",
-          "sin fines de lucro"
+          "Claro"
         ],
         "cobertura_unilateral": false
       },
       {
-        "titulo_neutral": "El cisne negro",
-        "resumen": "La compañía involucrada en la reciente catástrofe ambiental busca calificar el incidente como un acontecimiento imprevisible e inevitable. De esta manera, pretende desviar la atención sobre posibles negligencias operativas y responsabilidades corporativas en el suceso.",
+        "titulo_neutral": "Tribunal ambiental extiende paralización de la mina Los Bronces",
+        "resumen": "La justicia acogió la solicitud de la entidad fiscalizadora para mantener paralizadas las faenas mineras tras considerar insuficientes las medidas de mitigación presentadas por la empresa. Paralelamente, las autoridades comunicaron la reactivación de las captaciones de agua y avances en las labores de drenaje.",
         "articulos": [
           {
-            "titular": "El cisne negro",
+            "titular": "Los Bronces y crisis del río Mapocho: extienden paralización de la mina hasta el 15 de enero",
             "extracto": "",
             "medio": "Ex-Ante",
             "grupo": "independiente",
             "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/opinion/el-cisne-negro-kenneth-bunker/",
-            "fecha": "2026-12-26T23:45:44+00:00"
+            "url": "https://www.ex-ante.cl/nacional/paralizacion-los-bronces-15-enero/",
+            "fecha": "2026-12-26T23:50:40+00:00"
+          },
+          {
+            "titular": "Tribunal ambiental ordena extender paralización Los Bronces hasta el 15 de enero",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/empresas/mineria/sma-pide-extender-paralizacion-de-los-bronces-mientras-gobierno-reabre-las",
+            "fecha": "2026-12-26T23:25:03+00:00"
           }
         ],
         "leans_presentes": [
           "no aplica"
         ],
         "grupos_presentes": [
-          "independiente"
+          "independiente",
+          "Claro"
         ],
-        "cobertura_unilateral": true
+        "cobertura_unilateral": false
       },
       {
-        "titulo_neutral": "Héctor Soto sobre Clint Eastwood: “Su gran legado es el rescate del cine clásico”",
-        "resumen": "El crítico cinematográfico Héctor Soto examina la trayectoria y el impacto cultural del fallecido actor y director estadounidense Clint Eastwood. El análisis repasa su contribución al género del western y su legado dentro de la industria del cine.",
+        "titulo_neutral": "Opinión sobre el legado de Clint Eastwood",
+        "resumen": "El crítico cinematográfico Héctor Soto examina la trayectoria y el impacto cultural del fallecido director y actor estadounidense Clint Eastwood. El análisis repasa su contribución al género del wéstern y su legado en la industria del séptimo arte.",
         "articulos": [
           {
             "titular": "Héctor Soto sobre Clint Eastwood: “Su gran legado es el rescate del cine clásico”",
@@ -388,105 +329,83 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Investigacion de la Fiscalia por muerte de una niña de dos años por desnutricion severa",
-        "resumen": "Un tribunal dictó prisión preventiva para los padres de una niña de dos años que falleció por desnutrición extrema en Navidad. La investigación de la Fiscalía reveló que la menor presentaba un peso crítico pese a pertenecer a un hogar con recursos económicos estables.",
+        "titulo_neutral": "Identificación del gerente de Aguas Andinas ante emergencia del río Mapocho",
+        "resumen": "José Sáez asumió un rol gerencial en la compañía sanitaria Aguas Andinas aportando su amplia experiencia en el sector. Su incorporación se produce en un momento clave marcado por los desafíos operacionales derivados de emergencias ambientales recientes.",
         "articulos": [
           {
-            "titular": "“Se trata de una familia de buena situación económica”: Fiscalía entregó detalles por muerte de niña de 2 años por desnutrición severa",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/26/se-trata-de-una-familia-de-buena-situacion-economica-fiscalia-entrego-detalles-por-muerte-de-nina-de-2-anos-por-desnutricion-severa/",
-            "fecha": "2026-12-26T20:06:16+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Turismo estatal: una microhistoria",
-        "resumen": "Ante una serie de desaciertos y confusiones administrativas, la rápida exigencia de dimisión a un colaborador involucrado en un conflicto de intereses ayudó al mandatario a recuperar autoridad. Esta decisión política sirvió para mitigar el desgaste de su imagen pública.",
-        "articulos": [
-          {
-            "titular": "Turismo estatal: una microhistoria",
-            "extracto": "",
-            "medio": "Diario Financiero",
-            "grupo": "Claro",
-            "lean": "no aplica",
-            "url": "http://www.df.cl/df-mas/opinion/turismo-estatal-una-microhistoria",
-            "fecha": "2026-12-26T19:02:57+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "Claro"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Detencion de un acusado por agredir a una mujer en situacion de calle en El Quisco",
-        "resumen": "Carabineros detuvo en El Quisco a un individuo acusado de rociar combustible a una mujer en situación de calle tras una discusión por restos de comida. La víctima debió ser internada en un hospital de la zona debido a las lesiones sufridas.",
-        "articulos": [
-          {
-            "titular": "Carabineros detuvo a acusado de rociar petróleo a mujer en situación de calle por pedir restos de asado en El Quisco",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/26/carabineros-detuvo-a-acusado-de-rociar-petroleo-a-mujer-en-situacion-de-calle-por-pedir-restos-de-asado-en-el-quisco/",
-            "fecha": "2026-12-26T18:01:08+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "“AVLA” poco, pero crece harto: los planes de la aseguradora chilena que acaba de levantar US$ 47 millones",
-        "resumen": "La compañía AVLA concretó la inyección de recursos financieros más cuantiosa de su historia corporativa reciente. Esta operación busca fortalecer su posición en el mercado y respaldar sus planes de expansión comercial.",
-        "articulos": [
-          {
-            "titular": "“AVLA” poco, pero crece harto: los planes de la aseguradora chilena que acaba de levantar US$ 47 millones",
-            "extracto": "",
-            "medio": "Diario Financiero",
-            "grupo": "Claro",
-            "lean": "no aplica",
-            "url": "http://www.df.cl/df-mas/por-dentro/avla-poco-pero-crece-harto-los-planes-de-la-aseguradora-chilena-que",
-            "fecha": "2026-12-26T15:56:40+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "Claro"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Por qué los mayores de 50 años lideran la contratación en grandes empresas (mientras sube el desempleo juvenil)",
-        "resumen": "Un análisis realizado por la Sofofa muestra que las grandes compañías del país incrementaron significativamente la contratación de trabajadores formales mayores de cincuenta años. Esta tendencia refleja un esfuerzo por incorporar a este sector demográfico al mercado laboral formal.",
-        "articulos": [
-          {
-            "titular": "Por qué los mayores de 50 años lideran la contratación en grandes empresas (mientras sube el desempleo juvenil)",
+            "titular": "Quién es José Sáez, el gerente de Aguas Andinas que enfrenta la emergencia del Mapocho desatada por Los Bronces",
             "extracto": "",
             "medio": "Ex-Ante",
             "grupo": "independiente",
             "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/negocios/empleo-empresas-contratan-mayores-50-anos/",
-            "fecha": "2026-12-26T15:45:42+00:00"
+            "url": "https://www.ex-ante.cl/negocios/ejecutivo-aguas-andinas-crisis-los-bronces/",
+            "fecha": "2026-12-26T23:35:03+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "independiente"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Críticas de Emanuel Ibarra a la actuación técnica de Anglo American",
+        "resumen": "El superintendente del Medio Ambiente calificó el derrame ocurrido en las faenas de Los Bronces como el incidente más grave registrado por la institución. La autoridad supervisa las acciones de mitigación exigidas a la compañía minera a un mes del inicio de la contingencia.",
+        "articulos": [
+          {
+            "titular": "Emanuel Ibarra: “Anglo American ha estado lejos de actuar con el estándar técnico de la gran minería”",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/df-mas/personaje/emanuel-ibarra-anglo-american-ha-estado-lejos-de-actuar-con-el-estandar",
+            "fecha": "2026-12-26T23:26:06+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "Claro"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Efectos psicológicos de la contaminación del río Mapocho",
+        "resumen": "Especialistas en salud mental advierten que la constante exposición a noticias sobre desastres ecológicos, como la contaminación del río Mapocho, puede provocar altos niveles de ansiedad en la ciudadanía. Asimismo, los expertos entregan recomendaciones prácticas para afrontar estos episodios de angustia ambiental.",
+        "articulos": [
+          {
+            "titular": "Experto advierte que contaminación del Mapocho puede detonar ecoansiedad y entrega claves para enfrentarla",
+            "extracto": "",
+            "medio": "The Clinic",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.theclinic.cl/2026/12/26/experto-advierte-que-contaminacion-del-mapocho-puede-detonar-ecoansiedad-y-entrega-claves-para-enfrentarla/",
+            "fecha": "2026-12-26T21:00:00+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "independiente"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Contacto entre Gabriel Boric y José Antonio Kast por contaminación del río Mapocho",
+        "resumen": "El expresidente Gabriel Boric se comunicó con el mandatario en ejercicio para proponerle diversas iniciativas destinadas a enfrentar la crisis en el río Mapocho. Las sugerencias priorizan el control sanitario de la zona afectada y el establecimiento de mecanismos de fiscalización y compensación.",
+        "articulos": [
+          {
+            "titular": "Evaluar Estado de Catástrofe y compensaciones: Gabriel Boric contactó a Presidente Kast ante contaminación del río Mapocho",
+            "extracto": "",
+            "medio": "The Clinic",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.theclinic.cl/2026/12/26/evaluar-estado-de-catastrofe-y-compensaciones-gabriel-boric-contacto-a-presidente-kast-para-apoyar-en-catastrofe-del-mapocho/",
+            "fecha": "2026-12-26T20:52:21+00:00"
           }
         ],
         "leans_presentes": [
@@ -500,34 +419,34 @@
     ],
     "actualidad": [
       {
-        "titular": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
+        "titular": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Reuters",
+        "medio": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
+        "fecha": "2026-12-27T00:42:33+00:00"
+      },
+      {
+        "titular": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
         "medio": "BBC",
         "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-        "fecha": "2026-12-26T23:50:12+00:00"
+        "fecha": "2026-12-27T00:40:13+00:00"
       },
       {
-        "titular": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-        "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
-        "fecha": "2026-12-26T23:26:07+00:00"
-      },
-      {
-        "titular": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
-        "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
-        "fecha": "2026-12-26T23:25:44+00:00"
-      },
-      {
-        "titular": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+        "titular": "Hezbollah's top military commander targeted in air strike, Israel says",
         "medio": "BBC",
-        "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
-        "fecha": "2026-12-26T23:06:43+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "fecha": "2026-12-27T00:38:41+00:00"
       },
       {
-        "titular": "Korean food is having a global moment - but is struggling at home",
+        "titular": "Arab bus driver attacked by group of yeshiva Jews",
+        "medio": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+        "fecha": "2026-12-27T00:12:17+00:00"
+      },
+      {
+        "titular": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
         "medio": "BBC",
-        "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-        "fecha": "2026-12-26T23:05:52+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+        "fecha": "2026-12-27T00:03:03+00:00"
       }
     ]
   },
@@ -6063,8 +5982,17 @@
       },
       "noticias": [
         {
+          "titular": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
+          "extracto": "Un grupo de cinco empresas reconocidas por su historial de pagos de dividendos cuenta con la solidez necesaria para resistir las inevitables caídas bursátiles. Estas compañías ofrecen estabilidad a los inversores que buscan proteger su capital durante periodos de contracción económica.",
+          "medio": "Yahoo Finance",
+          "grupo": "sin-clasificar",
+          "lean": "sin-clasificar",
+          "url": "https://www.fool.com/investing/2026/12/26/stock-market-sell-off-5-dividend-stocks-built-to-weather-the-storm/?.tsrc=rss",
+          "fecha": "2026-12-27T00:05:02+00:00"
+        },
+        {
           "titular": "He Inherited Family Money, Wrote Science Fiction in Tahiti and Set One Goal in 1995: Live on His Dividends. They Paid About $14,200 That Year and $86,600 in 2017",
-          "extracto": "Un famoso enfoque de inversión basado en dividendos, ideado en 1995, demuestra ser funcional aunque requiere hoy una inversión significativamente mayor debido a cambios económicos.",
+          "extracto": "Una estrategia de inversión basada en dividendos desarrollada en la década de 1990 demuestra ser funcional, aunque hoy en día requiere de una inversión inicial mucho mayor para igualar los ingresos del pasado. Además, el plan expone una vulnerabilidad oculta que puede afectar su efectividad a largo plazo.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -6073,7 +6001,7 @@
         },
         {
           "titular": "Need $3,200 a Month When You Retire at 65? Here’s How Much You Need in Your Portfolio.",
-          "extracto": "Un análisis financiero evalúa si una cartera de seiscientos mil dólares centrada en acciones con dividendos puede sostener los gastos de jubilación al coordinar la edad de retiro con los beneficios gubernamentales.",
+          "extracto": "Coordinar la edad de jubilación con el momento de solicitar la seguridad social altera significativamente la planificación financiera personal. Un análisis reciente con una cartera de trescientos mil dólares evalúa si los pagos por dividendos son suficientes para cubrir completamente los gastos de retiro.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -6082,7 +6010,7 @@
         },
         {
           "titular": "What Is Johnson & Johnson (JNJ) Signaling With Its New Blood Cancer Data?",
-          "extracto": "Johnson & Johnson presentó avances clínicos y regulatorios en tratamientos oncológicos y hematológicos, obteniendo importantes designaciones especiales de agencias internacionales para sus nuevos fármacos.",
+          "extracto": "La compañía farmacéutica Johnson & Johnson presentó nuevos datos clínicos sobre sus tratamientos en oncología hematológica y recibió designaciones regulatorias prioritarias por parte de agencias internacionales. Los avances abarcan ensayos preliminares y prolongados para diversos tipos de cáncer en la sangre y padecimientos autoinmunes.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -6091,21 +6019,12 @@
         },
         {
           "titular": "If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide",
-          "extracto": "Tres grandes corporaciones del sector salud son analizadas para determinar su viabilidad y los posibles riesgos en estrategias de inversión orientadas a la protección de capital.",
+          "extracto": "Gigantes del sector salud como Johnson & Johnson, Abbott y AbbVie ofrecen productos médicos esenciales que resultan atractivos para estrategias de inversión conservadoras. Analizar su desempeño permite identificar tanto su potencial de protección ante escenarios adversos como los riesgos específicos de cada una.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
           "url": "https://www.fool.com/investing/2026/12/25/if-a-stock-market-crash-is-coming-these-3-healthcare-stocks-are-the-smartest-place-to-hide/?.tsrc=rss",
           "fecha": "2026-12-25T21:50:02+00:00"
-        },
-        {
-          "titular": "4 Dividend Stocks That Have Paid Retirees Through Every Recession Since 2000",
-          "extracto": "Cuatro compañías de sectores inusuales han mantenido el pago de dividendos durante múltiples crisis económicas, aunque enfrentan vulnerabilidades actuales que podrían amenazar su historial.",
-          "medio": "Yahoo Finance",
-          "grupo": "sin-clasificar",
-          "lean": "sin-clasificar",
-          "url": "https://247wallst.com/investing/2026/12/25/4-dividend-stocks-that-have-paid-retirees-through-every-recession-since-2000/?.tsrc=rss",
-          "fecha": "2026-12-25T14:00:47+00:00"
         }
       ],
       "fundamentales": {
@@ -12086,8 +12005,26 @@
       },
       "noticias": [
         {
+          "titular": "3 Reasons to Buy Coca-Cola Stock Before 2027",
+          "extracto": "",
+          "medio": "Yahoo Finance",
+          "grupo": "sin-clasificar",
+          "lean": "sin-clasificar",
+          "url": "https://www.fool.com/investing/2026/12/25/3-reasons-to-buy-coca-cola-stock-before-2027/?.tsrc=rss",
+          "fecha": "2026-12-25T20:05:02+00:00"
+        },
+        {
+          "titular": "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks That Have What It Takes to Weather the Storm.",
+          "extracto": "Los principales índices bursátiles han entrado en territorio de corrección durante el último trimestre, lo que sugiere a los inversores la necesidad de adoptar una postura prudente.",
+          "medio": "Yahoo Finance",
+          "grupo": "sin-clasificar",
+          "lean": "sin-clasificar",
+          "url": "https://www.fool.com/investing/2026/12/25/market-volatility-is-accelerating-as-the-year-nears-a-close-3-consumer-stocks-that-have-what-it-takes-to-weather-the-storm/?.tsrc=rss",
+          "fecha": "2026-12-25T16:50:02+00:00"
+        },
+        {
           "titular": "Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends",
-          "extracto": "El incremento en el valor accionario de la principal empresa de bebidas ha elevado el costo de adquirir sus dividendos estables.",
+          "extracto": "El incremento en el valor de las acciones de una empresa líder en bebidas ha encarecido la adquisición de sus distribuciones de ingresos constantes.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -12096,7 +12033,7 @@
         },
         {
           "titular": "The Ultimate Set-It-and-Forget-It Dividend Stock for 2027",
-          "extracto": "Coca-Cola acumula más de seis décadas incrementando sus pagos a accionistas, y existen indicios favorables sobre la continuidad de esta política para el año 2027.",
+          "extracto": "La compañía Coca-Cola acumula más de seis décadas incrementando sus pagos a los accionistas, existiendo expectativas favorables sobre la continuidad de esta racha.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -12105,30 +12042,12 @@
         },
         {
           "titular": "How Raised Earnings Outlook At Coca Cola Stock Has Changed Its Investment Story",
-          "extracto": "La compañía mejoró sus previsiones financieras gracias a la solidez en la demanda y nuevos acuerdos comerciales, lo que fortalece su generación de efectivo.",
+          "extracto": "Coca-Cola incrementó su proyección de ganancias para el año 2026 impulsada por una sólida demanda y nuevos acuerdos comerciales, lo que fortalece sus expectativas financieras.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
           "url": "https://finance.yahoo.com/markets/stocks/articles/raised-earnings-outlook-coca-cola-151125019.html?.tsrc=rss",
           "fecha": "2026-12-24T15:11:25+00:00"
-        },
-        {
-          "titular": "Coca-Cola Stock Prediction: A New All-Time High Is Within Reach",
-          "extracto": "A pesar de diversas incertidumbres macroeconómicas y corporativas, los recientes resultados financieros positivos continúan atrayendo el interés de los inversionistas hacia la acción.",
-          "medio": "Yahoo Finance",
-          "grupo": "sin-clasificar",
-          "lean": "sin-clasificar",
-          "url": "https://247wallst.com/investing/2026/12/23/coca-cola-stock-prediction-a-new-all-time-high-is-within-reach/?.tsrc=rss",
-          "fecha": "2026-12-23T18:03:11+00:00"
-        },
-        {
-          "titular": "Why A Slice Of Coca-Cola Steadies A Tech Portfolio",
-          "extracto": "Una inversión realizada en la empresa hace cinco años habría superado los rendimientos del índice S&P 500, destacando por su menor volatilidad durante las caídas del mercado.",
-          "medio": "Yahoo Finance",
-          "grupo": "sin-clasificar",
-          "lean": "sin-clasificar",
-          "url": "https://www.trefis.com/stock/ko/articles/637914/why-a-slice-of-coca-cola-steadies-a-tech-portfolio/2026-12-23?.tsrc=rss",
-          "fecha": "2026-12-23T13:40:04+00:00"
         }
       ],
       "fundamentales": {
@@ -18910,7 +18829,7 @@
       "noticias": [
         {
           "titular": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
-          "extracto": "",
+          "extracto": "Los fondos cotizados del sector tecnológico muestran un rendimiento inferior al del mercado y se encuentran por debajo de sus máximos recientes. Esta situación refleja un momento de menor dinamismo para los activos vinculados a la tecnología.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18919,7 +18838,7 @@
         },
         {
           "titular": "Which Funds With Semiconductor Exposure Fit Big Techs AI Buildout?",
-          "extracto": "",
+          "extracto": "Las mayores empresas tecnológicas han incrementado notablemente sus presupuestos para infraestructura de inteligencia artificial, lo que reaviva el debate sobre qué fondo de semiconductores ofrece la mejor exposición a este crecimiento. La relevancia de esta inversión radica en si se traducirá en una demanda real y sostenida de microchips.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18928,7 +18847,7 @@
         },
         {
           "titular": "Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund",
-          "extracto": "",
+          "extracto": "Amazon suministra capacidad de procesamiento a creadores de inteligencia artificial, mientras que un fondo cotizado enfocado en semiconductores invierte en las corporaciones fabricantes de los procesadores necesarios para esos centros de datos. Ambas actividades forman parte de la cadena de suministro tecnológica actual.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18937,7 +18856,7 @@
         },
         {
           "titular": "S&P 500 Sectors Look Mixed Heading Into Year-End — Here’s What Will Change That in Early 2027",
-          "extracto": "",
+          "extracto": "Los once sectores económicos registran resultados diversos en lo que va del año, acompañados por diversos fondos de inversión clave para analizar la situación general de la bolsa estadounidense. Este comportamiento dispar permite evaluar el estado actual de la economía de Estados Unidos.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18946,7 +18865,7 @@
         },
         {
           "titular": "Intel Stock Is Having Its Worst Quarter Since at Least 1980",
-          "extracto": "",
+          "extracto": "Las acciones de Intel cayeron con fuerza a pesar de haber presentado excelentes resultados financieros trimestrales. La reacción negativa del mercado se debió a proyecciones desalentadoras, un accidente grave en una planta y dudas sobre sus compromisos de fabricación.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25210,8 +25129,17 @@
       },
       "noticias": [
         {
+          "titular": "Take-Two Stock Is Lower Than the Day Before GTA 6 Launch Despite It Making $3.79 Billion on Day One",
+          "extracto": "A pesar de un exitoso lanzamiento reciente, las acciones de Take-Two sufrieron caídas significativas en diciembre debido a preocupaciones sobre sus fuentes de ingresos a largo plazo. Un informe financiero programado para febrero podría aclarar el panorama sobre el valor real de la empresa.",
+          "medio": "Yahoo Finance",
+          "grupo": "sin-clasificar",
+          "lean": "sin-clasificar",
+          "url": "https://247wallst.com/investing/2026/12/25/take-two-stock-is-lower-than-the-day-before-gta-6-launch-despite-it-making-3-79-billion-on-day-one/?.tsrc=rss",
+          "fecha": "2026-12-25T16:57:44+00:00"
+        },
+        {
           "titular": "How Would You Fix Take-Two's Profit Margin?",
-          "extracto": "La empresa de videojuegos Take-Two Interactive ha registrado ingresos multimillonarios recientemente, pero el rendimiento de sus acciones ha quedado notablemente por debajo del índice general S&P 500 en los últimos cinco años.",
+          "extracto": "Take-Two Interactive registró ingresos multimillonarios en el último año, pero el rendimiento bursátil de sus acciones se ha mantenido muy por debajo del índice general S&P 500 durante los últimos cinco años.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25220,7 +25148,7 @@
         },
         {
           "titular": "Wall Street Bulls Look Optimistic About Take-Two (TTWO): Should You Buy?",
-          "extracto": "Los analistas de Wall Street mantienen recomendaciones positivas sobre Take-Two Interactive, aunque persisten dudas sobre la fiabilidad de estas valoraciones para determinar si realmente conviene adquirir los títulos.",
+          "extracto": "Aunque las recomendaciones de los analistas de Wall Street sugieren comprar acciones de Take-Two, persisten las dudas sobre la fiabilidad de estas calificaciones optimistas para los inversores.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25229,7 +25157,7 @@
         },
         {
           "titular": "Take Two Interactive Software (TTWO) Issued Takedowns Over An Unofficial AI Built PC Build",
-          "extracto": "La compañía Take-Two ha emitido avisos de retirada para bloquear una versión no oficial para PC de su próximo juego estrella, desarrollada por aficionados mediante herramientas de inteligencia artificial a partir de archivos filtrados.",
+          "extracto": "Take-Two Interactive emprendió acciones legales para bloquear la distribución de una versión no oficial para PC de Grand Theft Auto VI desarrollada por aficionados mediante inteligencia artificial. La compañía busca proteger su propiedad intelectual eliminando enlaces de descarga y repositorios del proyecto no autorizado.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25238,21 +25166,12 @@
         },
         {
           "titular": "Take-Two Interactive (TTWO) Rises As Market Takes a Dip: Key Facts",
-          "extracto": "Las acciones de Take-Two Interactive registraron un leve incremento en su cotización al cierre de la última jornada bursátil en comparación con el día anterior.",
+          "extracto": "Las acciones de Take-Two Interactive registraron un ligero incremento al cierre de la última jornada bursátil en comparación con el día anterior.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
           "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-ttwo-rises-market-215004117.html?.tsrc=rss",
           "fecha": "2026-12-22T21:50:04+00:00"
-        },
-        {
-          "titular": "MSGM vs. TTWO: Which Stock Is the Better Value Option?",
-          "extracto": "Se analiza cuál de las dos empresas, MSGM o Take-Two Interactive, representa una opción de inversión más atractiva en términos de valoración de mercado.",
-          "medio": "Yahoo Finance",
-          "grupo": "sin-clasificar",
-          "lean": "sin-clasificar",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/msgm-vs-ttwo-stock-better-154004606.html?.tsrc=rss",
-          "fecha": "2026-12-22T15:40:04+00:00"
         }
       ],
       "fundamentales": {
@@ -32485,7 +32404,7 @@
       "noticias": [
         {
           "titular": "Vanguard's overlooked ETF races ahead of VOO but hides a risk",
-          "extracto": "",
+          "extracto": "La gran diferencia entre las cotizaciones actuales y los beneficios reales incrementa considerablemente las barreras financieras para acceder al mercado. Esta situación complica la participación de nuevos inversionistas que buscan entrar en condiciones estables.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32494,7 +32413,7 @@
         },
         {
           "titular": "Nvidia Through VOO: About $108,000 Per $2 Million",
-          "extracto": "",
+          "extracto": "Concentrar inversiones individuales en valores específicos como Nvidia además de poseerlos a través de fondos indexados amplifica la exposición al riesgo de caídas drásticas. Históricamente, las fuertes correcciones de esta empresa tecnológica han demostrado un impacto considerable en el rendimiento general de las carteras diversificadas.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32503,7 +32422,7 @@
         },
         {
           "titular": "Is VOO Still the Best S&P 500 ETF to Own in 2027? Here's My Honest Assessment.",
-          "extracto": "",
+          "extracto": "Aunque el fondo cotizado VOO ha sido tradicionalmente la opción preferida para replicar el índice S&P 500, su idoneidad actual varía según el perfil de cada inversor. Es necesario evaluar alternativas debido a los cambios recientes en la dinámica del mercado financiero.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32512,7 +32431,7 @@
         },
         {
           "titular": "VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million",
-          "extracto": "",
+          "extracto": "Dos fondos cotizados que replican idénticos índices y ofrecen rentabilidades similares pueden recibir respuestas opuestas por parte de los mercados. Un análisis detallado de las comisiones y los movimientos de capital revela los factores que determinan la preferencia por los vehículos de inversión más tradicionales.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32521,7 +32440,7 @@
         },
         {
           "titular": "VOO Lost 93% Measured In Nvidia Over Ten Years",
-          "extracto": "",
+          "extracto": "El peso de las grandes empresas tecnológicas dentro de los fondos indexados ha crecido notablemente con los años, representando ahora una fracción significativa del valor total. Aunque su rentabilidad histórica supera a la del índice general, esta alta concentración incrementa la vulnerabilidad ante la volatilidad del sector.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
