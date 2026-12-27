@@ -1,55 +1,25 @@
 {
-  "generado": "2026-12-27T20:44:38.128016+00:00",
+  "generado": "2026-12-27T23:16:06.655077+00:00",
   "errores": [
+    "Reuters: feed sin respuesta o vacío",
+    "Gemini no respondió: noticias sin resumen",
     "Banco Central: sin dato nuevo de ipsa (se muestra el anterior)",
     "Fintual: sin saldo nuevo (Fintual /goals respondió 401), falla desde 2026-12-04"
   ],
   "bloques": {
     "mundo": [
       {
-        "titulo_neutral": "El gobernador del banco central de Israel dimite",
-        "resumen": "El máximo responsable de la entidad financiera central de Israel dejará su cargo de manera anticipada. Esta decisión genera incertidumbre en la dirección económica del país debido al momento político y financiero actual. Su salida se producirá casi dos años antes de lo previsto originalmente.",
-        "articulos": [
-          {
-            "titular": "Israel central bank chief to step down nearly two years early",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
-            "fecha": "2026-12-27T19:36:16+00:00"
-          },
-          {
-            "titular": "Israel central bank chief to step down nearly two years early - Reuters",
-            "extracto": "",
-            "medio": "Reuters",
-            "grupo": "Reuters",
-            "lean": "centro",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
-            "fecha": "2026-12-27T19:31:52+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Investing.com",
-          "Reuters"
-        ],
-        "cobertura_unilateral": false
-      },
-      {
-        "titulo_neutral": "San Francisco Tribune Names 10 Companies Powering the Move From AI Experiments to Production",
+        "titulo_neutral": "Investigacion a las operaciones con cobre de Susquehanna",
         "resumen": "",
         "articulos": [
           {
-            "titular": "San Francisco Tribune Names 10 Companies Powering the Move From AI Experiments to Production",
+            "titular": "US probed Susquehanna’s copper trades, closed case, document shows",
             "extracto": "",
             "medio": "Investing.com",
             "grupo": "Investing.com",
             "lean": "centro",
-            "url": "https://www.investing.com/news/company-news/san-francisco-tribune-names-10-companies-powering-the-move-from-ai-experiments-to-production-5104209",
-            "fecha": "2026-12-27T18:40:28+00:00"
+            "url": "https://www.investing.com/news/economy-news/us-probed-susquehannas-copper-trades-closed-case-document-shows-5104215",
+            "fecha": "2026-12-27T22:30:19+00:00"
           }
         ],
         "leans_presentes": [
@@ -61,8 +31,61 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Wartime budget leaves Iranian workers facing runaway inflation",
-        "resumen": "Los incrementos salariales aplicados recientemente resultan insuficientes para compensar el fuerte impacto inflacionario. El costo de vida sigue superando con creces los ajustes en las percepciones de los trabajadores. Esta situación erosiona de manera constante el poder adquisitivo de la población local.",
+        "titulo_neutral": "Implementacion de medidas de seguridad en Google Gemini por riesgos criptograficos",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-as-ai-encryption-fears-rattle-wall-street-5104216",
+            "fecha": "2026-12-27T22:30:09+00:00"
+          },
+          {
+            "titular": "Google rolls out Gemini safeguards to curb cryptography risks",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213",
+            "fecha": "2026-12-27T21:42:39+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Postura de Trump sobre la ley de chips de China",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Trump says he won’t sign China chip bill but will let it become law",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
+            "fecha": "2026-12-27T22:16:04+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Impacto de la inflacion en los trabajadores en Iran",
+        "resumen": "",
         "articulos": [
           {
             "titular": "Wartime budget leaves Iranian workers facing runaway inflation",
@@ -83,51 +106,7 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
-            "fecha": "2026-12-27T17:34:52+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Investing.com"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Why Piper Sandler thinks a surprise housing rebound could play out in 2027",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Why Piper Sandler thinks a surprise housing rebound could play out in 2027",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/stock-market-news/why-piper-sandler-thinks-a-surprise-housing-rebound-could-play-out-in-2027-5104204",
-            "fecha": "2026-12-27T16:35:15+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Investing.com"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "One session in, and Wall Street is already anxious about its ‘Santa Claus rally’",
+        "titulo_neutral": "Expectativas de Wall Street sobre el repunte bursatil",
         "resumen": "",
         "articulos": [
           {
@@ -149,7 +128,7 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Economic calendar: New Year’s Eve brings jobless-claims data",
+        "titulo_neutral": "Publicacion de datos de desempleo en Nochevieja",
         "resumen": "",
         "articulos": [
           {
@@ -171,41 +150,63 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "China completes US trade barrier probes, holds back findings - Reuters",
-        "resumen": "Las autoridades comerciales de China finalizaron sus investigaciones sobre diversas barreras arancelarias y restricciones de Estados Unidos. A pesar de haber concluido los análisis técnicos, el gobierno ha decidido posponer la publicación oficial de los resultados. Esta demora mantiene la expectativa sobre las futuras tensiones comerciales entre ambas potencias.",
+        "titulo_neutral": "Analisis sobre el riesgo de caida generalizada del mercado bursatil",
+        "resumen": "",
         "articulos": [
           {
-            "titular": "China completes US trade barrier probes, holds back findings - Reuters",
+            "titular": "What you should be worrying about instead of a stock-market-wide crash",
             "extracto": "",
-            "medio": "Reuters",
-            "grupo": "Reuters",
-            "lean": "centro",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
-            "fecha": "2026-12-27T13:33:26+00:00"
+            "medio": "MarketWatch",
+            "grupo": "MarketWatch",
+            "lean": "centro-derecha",
+            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=3e9a5c93-75e2-427b-b6df-85b7dc02d536&mod=mw_rss_bulletins",
+            "fecha": "2026-12-27T13:18:10+00:00"
           }
         ],
         "leans_presentes": [
-          "centro"
+          "centro-derecha"
         ],
         "grupos_presentes": [
-          "Reuters"
+          "MarketWatch"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Crecimiento de los beneficios del indice S&P 500 impulsado por Nvidia y Micron",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+            "extracto": "",
+            "medio": "MarketWatch",
+            "grupo": "MarketWatch",
+            "lean": "centro-derecha",
+            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=2cf991b2-4d18-42b1-87e6-9d9d0d5c4bb0&mod=mw_rss_bulletins",
+            "fecha": "2026-12-26T13:59:31+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro-derecha"
+        ],
+        "grupos_presentes": [
+          "MarketWatch"
         ],
         "cobertura_unilateral": true
       }
     ],
     "chile": [
       {
-        "titulo_neutral": "Crisis de Anglo American y Los Bronces",
-        "resumen": "La crisis ambiental provocada por las descargas de la mina Los Bronces en el río Mapocho ha generado repercusiones políticas e internacionales en Chile. El CEO global de Anglo American debió viajar al país para declarar ante la justicia y reunirse con autoridades ministeriales. En medio de los cuestionamientos hacia la gestión gubernamental, figuras de la oposición y del oficialismo debaten sobre las responsabilidades políticas y las medidas para contener el impacto.",
+        "titulo_neutral": "Evaluación ciudadana y gestión gubernamental ante la emergencia en Los Bronces",
+        "resumen": "La crisis ambiental generada por los derrames mineros en el río Mapocho ha provocado intensas repercusiones políticas y judiciales en el país. El CEO global de Anglo American debió declarar ante la Fiscalía y enfrentar un breve control policial antes de abandonar el territorio nacional. Diversos sectores cuestionan la gestión de la emergencia, mientras las autoridades evalúan medidas de mitigación para evitar futuros colapsos operacionales.",
         "articulos": [
           {
-            "titular": "[Valor Agregado] Duncan Wanblad: el CEO de Anglo American que debió pedir disculpas a Chile. Por Ignacia Munita",
+            "titular": "Cadem: 81% piensa que la emergencia de Los Bronces no está controlada y 76% cree que el gobierno reaccionó tarde (Lea aquí le encuesta)",
             "extracto": "",
             "medio": "Ex-Ante",
             "grupo": "independiente",
             "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/valor-agregado/wanblad-anglo-american-disculpas/",
-            "fecha": "2026-12-27T19:02:21+00:00"
+            "url": "https://www.ex-ante.cl/politica/cadem-control-emergencia-los-bronces/",
+            "fecha": "2026-12-27T23:03:05+00:00"
           },
           {
             "titular": "Los Bronces: Gobierno ve un menor riesgo de racionamiento de agua y exige a Anglo American acelerar compensaciones",
@@ -214,7 +215,7 @@
             "grupo": "Claro",
             "lean": "no aplica",
             "url": "http://www.df.cl/empresas/mineria/gobierno-ve-un-menor-riesgo-de-racionamiento-de-agua-y-exige-a-anglo",
-            "fecha": "2026-12-27T14:15:27+00:00"
+            "fecha": "2026-12-27T22:58:42+00:00"
           },
           {
             "titular": "Daniel Mas: “La empresa (Anglo American) no ha estado a la altura; sus ejecutivos, el directorio, toda la línea que toma decisiones no ha estado a la altura”",
@@ -242,15 +243,6 @@
             "lean": "no aplica",
             "url": "http://www.df.cl/df-mas/por-dentro/los-bronces-puertas-adentro-en-la-nefasta-semana-en-que-hizo-crisis-su",
             "fecha": "2026-12-27T12:03:23+00:00"
-          },
-          {
-            "titular": "Perfil de Kike Mujica al ministro Daniel Mas en medio de la crisis por Anglo American: ¿Sobrevivirá el designado?",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/27/perfil-de-kike-mujica-al-ministro-daniel-mas-en-medio-de-la-crisis-por-anglo-american-sobrevivira-el-designado/",
-            "fecha": "2026-12-27T11:00:00+00:00"
           }
         ],
         "leans_presentes": [
@@ -263,8 +255,140 @@
         "cobertura_unilateral": false
       },
       {
+        "titulo_neutral": "Las Condes gana terreno, Vitacura sube y Providencia pierde atractivo: cómo cambió el mapa de oficinas premium en Santiago",
+        "resumen": "Durante el año 2026, la disponibilidad de oficinas de alta categoría en el mercado inmobiliario registró un descenso significativo hasta alcanzar un nueve por ciento. Esta cifra representa el punto más bajo de desocupación para este sector específico desde el año 2021. El fenómeno refleja un mayor dinamismo en la absorción de espacios corporativos premium en zonas clave.",
+        "articulos": [
+          {
+            "titular": "Las Condes gana terreno, Vitacura sube y Providencia pierde atractivo: cómo cambió el mapa de oficinas premium en Santiago",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/negocios/mapa-oficinas-premium-de-santiago-2026/",
+            "fecha": "2026-12-27T22:00:21+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "independiente"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "¿Quedará atrás el ajuste del bolsillo? Los gastos que los chilenos esperan recuperar",
+        "resumen": "Un sondeo reciente realizado por Criteria revela que una minoría de la población proyecta aumentar sus gastos durante el próximo año. Los hogares priorizan mantener la cautela financiera y enfocar sus presupuestos en áreas fundamentales como salud, educación y vivienda. Estas cifras evidencian la persistencia de expectativas económicas moderadas entre los consumidores.",
+        "articulos": [
+          {
+            "titular": "¿Quedará atrás el ajuste del bolsillo? Los gastos que los chilenos esperan recuperar",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/economia-y-politica/macro/quedara-atras-el-ajuste-del-bolsillo-los-gastos-que-los-chilenos-esperan",
+            "fecha": "2026-12-27T20:51:00+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "Claro"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "No subestimen a Francisca Toledo. Por Beatriz Veneta",
+        "resumen": "La ministra de Medio Ambiente cuenta con una trayectoria de colaboración política previa que incluye participación en equipos programáticos de figuras opositoras. Su perfil genera atención en el escenario político debido a sus antecedentes de trabajo técnico y estratégico. Analistas destacan su capacidad de maniobra en el actual gabinete gubernamental.",
+        "articulos": [
+          {
+            "titular": "No subestimen a Francisca Toledo. Por Beatriz Veneta",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/opinion/no-subestimen-francisca-toledo-veneta/",
+            "fecha": "2026-12-27T20:43:25+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "independiente"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Sectores económicos proyectan repunte del empleo en el próximo año, pero exigen medidas de impulso",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Sectores económicos proyectan repunte del empleo en el próximo año, pero exigen medidas de impulso",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/empresas/industria/sectores-economicos-proyectan-repunte-del-empleo-en-el-proximo-ano-pero",
+            "fecha": "2026-12-27T20:11:08+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "Claro"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Quiénes son los Easton, la familia pionera del formato outlet en Chile que busca abrir su tercer recinto en Los Ángeles",
+        "resumen": "Una empresa inmobiliaria industrial presentó una consulta formal ante el Servicio de Evaluación Ambiental para desarrollar un nuevo centro comercial tipo outlet en la ciudad de Los Ángeles. El proyecto busca expandir el modelo de centros de descuento en regiones. La iniciativa se encuentra a la espera de los pronunciamientos normativos correspondientes.",
+        "articulos": [
+          {
+            "titular": "Quiénes son los Easton, la familia pionera del formato outlet en Chile que busca abrir su tercer recinto en Los Ángeles",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/negocios/easton-familia-pionera-modelo-outlet-chile/",
+            "fecha": "2026-12-27T19:35:15+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "independiente"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Malvinas: El libro sobre el apoyo de Chile a Londres con documentación y testimonios inéditos",
+        "resumen": "Un nuevo libro de investigación histórica aborda la colaboración secreta prestada por Chile al Reino Unido durante el conflicto bélico de las Islas Malvinas. La publicación detalla los aspectos geopolíticos y logísticos de dicho apoyo exterior. El texto aporta antecedentes inéditos sobre las relaciones internacionales del país en el periodo.",
+        "articulos": [
+          {
+            "titular": "Malvinas: El libro sobre el apoyo de Chile a Londres con documentación y testimonios inéditos",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/nacional/malvinas-libro-apoyo-chile-a-londres/",
+            "fecha": "2026-12-27T19:32:35+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "independiente"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
         "titulo_neutral": "“Me van a agradecer en cinco años”: la respuesta de Lincolao a los críticos de su gestión y el acuerdo con OpenAI",
-        "resumen": "La ministra de Ciencia defendió la firma de un memorándum de cooperación con OpenAI como una iniciativa clave para la modernización del aparato estatal. A pesar de los reparos expresados por distintos sectores críticos, la autoridad confía en que los resultados de esta alianza validarán su gestión a futuro.",
+        "resumen": "La ministra de Ciencia defendió la firma de un memorándum de entendimiento con la empresa OpenAI como una herramienta clave para la modernización de los procesos estatales. Ante las críticas recibidas por parte de diversos detractores, la autoridad desestimó los cuestionamientos a su gestión. Asimismo, proyecta que los resultados positivos del convenio se validarán con el paso del tiempo.",
         "articulos": [
           {
             "titular": "“Me van a agradecer en cinco años”: la respuesta de Lincolao a los críticos de su gestión y el acuerdo con OpenAI",
@@ -283,179 +407,38 @@
           "independiente"
         ],
         "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "No subestimen a Francisca Toledo. Por Beatriz Veneta",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "No subestimen a Francisca Toledo. Por Beatriz Veneta",
-            "extracto": "",
-            "medio": "Ex-Ante",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/opinion/no-subestimen-francisca-toledo-veneta/",
-            "fecha": "2026-12-27T16:43:25+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Llega a Chile “el Messi de los vinos” para poner un restaurante con el empresario chileno Max Raide",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Llega a Chile “el Messi de los vinos” para poner un restaurante con el empresario chileno Max Raide",
-            "extracto": "",
-            "medio": "Ex-Ante",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/cronica/messi-vinos-restaurante-chileno/",
-            "fecha": "2026-12-27T16:42:44+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Contaminación del río Mapocho y reacciones del Gobierno",
-        "resumen": "El gobierno reconoció fallas iniciales en la estrategia comunicacional frente a la emergencia ambiental en el río Mapocho. Paralelamente, el actual mandatario mantuvo una conversación telefónica con el expresidente Boric para coordinar propuestas orientadas a superar la contingencia. Las autoridades enfatizan su compromiso en gestionar la crisis con seriedad y colaboración transversal.",
-        "articulos": [
-          {
-            "titular": "El mea culpa de Chomali por comunicaciones del Gobierno ante contaminación del río Mapocho: “Puede que el día uno no hayan sido las mejores”",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/27/el-mea-culpa-de-chomali-por-comunicaciones-del-gobierno-ante-contaminacion-del-rio-mapocho-puede-que-el-dia-uno-no-hayan-sido-las-mejores/",
-            "fecha": "2026-12-27T16:35:05+00:00"
-          },
-          {
-            "titular": "“Haría el llamado a trabajar en conjunto”: Ministro Mas por propuestas enviadas por Boric ante emergencia del Mapocho",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/27/haria-el-llamado-a-trabajar-en-conjunto-ministro-mas-por-propuestas-enviadas-por-boric-ante-emergencia-del-mapocho/",
-            "fecha": "2026-12-27T13:49:40+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Quiénes son los Easton, la familia pionera del formato outlet en Chile que busca abrir su tercer recinto en Los Ángeles",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Quiénes son los Easton, la familia pionera del formato outlet en Chile que busca abrir su tercer recinto en Los Ángeles",
-            "extracto": "",
-            "medio": "Ex-Ante",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/negocios/easton-familia-pionera-modelo-outlet-chile/",
-            "fecha": "2026-12-27T15:35:15+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Malvinas: El libro sobre el apoyo de Chile a Londres con documentación y testimonios inéditos",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Malvinas: El libro sobre el apoyo de Chile a Londres con documentación y testimonios inéditos",
-            "extracto": "",
-            "medio": "Ex-Ante",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/nacional/malvinas-libro-apoyo-chile-a-londres/",
-            "fecha": "2026-12-27T15:32:35+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "El plan del Gobierno para abordar pernoctación de personas en situación de calle en el Aeropuerto de Santiago",
-        "resumen": "Las autoridades gubernamentales implementaron una estrategia especial para gestionar la presencia de personas en situación de calle que pernoctan en el aeropuerto de Santiago. La medida busca ordenar el terminal aéreo durante la alta temporada de viajes mediante una agenda de trabajo coordinada.",
-        "articulos": [
-          {
-            "titular": "El plan del Gobierno para abordar pernoctación de personas en situación de calle en el Aeropuerto de Santiago",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/27/el-plan-del-gobierno-para-abordar-pernoctacion-de-personas-en-situacion-de-calle-en-el-aeropuerto-de-santiago/",
-            "fecha": "2026-12-27T15:14:24+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
       }
     ],
     "actualidad": [
       {
-        "titular": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
-        "medio": "France24",
-        "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
-        "fecha": "2026-12-27T20:41:01+00:00"
-      },
-      {
-        "titular": "Polls close in Serbia's election for new president weeks after Vučić ousted",
-        "medio": "BBC",
-        "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-        "fecha": "2026-12-27T20:01:39+00:00"
-      },
-      {
-        "titular": "Can Iraq’s PM bring armed factions under government control?",
+        "titular": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
         "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
-        "fecha": "2026-12-27T19:53:49+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+        "fecha": "2026-12-27T23:11:19+00:00"
       },
       {
-        "titular": "2026 from above: Best aerial photos of the year - December 27, 2026 | رويترز - Reuters",
-        "medio": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xaFpyaW0ybC1pZFFRVnA5X29peUJsNXFqSnJvZVhwYnBNa3REMkhiOHB6cERLaTZYeUlYSXlLWHhKU3FxbDNWd0p3N3VXRUlmTkhLS3lWY3FiNWI2ZWhQcXNOdkRlRjRUYUYwc3FBbUVZQzRrc0pReUlrY2JETmc?oc=5",
-        "fecha": "2026-12-27T19:50:48+00:00"
+        "titular": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
+        "medio": "Al Jazeera",
+        "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
+        "fecha": "2026-12-27T23:03:37+00:00"
       },
       {
-        "titular": "Tatyana Tarasova, coach of many Olympic champions, dies at 79 - Reuters",
-        "medio": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNVFXR2M4SllfRlExSnoySHpIYk9XMThiR294THExMFZySXpod0lDWHNtX1VwbjFDUVJsblFFN0RELVBFS0NCbHZJNEsxc2hpOXpUZER5VlRDbU9QenFNTHZ4dTV5QTRXNDQ5M3lMRjZEUWF6cnNJTS1NVlpWUl92ZHdBRlRKV1lUVXp0SDZMdFRQaGc3NmpKRG14S1Q?oc=5",
-        "fecha": "2026-12-27T19:44:33+00:00"
+        "titular": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+        "medio": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+        "fecha": "2026-12-27T22:41:07+00:00"
+      },
+      {
+        "titular": "Trump says he will not sign bill tightening AI chip export restrictions",
+        "medio": "France24",
+        "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
+        "fecha": "2026-12-27T22:38:00+00:00"
+      },
+      {
+        "titular": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+        "medio": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+        "fecha": "2026-12-27T22:37:54+00:00"
       }
     ]
   },
@@ -969,6 +952,10 @@
           },
           {
             "fecha": "2026-12-27T20:00:00",
+            "valor": 257.76
+          },
+          {
+            "fecha": "2026-12-27T23:00:00",
             "valor": 257.76
           }
         ],
@@ -6015,8 +6002,17 @@
       },
       "noticias": [
         {
+          "titular": "Johnson & Johnson Has Raised Its Dividend 64 Years in a Row. History Says Year 65 Arrives in 2027.",
+          "extracto": "",
+          "medio": "Yahoo Finance",
+          "grupo": "sin-clasificar",
+          "lean": "sin-clasificar",
+          "url": "https://www.fool.com/investing/2026/12/27/johnson-johnson-has-raised-its-dividend-64-years-in-a-row-history-says-year-65-arrives-in-2027/?.tsrc=rss",
+          "fecha": "2026-12-27T22:05:01+00:00"
+        },
+        {
           "titular": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
-          "extracto": "Un grupo de cinco empresas conocidas como Dividend Kings ha demostrado capacidad para resistir caídas generales del mercado bursátil. Estas compañías ofrecen estabilidad financiera a los inversores en periodos económicos adversos.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -6025,7 +6021,7 @@
         },
         {
           "titular": "He Inherited Family Money, Wrote Science Fiction in Tahiti and Set One Goal in 1995: Live on His Dividends. They Paid About $14,200 That Year and $86,600 in 2017",
-          "extracto": "Una estrategia de inversión basada en dividendos, diseñada originalmente en los años noventa, hoy requiere una inversión de capital considerablemente mayor para generar ingresos suficientes. Además, enfrenta desafíos ocultos que pueden comprometer su efectividad a largo plazo.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -6034,7 +6030,7 @@
         },
         {
           "titular": "Need $3,200 a Month When You Retire at 65? Here’s How Much You Need in Your Portfolio.",
-          "extracto": "Coordinar la edad de jubilación con el momento de solicitar los beneficios de la seguridad social altera significativamente las metas financieras. Un análisis con un fondo de inversión de 300,000 dólares evalúa si los pagos por dividendos pueden cubrir por completo los gastos de subsistencia.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -6043,21 +6039,12 @@
         },
         {
           "titular": "What Is Johnson & Johnson (JNJ) Signaling With Its New Blood Cancer Data?",
-          "extracto": "Johnson & Johnson dio a conocer resultados clínicos recientes sobre tratamientos para distintos tipos de cánceres hematológicos y trastornos autoinmunitarios. Varias de sus terapias experimentales obtuvieron clasificaciones prioritarias por parte de agencias reguladoras internacionales.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
           "url": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-jnj-signaling-blood-220709664.html?.tsrc=rss",
           "fecha": "2026-12-25T22:07:09+00:00"
-        },
-        {
-          "titular": "If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide",
-          "extracto": "Grandes corporaciones del sector salud como Johnson & Johnson, Abbott y AbbVie ofrecen productos médicos esenciales que resultan atractivos para estrategias de inversión defensivas. Sin embargo, cada una presenta riesgos específicos que los inversores deben considerar antes de incluirlas en sus carteras.",
-          "medio": "Yahoo Finance",
-          "grupo": "sin-clasificar",
-          "lean": "sin-clasificar",
-          "url": "https://www.fool.com/investing/2026/12/25/if-a-stock-market-crash-is-coming-these-3-healthcare-stocks-are-the-smartest-place-to-hide/?.tsrc=rss",
-          "fecha": "2026-12-25T21:50:02+00:00"
         }
       ],
       "fundamentales": {
@@ -7016,6 +7003,10 @@
           },
           {
             "fecha": "2026-12-27T20:00:00",
+            "valor": 94.07
+          },
+          {
+            "fecha": "2026-12-27T23:00:00",
             "valor": 94.07
           }
         ],
@@ -12063,7 +12054,7 @@
       "noticias": [
         {
           "titular": "“He Told Us About Coca-Cola And Egged Us On To Buy The Stock.” Ty Cobb’s Baseball Salary Never Topped $40,000, But When He Died In 1961, His Estate Was Worth An Estimated $11.78 Million, All Because Of Two Stocks",
-          "extracto": "El beisbolista Ty Cobb invirtio en la bolsa mientras sus companeros no tenian suficientes recursos, logrando que una apuesta financiera secundaria superara en importancia a sus inversiones mas famosas.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -12072,7 +12063,7 @@
         },
         {
           "titular": "Coca-Cola's Dividend Yield Is Near Its Lowest Since 2008. Here's the Annual Return I Expect Over the Next Decade.",
-          "extracto": "Los inversores que adquirieron acciones con rendimientos por dividendos similares en el pasado experimentaron un incremento anual en dichos pagos significativamente mas rapido que en la actualidad.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -12081,7 +12072,7 @@
         },
         {
           "titular": "Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends",
-          "extracto": "El notable incremento en el valor bursatil de una destacada empresa de bebidas ha provocado que la adquisicion de sus dividendos tradicionales resulte mas costosa para los accionistas.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -12090,7 +12081,7 @@
         },
         {
           "titular": "The Ultimate Set-It-and-Forget-It Dividend Stock for 2027",
-          "extracto": "La empresa Coca-Cola acumula mas de seis decadas incrementando sus pagos de dividendos de manera ininterrumpida. Existen indicios favorables de que esta tendencia se mantendra durante los proximos anos, aunque se deben monitorear ciertos indicadores clave.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -12099,7 +12090,7 @@
         },
         {
           "titular": "How Raised Earnings Outlook At Coca Cola Stock Has Changed Its Investment Story",
-          "extracto": "Coca-Cola incremento sus proyecciones financieras para 2026 impulsada por una fuerte demanda, precios firmes y nuevas alianzas comerciales. Este crecimiento proyectado fortalece las expectativas de generacion de efectivo y transforma la perspectiva de inversion en la companhia.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -13159,6 +13150,10 @@
           },
           {
             "fecha": "2026-12-27T20:00:00",
+            "valor": 141.76
+          },
+          {
+            "fecha": "2026-12-27T23:00:00",
             "valor": 141.76
           }
         ],
@@ -18910,7 +18905,7 @@
       "noticias": [
         {
           "titular": "Worried About a Recession? 2 Dividend Stocks Investors Can Count on No Matter What 2027 Brings",
-          "extracto": "Las acciones de primera calidad con dividendos son herramientas utiles para estabilizar carteras de inversion y reducir la volatilidad a largo plazo.",
+          "extracto": "Las acciones de empresas consolidadas con pago de dividendos sirven para estabilizar una cartera y reducir la fluctuacion del mercado. Estas inversiones son utiles para mantener el equilibrio en periodos de incertidumbre financiera.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18919,7 +18914,7 @@
         },
         {
           "titular": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
-          "extracto": "Los fondos cotizados del sector tecnologico experimentan una correccion respecto a sus maximos recientes y muestran un rendimiento inferior al del mercado general.",
+          "extracto": "Los fondos cotizados del sector tecnologico experimentan descensos respecto a sus picos recientes y muestran un rendimiento inferior al promedio del mercado actual. Esta situacion refleja un enfriamiento temporal en dicho segmento bursatil.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18928,7 +18923,7 @@
         },
         {
           "titular": "Which Funds With Semiconductor Exposure Fit Big Techs AI Buildout?",
-          "extracto": "El aumento masivo en los presupuestos de infraestructura de inteligencia artificial por parte de las grandes empresas tecnologicas genera dudas sobre cual fondo de semiconductores ofrece la exposicion mas adecuada.",
+          "extracto": "El aumento masivo en los presupuestos de infraestructura de inteligencia artificial por parte de grandes empresas tecnologicas genera interrogantes sobre que fondo de semiconductores ofrece la exposicion mas adecuada. Inversores evaluan distintas opciones para capitalizar la creciente demanda de hardware especializado.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18937,7 +18932,7 @@
         },
         {
           "titular": "Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund",
-          "extracto": "Amazon suministra capacidad de calculo a creadores de inteligencia artificial mientras que los fondos especializados en semiconductores invierten en los fabricantes de los microprocesadores esenciales para estos centros de datos.",
+          "extracto": "Amazon suministra capacidad de computacion a creadores de inteligencia artificial, mientras que un fondo especializado en semiconductores invierte en los fabricantes de microchips esenciales para estos centros de datos. Ambas actividades forman parte del ecosistema tecnologico actual.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18946,7 +18941,7 @@
         },
         {
           "titular": "S&P 500 Sectors Look Mixed Heading Into Year-End — Here’s What Will Change That in Early 2027",
-          "extracto": "Los once sectores del mercado bursatil registran resultados variados durante el año dos mil veintiseis, lo que impulsa el uso de fondos adicionales para medir el estado general de la economia estadounidense.",
+          "extracto": "Los once sectores del mercado bursatil presentan resultados variados durante el ano en curso. Analizar estas rentabilidades junto con fondos seleccionados permite medir con mayor precision el estado general de la economia estadounidense.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18962,10 +18957,6 @@
       "var_dia_pct": -0.0237,
       "serie_precio": {
         "1M": [
-          {
-            "fecha": "2026-11-27T22:00:00",
-            "valor": 230.22
-          },
           {
             "fecha": "2026-11-28T04:00:00",
             "valor": 230.22
@@ -19564,6 +19555,10 @@
           },
           {
             "fecha": "2026-12-27T20:00:00",
+            "valor": 211.25
+          },
+          {
+            "fecha": "2026-12-27T23:00:00",
             "valor": 211.25
           }
         ],
@@ -25223,7 +25218,7 @@
       "noticias": [
         {
           "titular": "How Would You Fix Take-Two's Profit Margin?",
-          "extracto": "A pesar de generar ingresos multimillonarios en un periodo de doce meses, las acciones de Take-Two Interactive han registrado un rendimiento inferior en comparación con el índice general del mercado durante los últimos cinco años. Esta situación refleja el rezagado comportamiento bursátil de la empresa creadora de videojuegos a pesar de su gran facturación.",
+          "extracto": "Take-Two Interactive genero importantes ingresos anuales, pero el rendimiento bursatil de sus acciones se quedo rezagado frente al indice general de mercado durante el mismo periodo.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25232,7 +25227,7 @@
         },
         {
           "titular": "Wall Street Bulls Look Optimistic About Take-Two (TTWO): Should You Buy?",
-          "extracto": "Los analistas financieros muestran optimismo respecto a la inclusión de Take-Two en las carteras de inversión basándose en las recomendaciones promedio de Wall Street. No obstante, existen dudas sobre la verdadera utilidad de estas métricas tan populares para determinar si realmente conviene adquirir dichos títulos.",
+          "extracto": "Los analistas financieros recomiendan incorporar acciones de Take-Two a las carteras de inversion, aunque persisten dudas sobre la confiabilidad real de dichos pronosticos.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25241,7 +25236,7 @@
         },
         {
           "titular": "Take Two Interactive Software (TTWO) Issued Takedowns Over An Unofficial AI Built PC Build",
-          "extracto": "La compañía creadora de Grand Theft Auto exigió la eliminación de una versión no oficial para computadoras de su próxima entrega, la cual fue desarrollada por aficionados utilizando herramientas de inteligencia artificial. Esta medida busca frenar la distribución no autorizada de un proyecto basado en filtraciones previas del esperado videojuego.",
+          "extracto": "La empresa Take-Two emitio avisos de retirada contra desarrolladores aficionados que crearon una version no oficial para PC de su proximo juego utilizando inteligencia artificial.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25250,7 +25245,7 @@
         },
         {
           "titular": "Take-Two Interactive (TTWO) Rises As Market Takes a Dip: Key Facts",
-          "extracto": "Las acciones de Take-Two experimentaron una leve subida al cierre de la última jornada bursátil en comparación con el día anterior. Este movimiento representa una variación positiva menor en la cotización diaria de la empresa.",
+          "extracto": "Las acciones de la empresa de videojuegos registraron una leve alza en su cotizacion al cierre de la ultima jornada bursatil.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25259,7 +25254,7 @@
         },
         {
           "titular": "MSGM vs. TTWO: Which Stock Is the Better Value Option?",
-          "extracto": "Diversos análisis financieros comparan el valor de mercado entre diferentes opciones accionarias, incluyendo a Take-Two Interactive, para determinar cuál representa una alternativa más atractiva para los inversores. La evaluación busca identificar qué empresa ofrece mejores condiciones financieras desde la perspectiva del valor.",
+          "extracto": "Analistas financieros evaluan cual de las dos opciones de acciones representa una alternativa mas atractiva por su valoracion actual en el mercado.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25756,10 +25751,6 @@
       "var_dia_pct": 0.7833,
       "serie_precio": {
         "1M": [
-          {
-            "fecha": "2026-11-27T22:00:00",
-            "valor": 669.79
-          },
           {
             "fecha": "2026-11-28T04:00:00",
             "valor": 669.79
@@ -26350,6 +26341,10 @@
           },
           {
             "fecha": "2026-12-27T20:00:00",
+            "valor": 680.68
+          },
+          {
+            "fecha": "2026-12-27T23:00:00",
             "valor": 680.68
           }
         ],
@@ -32527,7 +32522,7 @@
         },
         {
           "titular": "Nvidia Through VOO: About $108,000 Per $2 Million",
-          "extracto": "La alta concentración de acciones de Nvidia dentro de fondos indexados populares, combinada con tenencias individuales, expone a los inversionistas retirados a pérdidas significativas debido a la volatilidad histórica de la empresa.",
+          "extracto": "Los inversores que combinan fondos indexados con acciones individuales de la misma empresa corren un riesgo de concentración elevado. La reciente volatilidad de Nvidia demuestra cómo las grandes caídas de un solo valor pueden afectar significativamente al patrimonio total.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32536,7 +32531,7 @@
         },
         {
           "titular": "Is VOO Still the Best S&P 500 ETF to Own in 2027? Here's My Honest Assessment.",
-          "extracto": "Aunque los fondos cotizados basados en el S&P 500 han sido tradicionalmente la opción principal para los ahorradores, las condiciones actuales sugieren que podrían no adecuarse a las necesidades de todos los perfiles.",
+          "extracto": "Aunque el fondo cotizado VOO ha sido tradicionalmente la opción preferida para seguir el índice S&P 500, las circunstancias actuales sugieren que podría no adecuarse a las necesidades de todos los carteras.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32545,7 +32540,7 @@
         },
         {
           "titular": "VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million",
-          "extracto": "Dos fondos que replican el mismo índice obtuvieron resultados similares, pero los inversores mostraron preferencias divergentes influenciadas por los costos de transacción y las comisiones, destacando las ventajas persistentes del instrumento más antiguo.",
+          "extracto": "Dos fondos que replican el mismo índice con rendimientos similares han atraído reacciones muy dispares por parte del mercado. Las diferencias en comisiones, costes operativos y flujos recientes explican por qué algunos inversores prefieren todavía el vehículo más antiguo.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32604,10 +32599,6 @@
         },
         "serie_precio": {
           "1M": [
-            {
-              "fecha": "2026-11-27T22:00:00",
-              "valor": 492.85
-            },
             {
               "fecha": "2026-11-28T04:00:00",
               "valor": 492.85
@@ -32789,7 +32780,7 @@
               "valor": 466.63
             },
             {
-              "fecha": "2026-12-27T20:00:00",
+              "fecha": "2026-12-27T23:00:00",
               "valor": 466.63
             }
           ],
@@ -38926,10 +38917,6 @@
         "serie_precio": {
           "1M": [
             {
-              "fecha": "2026-11-27T22:00:00",
-              "valor": 144.6
-            },
-            {
               "fecha": "2026-11-28T22:00:00",
               "valor": 144.6
             },
@@ -39054,7 +39041,7 @@
               "valor": 141.93
             },
             {
-              "fecha": "2026-12-27T20:00:00",
+              "fecha": "2026-12-27T23:00:00",
               "valor": 141.93
             }
           ],
@@ -44643,10 +44630,6 @@
         "serie_precio": {
           "1M": [
             {
-              "fecha": "2026-11-27T22:00:00",
-              "valor": 234.79
-            },
-            {
               "fecha": "2026-11-28T04:00:00",
               "valor": 234.79
             },
@@ -44839,7 +44822,7 @@
               "valor": 209.3
             },
             {
-              "fecha": "2026-12-27T20:00:00",
+              "fecha": "2026-12-27T23:00:00",
               "valor": 209.3
             }
           ],
@@ -50716,10 +50699,6 @@
         "serie_precio": {
           "1M": [
             {
-              "fecha": "2026-11-27T22:00:00",
-              "valor": 108.07
-            },
-            {
               "fecha": "2026-11-28T22:00:00",
               "valor": 108.07
             },
@@ -50844,7 +50823,7 @@
               "valor": 108.03
             },
             {
-              "fecha": "2026-12-27T20:00:00",
+              "fecha": "2026-12-27T23:00:00",
               "valor": 108.03
             }
           ],
@@ -56145,10 +56124,6 @@
         "serie_precio": {
           "1M": [
             {
-              "fecha": "2026-11-27T22:00:00",
-              "valor": 84.95
-            },
-            {
               "fecha": "2026-11-28T22:00:00",
               "valor": 84.95
             },
@@ -56273,7 +56248,7 @@
               "valor": 83.95
             },
             {
-              "fecha": "2026-12-27T20:00:00",
+              "fecha": "2026-12-27T23:00:00",
               "valor": 83.95
             }
           ],
@@ -61934,10 +61909,6 @@
         "serie_precio": {
           "1M": [
             {
-              "fecha": "2026-11-27T22:00:00",
-              "valor": 561.74
-            },
-            {
               "fecha": "2026-11-28T22:00:00",
               "valor": 561.74
             },
@@ -62062,7 +62033,7 @@
               "valor": 588.78
             },
             {
-              "fecha": "2026-12-27T20:00:00",
+              "fecha": "2026-12-27T23:00:00",
               "valor": 588.78
             }
           ],
@@ -67743,10 +67714,6 @@
         "serie_precio": {
           "1M": [
             {
-              "fecha": "2026-11-27T22:00:00",
-              "valor": 430.18
-            },
-            {
               "fecha": "2026-11-28T22:00:00",
               "valor": 430.18
             },
@@ -67871,7 +67838,7 @@
               "valor": 438.28
             },
             {
-              "fecha": "2026-12-27T20:00:00",
+              "fecha": "2026-12-27T23:00:00",
               "valor": 438.28
             }
           ],
@@ -73532,10 +73499,6 @@
         "serie_precio": {
           "1M": [
             {
-              "fecha": "2026-11-27T22:00:00",
-              "valor": 92.8
-            },
-            {
               "fecha": "2026-11-28T22:00:00",
               "valor": 92.8
             },
@@ -73660,7 +73623,7 @@
               "valor": 80.26
             },
             {
-              "fecha": "2026-12-27T20:00:00",
+              "fecha": "2026-12-27T23:00:00",
               "valor": 80.26
             }
           ],
@@ -79321,10 +79284,6 @@
         "serie_precio": {
           "1M": [
             {
-              "fecha": "2026-11-27T22:00:00",
-              "valor": 274.96
-            },
-            {
               "fecha": "2026-11-28T22:00:00",
               "valor": 274.96
             },
@@ -79449,7 +79408,7 @@
               "valor": 292.91
             },
             {
-              "fecha": "2026-12-27T20:00:00",
+              "fecha": "2026-12-27T23:00:00",
               "valor": 292.91
             }
           ],
@@ -84814,10 +84773,6 @@
         "serie_precio": {
           "1M": [
             {
-              "fecha": "2026-11-27T22:00:00",
-              "valor": 150.49
-            },
-            {
               "fecha": "2026-11-28T22:00:00",
               "valor": 150.49
             },
@@ -84942,7 +84897,7 @@
               "valor": 141.83
             },
             {
-              "fecha": "2026-12-27T20:00:00",
+              "fecha": "2026-12-27T23:00:00",
               "valor": 141.83
             }
           ],
@@ -90163,10 +90118,6 @@
         "serie_precio": {
           "1M": [
             {
-              "fecha": "2026-11-27T22:00:00",
-              "valor": 424.54
-            },
-            {
               "fecha": "2026-11-28T22:00:00",
               "valor": 424.54
             },
@@ -90291,7 +90242,7 @@
               "valor": 481.1
             },
             {
-              "fecha": "2026-12-27T20:00:00",
+              "fecha": "2026-12-27T23:00:00",
               "valor": 481.1
             }
           ],
@@ -95656,10 +95607,6 @@
         "serie_precio": {
           "1M": [
             {
-              "fecha": "2026-11-27T22:00:00",
-              "valor": 57.4
-            },
-            {
               "fecha": "2026-11-28T22:00:00",
               "valor": 57.4
             },
@@ -95784,7 +95731,7 @@
               "valor": 57.07
             },
             {
-              "fecha": "2026-12-27T20:00:00",
+              "fecha": "2026-12-27T23:00:00",
               "valor": 57.07
             }
           ],
@@ -101365,10 +101312,6 @@
         "serie_precio": {
           "1M": [
             {
-              "fecha": "2026-11-27T22:00:00",
-              "valor": 198.21
-            },
-            {
               "fecha": "2026-11-28T22:00:00",
               "valor": 198.21
             },
@@ -101493,7 +101436,7 @@
               "valor": 156.67
             },
             {
-              "fecha": "2026-12-27T20:00:00",
+              "fecha": "2026-12-27T23:00:00",
               "valor": 156.67
             }
           ],
@@ -106714,10 +106657,6 @@
         "serie_precio": {
           "1M": [
             {
-              "fecha": "2026-11-27T22:00:00",
-              "valor": 107.13
-            },
-            {
               "fecha": "2026-11-28T22:00:00",
               "valor": 107.13
             },
@@ -106842,7 +106781,7 @@
               "valor": 120.04
             },
             {
-              "fecha": "2026-12-27T20:00:00",
+              "fecha": "2026-12-27T23:00:00",
               "valor": 120.04
             }
           ],
@@ -112589,10 +112528,6 @@
       "serie_precio": {
         "1M": [
           {
-            "fecha": "2026-11-27T22:00:00",
-            "valor": 282.62
-          },
-          {
             "fecha": "2026-11-28T04:00:00",
             "valor": 282.62
           },
@@ -112777,7 +112712,7 @@
             "valor": 287.03
           },
           {
-            "fecha": "2026-12-27T20:00:00",
+            "fecha": "2026-12-27T23:00:00",
             "valor": 287.03
           }
         ],
