@@ -1,13 +1,36 @@
 {
-  "generado": "2026-12-27T06:35:29.357830+00:00",
+  "generado": "2026-12-27T07:21:36.813329+00:00",
   "errores": [
+    "Gemini no respondió: noticias sin resumen",
     "Banco Central: sin dato nuevo de ipsa (se muestra el anterior)",
     "Fintual: sin saldo nuevo (Fintual /goals respondió 401), falla desde 2026-12-04"
   ],
   "bloques": {
     "mundo": [
       {
-        "titulo_neutral": "Ciberataques asistidos por inteligencia artificial afectan a empresas de pagos en China",
+        "titulo_neutral": "China securities group urges coordinated support to stabilize stock market: report",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "China securities group urges coordinated support to stabilize stock market: report",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185",
+            "fecha": "2026-12-27T06:41:51+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Ataques ciberneticos asistidos por inteligencia artificial afectan a empresas de pago en China",
         "resumen": "",
         "articulos": [
           {
@@ -49,28 +72,6 @@
             "lean": "centro",
             "url": "https://www.investing.com/news/stock-market-news/israel-kills-hezbollah-military-commander-near-beirut-93CH-5104182",
             "fecha": "2026-12-27T05:28:25+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Investing.com"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
-            "fecha": "2026-12-27T03:42:15+00:00"
           }
         ],
         "leans_presentes": [
@@ -217,7 +218,7 @@
       },
       {
         "titulo_neutral": "Laurence Golborne, ex ministro de Minería y caso los Bronces: “Le hace un daño tremendo al sector. Pagan justos por pecadores”",
-        "resumen": "Un referente histórico en rescates mineros criticó duramente el gobierno corporativo de la empresa responsable del desastre ambiental. Pese a cuestionar el manejo de la compañía, advirtió que las decisiones de clausura industrial deben tomarse con cautela técnica y económica.",
+        "resumen": "",
         "articulos": [
           {
             "titular": "Laurence Golborne, ex ministro de Minería y caso los Bronces: “Le hace un daño tremendo al sector. Pagan justos por pecadores”",
@@ -239,7 +240,7 @@
       },
       {
         "titulo_neutral": "La huella de Anglo American en Chile: los 40 años de expansión de la gigante del cobre detrás de la crisis del Mapocho",
-        "resumen": "La compañía multinacional de origen sudafricano ha expandido significativamente sus operaciones y adquisiciones de yacimientos estratégicos en territorio chileno desde su llegada a principios de la década de 1980.",
+        "resumen": "",
         "articulos": [
           {
             "titular": "La huella de Anglo American en Chile: los 40 años de expansión de la gigante del cobre detrás de la crisis del Mapocho",
@@ -261,7 +262,7 @@
       },
       {
         "titulo_neutral": "Cómo la prensa británica ha abordado la crisis de Los Bronces y Anglo American",
-        "resumen": "Los medios británicos han dado amplia cobertura a la grave crisis ambiental provocada por los vertidos tóxicos de la minera hacia el río Mapocho. La atención internacional se ha centrado en las repercusiones operativas y las responsabilidades corporativas del suceso.",
+        "resumen": "",
         "articulos": [
           {
             "titular": "Cómo la prensa británica ha abordado la crisis de Los Bronces y Anglo American",
@@ -282,8 +283,8 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Extensión de la paralización de la mina Los Bronces ordenada por el tribunal ambiental",
-        "resumen": "La paralización inicial de las faenas mineras fue calificada como insuficiente por las autoridades debido a la falta de garantías en el control de la emergencia. Como respuesta institucional, el Gobierno ordenó la reapertura de las bocatomas del río Mapocho tras constatar mejoras operativas en el sistema de bombeo.",
+        "titulo_neutral": "Extensión de la paralización de la mina Los Bronces ordenada por el Tribunal Ambiental",
+        "resumen": "",
         "articulos": [
           {
             "titular": "Los Bronces y crisis del río Mapocho: extienden paralización de la mina hasta el 15 de enero",
@@ -315,7 +316,7 @@
       },
       {
         "titulo_neutral": "El cisne negro",
-        "resumen": "La estrategia defensiva de la corporación consiste en calificar el incidente ambiental como un evento imprevisible e imprevisto de tipo catastrófico. Diversos analistas debaten sobre la validez de este argumento para eximir a la firma de responsabilidades en la gestión del riesgo.",
+        "resumen": "",
         "articulos": [
           {
             "titular": "El cisne negro",
@@ -337,7 +338,7 @@
       },
       {
         "titulo_neutral": "Héctor Soto sobre Clint Eastwood: “Su gran legado es el rescate del cine clásico”",
-        "resumen": "Un reconocido crítico cultural analiza la cinematografía, el legado y la profunda influencia del fallecido actor y director estadounidense en el género del western. El tributo repasa los hitos más importantes de su extensa carrera en la industria del entretenimiento.",
+        "resumen": "",
         "articulos": [
           {
             "titular": "Héctor Soto sobre Clint Eastwood: “Su gran legado es el rescate del cine clásico”",
@@ -359,7 +360,7 @@
       },
       {
         "titulo_neutral": "Quién es José Sáez, el gerente de Aguas Andinas que enfrenta la emergencia del Mapocho desatada por Los Bronces",
-        "resumen": "Un ejecutivo con una larga trayectoria en el sector sanitario asumió responsabilidades gerenciales clave para enfrentar las complejidades operativas derivadas de la crisis hídrica. Su experiencia en el rubro resulta fundamental para coordinar los servicios esenciales de agua potable.",
+        "resumen": "",
         "articulos": [
           {
             "titular": "Quién es José Sáez, el gerente de Aguas Andinas que enfrenta la emergencia del Mapocho desatada por Los Bronces",
@@ -382,34 +383,34 @@
     ],
     "actualidad": [
       {
-        "titular": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
+        "titular": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers - Reuters",
         "medio": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
-        "fecha": "2026-12-27T06:14:49+00:00"
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSW1pYkRzYnRRTGFFckQwanlvckxNTGNkWjR5YjJBcThTazJTYU5RT3ZYanlOWmZZa1BwaDMxRzJydTlTUVkzeTFNOFVCT2UxSTZlTmFReEx0X0l0RHdZZ1M5MW1DUDBRTmJQQWw2bE5nS0N5VllvQlZZTnA2Yzdab2xWbXhFdzFQUlE0TkNETUljdnhVRWdyNXNIVlU3a3hWVk5sQzFNeVZfTTVYMjZ3c1diSk44U0ROamJEWUV6NVlRZVhJcEY3eHA0MjE?oc=5",
+        "fecha": "2026-12-27T07:12:09+00:00"
       },
       {
-        "titular": "Israeli military kills Hezbollah commander, group says - Reuters",
-        "medio": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-        "fecha": "2026-12-27T06:09:21+00:00"
-      },
-      {
-        "titular": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
-        "medio": "France24",
-        "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
-        "fecha": "2026-12-27T06:03:18+00:00"
-      },
-      {
-        "titular": "Panic inside New Jersey shopping mall amid reports of active shooter",
+        "titular": "Trump has not lost his power to shape US politics",
         "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
-        "fecha": "2026-12-27T06:03:04+00:00"
+        "url": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
+        "fecha": "2026-12-27T07:04:44+00:00"
       },
       {
-        "titular": "People killed in crush at Cameroon stadium before Tiakola concert",
-        "medio": "BBC",
-        "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-        "fecha": "2026-12-27T05:20:03+00:00"
+        "titular": "One killed as two trains collide in northern Egypt",
+        "medio": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
+        "fecha": "2026-12-27T06:59:13+00:00"
+      },
+      {
+        "titular": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
+        "medio": "Al Jazeera",
+        "url": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
+        "fecha": "2026-12-27T06:58:06+00:00"
+      },
+      {
+        "titular": "Jake Middleton helps Flames edge Canucks, snap winless drought - Reuters",
+        "medio": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS2xwZVg2MXIxanA1dm42NmxsTG9uYUdUZ1hxcXh2NWtTQlgtQXIxQ3FFS21IeXdBTzhTUUgxRkktOU50TFJYUWtHXzhOc0p2akc4RXRobVB5SDBKZ0lqT3JPeWZaY0ZEQUxqOGhpYnNjcE44NzZ6cVZWTWxLWnFTd0VNQUR3eXNWdFZRRUc5S0tQTkhNc2g2NThpc0NQamxyNUZmcmJ1Wk5hZGxtaWRQaWJ3N0FIZw?oc=5",
+        "fecha": "2026-12-27T06:56:25+00:00"
       }
     ]
   },
@@ -903,6 +904,10 @@
           },
           {
             "fecha": "2026-12-27T06:00:00",
+            "valor": 257.76
+          },
+          {
+            "fecha": "2026-12-27T07:00:00",
             "valor": 257.76
           }
         ],
@@ -5950,7 +5955,7 @@
       "noticias": [
         {
           "titular": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
-          "extracto": "Un grupo de cinco empresas conocidas como Reyes de los Dividendos demuestra una sólida capacidad histórica para resistir caídas generales del mercado bursátil. Estas compañías ofrecen estabilidad financiera a los inversores que buscan proteger su capital durante periodos económicos adversos.",
+          "extracto": "Un grupo de cinco empresas conocidas como Reyes de los Dividendos demuestra una sólida capacidad histórica para superar las inevitables caídas del mercado bursátil. Estas compañías ofrecen estabilidad financiera a los inversores durante periodos económicos difíciles.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5959,7 +5964,7 @@
         },
         {
           "titular": "He Inherited Family Money, Wrote Science Fiction in Tahiti and Set One Goal in 1995: Live on His Dividends. They Paid About $14,200 That Year and $86,600 in 2017",
-          "extracto": "Una estrategia de inversión basada en dividendos desarrollada en 1995 demostró ser funcional en la práctica, aunque replicar el éxito actual requiere una cantidad de dinero considerablemente mayor. Además, el plan reveló vulnerabilidades ocultas que dificultan alcanzar la independencia financiera esperada hoy en día.",
+          "extracto": "Una estrategia de inversión basada en dividendos creada en la década de 1990 sigue siendo funcional, aunque en la actualidad requiere una cantidad de capital significativamente mayor para generar ingresos equivalentes. Asimismo, el plan enfrenta vulnerabilidades ocultas que pueden afectar su efectividad a largo plazo.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5968,7 +5973,7 @@
         },
         {
           "titular": "Need $3,200 a Month When You Retire at 65? Here’s How Much You Need in Your Portfolio.",
-          "extracto": "Coordinar la edad de jubilación con el momento de solicitar los beneficios del Seguro Social altera significativamente la planificación financiera personal. Un análisis reciente con un fondo de trescientos mil dólares evalúa si las ganancias por dividendos pueden cubrir por completo los gastos de subsistencia.",
+          "extracto": "Coordinar la edad de jubilación con el momento de solicitar la seguridad social altera considerablemente los objetivos financieros personales. Una simulación financiera con seis empresas de dividendos y un capital inicial analiza si es posible sostener un presupuesto exclusivamente mediante estas rentas.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5977,7 +5982,7 @@
         },
         {
           "titular": "What Is Johnson & Johnson (JNJ) Signaling With Its New Blood Cancer Data?",
-          "extracto": "La farmacéutica Johnson & Johnson dio a conocer resultados clínicos actualizados sobre diversos tratamientos oncológicos y hematológicos en desarrollo. Estos avances científicos obtuvieron importantes reconocimientos regulatorios internacionales para acelerar su revisión en enfermedades de la sangre y trastornos inmunológicos.",
+          "extracto": "Johnson y Johnson divulgó avances clínicos recientes sobre diversos tratamientos oncológicos y autoinmunes, incluyendo resultados de ensayos para varias moléculas en desarrollo. Además, la compañía obtuvo importantes designaciones regulatorias internacionales que respaldan sus programas de investigación en enfermedades hematológicas.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5986,7 +5991,7 @@
         },
         {
           "titular": "If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide",
-          "extracto": "Grandes corporaciones del sector salud como Johnson & Johnson, Abbott y AbbVie ofrecen productos médicos esenciales que resultan atractivos para estrategias de inversión defensivas. No obstante, es necesario analizar detalladamente los riesgos específicos asociados a cada una antes de incorporarlas a una cartera cautelosa.",
+          "extracto": "Grandes corporaciones del sector salud como Johnson y Johnson, Abbott y AbbVie ofrecen productos médicos esenciales que resultan atractivos para estrategias de inversión defensivas. El análisis de estas firmas evalúa su papel dentro de una cartera prudente y destaca los riesgos asociados a cada una.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -6930,6 +6935,10 @@
           },
           {
             "fecha": "2026-12-27T06:00:00",
+            "valor": 94.07
+          },
+          {
+            "fecha": "2026-12-27T07:00:00",
             "valor": 94.07
           }
         ],
@@ -11977,7 +11986,7 @@
       "noticias": [
         {
           "titular": "Coca-Cola's Dividend Yield Is Near Its Lowest Since 2008. Here's the Annual Return I Expect Over the Next Decade.",
-          "extracto": "Inversores anteriores que adquirieron acciones con un rendimiento por dividendo comparable disfrutaron de incrementos en los pagos mucho más rápidos. Esta desaceleración en el crecimiento afecta el atractivo a largo plazo para quienes buscan ingresos pasivos.",
+          "extracto": "Inversores anteriores que adquirieron acciones con rendimientos de dividendos comparables experimentaron un crecimiento de pagos significativamente mayor. Esta desaceleracion actual en el incremento de los dividendos afecta el atractivo a largo plazo para quienes buscan ingresos recurrentes.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -11986,7 +11995,7 @@
         },
         {
           "titular": "Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends",
-          "extracto": "El considerable incremento en el valor bursátil de la compañía líder en bebidas ha encarecido la adquisición de sus flujos de efectivo estables. Como resultado, los nuevos compradores obtienen menor rentabilidad relativa por su capital.",
+          "extracto": "El fuerte incremento en el valor bursatil de esta destacada empresa de bebidas ha encarecido la adquisicion de sus tradicionales fuentes de ingresos. Como resultado, los nuevos inversionistas deben pagar un precio superior por cada unidad de dividendo obtenida.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -11995,7 +12004,7 @@
         },
         {
           "titular": "The Ultimate Set-It-and-Forget-It Dividend Stock for 2027",
-          "extracto": "Coca-Cola acumula más de seis décadas aumentando sus pagos a los accionistas de manera ininterrumpida. Analistas evalúan los factores económicos clave que garantizan la continuidad de esta política de retribución a mediano plazo.",
+          "extracto": "Coca-Cola acumula mas de seis decadas consecutivas incrementando la retribucion a sus accionistas. Diversos analistas evaluan los factores clave que garantizan la continuidad de esta tendencia positiva para los proximos anos.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -12004,7 +12013,7 @@
         },
         {
           "titular": "How Raised Earnings Outlook At Coca Cola Stock Has Changed Its Investment Story",
-          "extracto": "La corporación elevó sus proyecciones financieras gracias a una demanda sólida y nuevos acuerdos comerciales estratégicos. Este escenario fortalece su capacidad de generación de efectivo y redefine las expectativas de los inversores.",
+          "extracto": "La corporacion elevo sus expectativas financieras para 2026 tras registrar una demanda firme y concretar nuevas alianzas comerciales estrategicas. Este solido desempeño operativo fortalece las proyecciones de flujo de caja y mejora las perspectivas de crecimiento para los accionistas.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -12013,7 +12022,7 @@
         },
         {
           "titular": "Coca-Cola Stock Prediction: A New All-Time High Is Within Reach",
-          "extracto": "Diversos factores macroeconómicos y corporativos generan incertidumbre sobre el futuro bursátil de la empresa. No obstante, los sólidos resultados financieros recientes continúan atrayendo el interés de los compradores optimistas.",
+          "extracto": "Diversos factores macroeconómicos y corporativos generan incertidumbre sobre el futuro bursátil de Coca-Cola, a pesar de sus recientes resultados financieros positivos. Los analistas debaten si la empresa podrá superar estos obstáculos para alcanzar nuevos máximos en su cotización.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -13053,6 +13062,10 @@
           },
           {
             "fecha": "2026-12-27T06:00:00",
+            "valor": 141.76
+          },
+          {
+            "fecha": "2026-12-27T07:00:00",
             "valor": 141.76
           }
         ],
@@ -18804,7 +18817,7 @@
       "noticias": [
         {
           "titular": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
-          "extracto": "Los fondos cotizados de tecnologia experimentan caidas recientes y muestran un rendimiento inferior al del mercado general. Esta tendencia refleja la cautela de los inversores ante la volatilidad del sector.",
+          "extracto": "Los fondos cotizados del sector tecnológico muestran un rendimiento inferior al del mercado general y se alejan de sus máximos recientes. Esta situación refleja un momento de menor dinamismo para las inversiones centradas en la tecnología.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18813,7 +18826,7 @@
         },
         {
           "titular": "Which Funds With Semiconductor Exposure Fit Big Techs AI Buildout?",
-          "extracto": "El aumento masivo en los presupuestos de infraestructura de inteligencia artificial por parte de grandes empresas tecnologicas genera dudas sobre cual fondo de semiconductores ofrece la exposicion mas adecuada. Inversores evaluan opciones como SMH y SOXX para capitalizar la creciente demanda de componentes.",
+          "extracto": "Grandes empresas tecnológicas han incrementado sus presupuestos proyectados para 2026, lo que genera dudas sobre las diferencias entre los distintos fondos de semiconductores. Analizar estas opciones es clave para los inversores debido al impacto real que dichos gastos tendrán en la demanda de microchips.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18822,7 +18835,7 @@
         },
         {
           "titular": "Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund",
-          "extracto": "Amazon impulsa el desarrollo de inteligencia artificial ofreciendo capacidad de computacion a los creadores, mientras que el fondo SOXX invierte en los fabricantes de microprocesadores que abastecen dichos centros de datos. Esta relacion conecta de manera directa la infraestructura en la nube con la produccion fisica de semiconductores.",
+          "extracto": "Amazon ofrece capacidad de cálculo a los creadores de inteligencia artificial, mientras que un fondo cotizado especializado en semiconductores invierte en los fabricantes de los circuitos integrados necesarios para estos centros de datos. Ambas actividades forman parte de la infraestructura esencial para el desarrollo tecnológico actual.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18831,7 +18844,7 @@
         },
         {
           "titular": "S&P 500 Sectors Look Mixed Heading Into Year-End — Here’s What Will Change That in Early 2027",
-          "extracto": "El rendimiento de los once sectores economicos presenta variaciones dispares durante el ano 2026. Analistas utilizan diferentes fondos cotizados para monitorear estas tendencias y evaluar la salud general del mercado accionario estadounidense.",
+          "extracto": "Los sectores económicos registran resultados variados durante el año 2026, reflejando un comportamiento dispar en los mercados bursátiles. Para evaluar el estado general de la bolsa estadounidense, resulta útil analizar los rendimientos sectoriales junto con fondos cotizados específicos.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18840,7 +18853,7 @@
         },
         {
           "titular": "Intel Stock Is Having Its Worst Quarter Since at Least 1980",
-          "extracto": "Las acciones de Intel cayeron bruscamente a pesar de haber reportado resultados financieros trimestrales muy positivos. Factores como proyecciones debiles, un accidente en una planta y dudas sobre su negocio de fundicion provocaron la huida de los inversores.",
+          "extracto": "Las acciones de Intel cayeron con fuerza a pesar de haber reportado resultados financieros muy positivos en el trimestre. Una perspectiva financiera débil, un accidente grave en una planta y las dudas sobre su división de fabricación provocaron la huida de los inversores.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -19446,6 +19459,10 @@
           },
           {
             "fecha": "2026-12-27T06:00:00",
+            "valor": 211.25
+          },
+          {
+            "fecha": "2026-12-27T07:00:00",
             "valor": 211.25
           }
         ],
@@ -25105,7 +25122,7 @@
       "noticias": [
         {
           "titular": "How Would You Fix Take-Two's Profit Margin?",
-          "extracto": "La empresa de videojuegos Take-Two Interactive generó ingresos significativos durante el último año, pero el rendimiento bursátil de sus acciones ha quedado rezagado en comparación con el índice general del mercado.",
+          "extracto": "A pesar de generar miles de millones en ingresos anuales, las acciones de Take-Two Interactive han registrado un rendimiento inferior al del índice S&P 500 durante los últimos cinco años. Esto refleja un contraste entre el crecimiento financiero de la empresa y la apreciación de su valor bursátil.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25114,7 +25131,7 @@
         },
         {
           "titular": "Wall Street Bulls Look Optimistic About Take-Two (TTWO): Should You Buy?",
-          "extracto": "Los analistas financieros recomiendan la compra de acciones de Take-Two, aunque persisten dudas sobre la verdadera fiabilidad de estas evaluaciones optimistas para los inversores.",
+          "extracto": "Los analistas financieros mantienen recomendaciones favorables para adquirir acciones de Take-Two, aunque persisten dudas sobre la confiabilidad de estas evaluaciones bursátiles. Esta situación genera debate entre los inversores acerca de la conveniencia real de sumar el título a sus carteras.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25123,7 +25140,7 @@
         },
         {
           "titular": "Take Two Interactive Software (TTWO) Issued Takedowns Over An Unofficial AI Built PC Build",
-          "extracto": "Take-Two emitió avisos de retirada contra un grupo de aficionados que desarrolló una versión no oficial para PC de Grand Theft Auto VI utilizando inteligencia artificial.",
+          "extracto": "La empresa Take-Two exigió la eliminación de una adaptación no oficial para PC de Grand Theft Auto VI creada por aficionados mediante inteligencia artificial. La iniciativa busca proteger los derechos de propiedad intelectual de la compañía frenando la distribución de material no autorizado.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25132,7 +25149,7 @@
         },
         {
           "titular": "Take-Two Interactive (TTWO) Rises As Market Takes a Dip: Key Facts",
-          "extracto": "Las acciones de la compañía de videojuegos experimentaron un ligero repunte al alza al cierre de la última sesión bursátil.",
+          "extracto": "Las acciones de Take-Two experimentaron un repunte leve del uno por ciento al cierre de la última jornada bursátil. Este movimiento diario refleja las fluctuaciones habituales en la cotización de la empresa dentro del mercado de valores.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25141,7 +25158,7 @@
         },
         {
           "titular": "MSGM vs. TTWO: Which Stock Is the Better Value Option?",
-          "extracto": "Se analiza cuál de las dos empresas, MSGM o Take-Two, representa una opción de inversión más atractiva en términos de valoración de mercado.",
+          "extracto": "Se analiza el desempeño financiero de Take-Two en comparación con MSGM para determinar cuál de ambas opciones representa una mejor alternativa de valor para los inversores. El estudio busca identificar qué compañía ofrece perspectivas más atractivas en función de sus métricas actuales.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -26220,6 +26237,10 @@
           },
           {
             "fecha": "2026-12-27T06:00:00",
+            "valor": 680.68
+          },
+          {
+            "fecha": "2026-12-27T07:00:00",
             "valor": 680.68
           }
         ],
@@ -32379,7 +32400,7 @@
       "noticias": [
         {
           "titular": "Vanguard's overlooked ETF races ahead of VOO but hides a risk",
-          "extracto": "La significativa diferencia entre los precios actuales de las acciones y los beneficios reales de las empresas incrementa sustancialmente las barreras financieras de entrada para los nuevos inversores.",
+          "extracto": "La diferencia entre los precios actuales y los beneficios corporativos encarece de manera significativa la participación en el mercado financiero.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32388,7 +32409,7 @@
         },
         {
           "titular": "Nvidia Through VOO: About $108,000 Per $2 Million",
-          "extracto": "La alta concentración de empresas como Nvidia dentro de fondos indexados populares como VOO amplifica considerablemente el riesgo de los inversionistas cuando dichos valores sufren fuertes caídas en el mercado.",
+          "extracto": "La concentración de Nvidia en fondos como VOO y en carteras personales multiplica la exposición al riesgo ante caídas drásticas en el valor de dicha tecnológica.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32397,7 +32418,7 @@
         },
         {
           "titular": "Is VOO Still the Best S&P 500 ETF to Own in 2027? Here's My Honest Assessment.",
-          "extracto": "Aunque el fondo cotizado VOO ha sido tradicionalmente la opción preferida para replicar el índice S&P 500, su idoneidad actual para todo tipo de inversores está siendo cuestionada.",
+          "extracto": "Aunque el fondo VOO ha sido históricamente la opción preferida para seguir el índice S&P 500, su idoneidad actual puede variar según el perfil de cada inversor.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32406,7 +32427,7 @@
         },
         {
           "titular": "VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million",
-          "extracto": "Dos fondos que replican idéntico índice y ofrecen rentabilidad similar atrajeron reacciones opuestas del mercado debido a diferencias en comisiones, costes operativos y patrones recientes de flujo de capital.",
+          "extracto": "Dos fondos cotizados con el mismo rendimiento y índice subyacente atrajeron un comportamiento inversor opuesto, evidenciado por sus comisiones y fluctuaciones recientes.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32415,7 +32436,7 @@
         },
         {
           "titular": "VOO Lost 93% Measured In Nvidia Over Ten Years",
-          "extracto": "Aunque la rentabilidad histórica del fondo VOO ha sido sólida, el crecimiento exponencial de gigantes tecnológicos como Nvidia ha elevado significativamente el peso de estas corporaciones dentro de la cartera colectiva.",
+          "extracto": "El crecimiento exponencial de empresas tecnológicas como Nvidia ha incrementado notablemente su peso dentro de fondos diversificados como VOO a lo largo de los años.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32667,7 +32688,7 @@
               "valor": 466.63
             },
             {
-              "fecha": "2026-12-27T06:00:00",
+              "fecha": "2026-12-27T07:00:00",
               "valor": 466.63
             }
           ],
@@ -38932,7 +38953,7 @@
               "valor": 141.93
             },
             {
-              "fecha": "2026-12-27T06:00:00",
+              "fecha": "2026-12-27T07:00:00",
               "valor": 141.93
             }
           ],
@@ -44725,7 +44746,7 @@
               "valor": 209.3
             },
             {
-              "fecha": "2026-12-27T06:00:00",
+              "fecha": "2026-12-27T07:00:00",
               "valor": 209.3
             }
           ],
@@ -50730,7 +50751,7 @@
               "valor": 108.03
             },
             {
-              "fecha": "2026-12-27T06:00:00",
+              "fecha": "2026-12-27T07:00:00",
               "valor": 108.03
             }
           ],
@@ -56159,7 +56180,7 @@
               "valor": 83.95
             },
             {
-              "fecha": "2026-12-27T06:00:00",
+              "fecha": "2026-12-27T07:00:00",
               "valor": 83.95
             }
           ],
@@ -61948,7 +61969,7 @@
               "valor": 588.78
             },
             {
-              "fecha": "2026-12-27T06:00:00",
+              "fecha": "2026-12-27T07:00:00",
               "valor": 588.78
             }
           ],
@@ -67757,7 +67778,7 @@
               "valor": 438.28
             },
             {
-              "fecha": "2026-12-27T06:00:00",
+              "fecha": "2026-12-27T07:00:00",
               "valor": 438.28
             }
           ],
@@ -73546,7 +73567,7 @@
               "valor": 80.26
             },
             {
-              "fecha": "2026-12-27T06:00:00",
+              "fecha": "2026-12-27T07:00:00",
               "valor": 80.26
             }
           ],
@@ -79335,7 +79356,7 @@
               "valor": 292.91
             },
             {
-              "fecha": "2026-12-27T06:00:00",
+              "fecha": "2026-12-27T07:00:00",
               "valor": 292.91
             }
           ],
@@ -84828,7 +84849,7 @@
               "valor": 141.83
             },
             {
-              "fecha": "2026-12-27T06:00:00",
+              "fecha": "2026-12-27T07:00:00",
               "valor": 141.83
             }
           ],
@@ -90177,7 +90198,7 @@
               "valor": 481.1
             },
             {
-              "fecha": "2026-12-27T06:00:00",
+              "fecha": "2026-12-27T07:00:00",
               "valor": 481.1
             }
           ],
@@ -95670,7 +95691,7 @@
               "valor": 57.07
             },
             {
-              "fecha": "2026-12-27T06:00:00",
+              "fecha": "2026-12-27T07:00:00",
               "valor": 57.07
             }
           ],
@@ -101379,7 +101400,7 @@
               "valor": 156.67
             },
             {
-              "fecha": "2026-12-27T06:00:00",
+              "fecha": "2026-12-27T07:00:00",
               "valor": 156.67
             }
           ],
@@ -106728,7 +106749,7 @@
               "valor": 120.04
             },
             {
-              "fecha": "2026-12-27T06:00:00",
+              "fecha": "2026-12-27T07:00:00",
               "valor": 120.04
             }
           ],
@@ -112671,7 +112692,7 @@
             "valor": 287.03
           },
           {
-            "fecha": "2026-12-27T06:00:00",
+            "fecha": "2026-12-27T07:00:00",
             "valor": 287.03
           }
         ],
