@@ -1,13 +1,131 @@
 {
-  "generado": "2026-12-27T15:26:01.494422+00:00",
+  "generado": "2026-12-27T19:09:34.189483+00:00",
   "errores": [
-    "Gemini no respondió: noticias sin resumen",
-    "Gemini no respondió: noticias agrupadas por palabras clave",
     "Banco Central: sin dato nuevo de ipsa (se muestra el anterior)",
     "Fintual: sin saldo nuevo (Fintual /goals respondió 401), falla desde 2026-12-04"
   ],
   "bloques": {
     "mundo": [
+      {
+        "titulo_neutral": "San Francisco Tribune Names 10 Companies Powering the Move From AI Experiments to Production",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "San Francisco Tribune Names 10 Companies Powering the Move From AI Experiments to Production",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/company-news/san-francisco-tribune-names-10-companies-powering-the-move-from-ai-experiments-to-production-5104209",
+            "fecha": "2026-12-27T18:40:28+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Wartime budget leaves Iranian workers facing runaway inflation",
+        "resumen": "A pesar de que las percepciones salariales están experimentando incrementos notables, estas subidas resultan insuficientes para compensar uno de los registros inflacionarios más elevados a nivel global. Esta situación erosiona de manera constante el poder adquisitivo de los ciudadanos en su vida cotidiana.",
+        "articulos": [
+          {
+            "titular": "Wartime budget leaves Iranian workers facing runaway inflation",
+            "extracto": "",
+            "medio": "Al Jazeera",
+            "grupo": "Al Jazeera",
+            "lean": "sin-clasificar",
+            "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+            "fecha": "2026-12-27T17:54:48+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "sin-clasificar"
+        ],
+        "grupos_presentes": [
+          "Al Jazeera"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
+            "fecha": "2026-12-27T17:34:52+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "El gobernador del banco central de Israel dimite",
+        "resumen": "El máximo responsable de la institución monetaria de Israel dejará su cargo de manera anticipada en el mes de marzo, tras haber permanecido en el puesto durante ocho años. Esta salida genera atención sobre la estabilidad financiera del país y el futuro liderazgo de la entidad bancaria en un momento clave.",
+        "articulos": [
+          {
+            "titular": "Israel’s central bank governor to step down early in March after eight years",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
+            "fecha": "2026-12-27T16:48:17+00:00"
+          },
+          {
+            "titular": "Israel's central bank governor to step down early in March after eight years - Reuters",
+            "extracto": "",
+            "medio": "Reuters",
+            "grupo": "Reuters",
+            "lean": "centro",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+            "fecha": "2026-12-27T16:45:43+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com",
+          "Reuters"
+        ],
+        "cobertura_unilateral": false
+      },
+      {
+        "titulo_neutral": "Why Piper Sandler thinks a surprise housing rebound could play out in 2027",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Why Piper Sandler thinks a surprise housing rebound could play out in 2027",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/stock-market-news/why-piper-sandler-thinks-a-surprise-housing-rebound-could-play-out-in-2027-5104204",
+            "fecha": "2026-12-27T16:35:15+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com"
+        ],
+        "cobertura_unilateral": true
+      },
       {
         "titulo_neutral": "One session in, and Wall Street is already anxious about its ‘Santa Claus rally’",
         "resumen": "",
@@ -27,104 +145,6 @@
         ],
         "grupos_presentes": [
           "MarketWatch"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Anuncio de dimision del gobernador del banco central de Israel",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Israel’s central bank governor says he will step down early in March",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
-            "fecha": "2026-12-27T14:48:39+00:00"
-          },
-          {
-            "titular": "Israel's central bank governor Amir Yaron announces his resignation - Reuters",
-            "extracto": "",
-            "medio": "Reuters",
-            "grupo": "Reuters",
-            "lean": "centro",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
-            "fecha": "2026-12-27T13:41:37+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Investing.com",
-          "Reuters"
-        ],
-        "cobertura_unilateral": false
-      },
-      {
-        "titulo_neutral": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/stock-market-news/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iranbacked-militia-5104199",
-            "fecha": "2026-12-27T14:48:24+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Investing.com"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Switzerland’s Rieter to cut 100 jobs at Heinsberg plant in Germany",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Switzerland’s Rieter to cut 100 jobs at Heinsberg plant in Germany",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/stock-market-news/switzerlands-rieter-to-cut-100-jobs-at-heinsberg-plant-in-germany-5104198",
-            "fecha": "2026-12-27T14:30:54+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Investing.com"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
-            "fecha": "2026-12-27T14:30:40+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Investing.com"
         ],
         "cobertura_unilateral": true
       },
@@ -152,7 +172,7 @@
       },
       {
         "titulo_neutral": "China completes US trade barrier probes, holds back findings - Reuters",
-        "resumen": "",
+        "resumen": "El gobierno de China ha finalizado sus investigaciones relacionadas con las barreras comerciales impuestas por Estados Unidos, aunque ha optado por no hacer públicas las conclusiones obtenidas. La decisión de retener los datos mantiene la incertidumbre sobre el estado futuro de las relaciones comerciales entre ambas potencias.",
         "articulos": [
           {
             "titular": "China completes US trade barrier probes, holds back findings - Reuters",
@@ -171,43 +191,89 @@
           "Reuters"
         ],
         "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "What you should be worrying about instead of a stock-market-wide crash",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "What you should be worrying about instead of a stock-market-wide crash",
-            "extracto": "",
-            "medio": "MarketWatch",
-            "grupo": "MarketWatch",
-            "lean": "centro-derecha",
-            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=3e9a5c93-75e2-427b-b6df-85b7dc02d536&mod=mw_rss_bulletins",
-            "fecha": "2026-12-27T13:18:10+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro-derecha"
-        ],
-        "grupos_presentes": [
-          "MarketWatch"
-        ],
-        "cobertura_unilateral": true
       }
     ],
     "chile": [
       {
-        "titulo_neutral": "El plan del Gobierno para abordar pernoctación de personas en situación de calle en el Aeropuerto de Santiago",
-        "resumen": "El subsecretario de Obras Públicas organizó una mesa de trabajo para implementar acciones inmediatas. El propósito principal es resolver el problema de las personas que duermen en el terminal aéreo durante la época estival. Esta medida busca ordenar el flujo de pasajeros y mejorar las condiciones del lugar.",
+        "titulo_neutral": "Crisis de Anglo American y Los Bronces",
+        "resumen": "La crisis ambiental provocada por los vertidos de la mina Los Bronces, operada por Anglo American, ha generado repercusiones políticas e internacionales en Chile. El CEO global de la compañía, Duncan Wanblad, visitó el país para dar explicaciones, reunirse con autoridades y declarar ante la justicia. Mientras tanto, figuras políticas debaten sobre la efectividad de la respuesta gubernamental y las medidas necesarias para enfrentar esta grave emergencia ecológica.",
         "articulos": [
           {
-            "titular": "El plan del Gobierno para abordar pernoctación de personas en situación de calle en el Aeropuerto de Santiago",
+            "titular": "[Valor Agregado] Duncan Wanblad: el CEO de Anglo American que debió pedir disculpas a Chile. Por Ignacia Munita",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/valor-agregado/wanblad-anglo-american-disculpas/",
+            "fecha": "2026-12-27T19:02:21+00:00"
+          },
+          {
+            "titular": "Los Bronces: Gobierno ve un menor riesgo de racionamiento de agua y exige a Anglo American acelerar compensaciones",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/empresas/mineria/gobierno-ve-un-menor-riesgo-de-racionamiento-de-agua-y-exige-a-anglo",
+            "fecha": "2026-12-27T14:15:27+00:00"
+          },
+          {
+            "titular": "Daniel Mas: “La empresa (Anglo American) no ha estado a la altura; sus ejecutivos, el directorio, toda la línea que toma decisiones no ha estado a la altura”",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/nacional/daniel-mas-apunta-a-anglo-american/",
+            "fecha": "2026-12-27T14:02:19+00:00"
+          },
+          {
+            "titular": "Cómo la prensa británica ha abordado la crisis de Los Bronces y Anglo American",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/internacional/prensa-inglesa-crisis-anglo-american/",
+            "fecha": "2026-12-27T14:00:19+00:00"
+          },
+          {
+            "titular": "Los Bronces puertas adentro, en la nefasta semana en que hizo crisis su operación",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/df-mas/por-dentro/los-bronces-puertas-adentro-en-la-nefasta-semana-en-que-hizo-crisis-su",
+            "fecha": "2026-12-27T12:03:23+00:00"
+          },
+          {
+            "titular": "Perfil de Kike Mujica al ministro Daniel Mas en medio de la crisis por Anglo American: ¿Sobrevivirá el designado?",
             "extracto": "",
             "medio": "The Clinic",
             "grupo": "independiente",
             "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/27/el-plan-del-gobierno-para-abordar-pernoctacion-de-personas-en-situacion-de-calle-en-el-aeropuerto-de-santiago/",
-            "fecha": "2026-12-27T15:14:24+00:00"
+            "url": "https://www.theclinic.cl/2026/12/27/perfil-de-kike-mujica-al-ministro-daniel-mas-en-medio-de-la-crisis-por-anglo-american-sobrevivira-el-designado/",
+            "fecha": "2026-12-27T11:00:00+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "independiente",
+          "Claro"
+        ],
+        "cobertura_unilateral": false
+      },
+      {
+        "titulo_neutral": "“Me van a agradecer en cinco años”: la respuesta de Lincolao a los críticos de su gestión y el acuerdo con OpenAI",
+        "resumen": "La ministra de Ciencia defendió con firmeza la alianza estratégica establecida con OpenAI, calificándola como un paso clave hacia la modernización del Estado. Ante las críticas recibidas por parte de diversos sectores, la autoridad descartó los cuestionamientos y proyectó una valoración positiva de la iniciativa a futuro.",
+        "articulos": [
+          {
+            "titular": "“Me van a agradecer en cinco años”: la respuesta de Lincolao a los críticos de su gestión y el acuerdo con OpenAI",
+            "extracto": "",
+            "medio": "The Clinic",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.theclinic.cl/2026/12/27/me-van-a-agradecer-en-cinco-anos-la-respuesta-de-lincolao-a-los-criticos-de-su-gestion-y-el-acuerdo-con-openai/",
+            "fecha": "2026-12-27T17:21:11+00:00"
           }
         ],
         "leans_presentes": [
@@ -229,7 +295,7 @@
             "grupo": "independiente",
             "lean": "no aplica",
             "url": "https://www.ex-ante.cl/opinion/no-subestimen-francisca-toledo-veneta/",
-            "fecha": "2026-12-27T15:00:25+00:00"
+            "fecha": "2026-12-27T16:43:25+00:00"
           }
         ],
         "leans_presentes": [
@@ -241,130 +307,40 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Los Bronces: Gobierno ve un menor riesgo de racionamiento de agua y exige a Anglo American acelerar compensaciones",
-        "resumen": "El ministro de Minería se refirió a la grave emergencia ambiental provocada por los vertidos de la minera en el río Mapocho. Las autoridades aseguraron que se han tomado medidas de mitigación para evitar futuros incidentes similares ante posibles deshielos. Mientras tanto, el máximo ejecutivo de la compañía extranjera debió declarar ante la justicia y la policía antes de abandonar el país.",
+        "titulo_neutral": "Llega a Chile “el Messi de los vinos” para poner un restaurante con el empresario chileno Max Raide",
+        "resumen": "",
         "articulos": [
           {
-            "titular": "Los Bronces: Gobierno ve un menor riesgo de racionamiento de agua y exige a Anglo American acelerar compensaciones",
-            "extracto": "",
-            "medio": "Diario Financiero",
-            "grupo": "Claro",
-            "lean": "no aplica",
-            "url": "http://www.df.cl/empresas/mineria/gobierno-ve-un-menor-riesgo-de-racionamiento-de-agua-y-exige-a-anglo",
-            "fecha": "2026-12-27T14:15:27+00:00"
-          },
-          {
-            "titular": "Cómo la prensa británica ha abordado la crisis de Los Bronces y Anglo American",
+            "titular": "Llega a Chile “el Messi de los vinos” para poner un restaurante con el empresario chileno Max Raide",
             "extracto": "",
             "medio": "Ex-Ante",
             "grupo": "independiente",
             "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/internacional/prensa-inglesa-crisis-anglo-american/",
-            "fecha": "2026-12-27T14:00:19+00:00"
-          },
+            "url": "https://www.ex-ante.cl/cronica/messi-vinos-restaurante-chileno/",
+            "fecha": "2026-12-27T16:42:44+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "independiente"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Contaminación del río Mapocho y reacciones del Gobierno",
+        "resumen": "El gobierno ha enfrentado cuestionamientos sobre la comunicación inicial en torno al derrame en el río Mapocho. En este contexto, el Presidente Kast mantuvo una conversación telefónica con el exmandatario Gabriel Boric para recibir propuestas destinadas a gestionar la emergencia. Las autoridades recalcan su compromiso de trabajar con seriedad y de manera coordinada para superar la contingencia.",
+        "articulos": [
           {
-            "titular": "Daniel Mas: “La empresa (Anglo American) no ha estado a la altura; sus ejecutivos, el directorio, toda la línea que toma decisiones no ha estado a la altura”",
-            "extracto": "",
-            "medio": "Ex-Ante",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/nacional/daniel-mas-apunta-a-anglo-american/",
-            "fecha": "2026-12-27T12:28:19+00:00"
-          },
-          {
-            "titular": "Los Bronces puertas adentro, en la nefasta semana en que hizo crisis su operación",
-            "extracto": "",
-            "medio": "Diario Financiero",
-            "grupo": "Claro",
-            "lean": "no aplica",
-            "url": "http://www.df.cl/df-mas/por-dentro/los-bronces-puertas-adentro-en-la-nefasta-semana-en-que-hizo-crisis-su",
-            "fecha": "2026-12-27T12:03:23+00:00"
-          },
-          {
-            "titular": "Perfil de Kike Mujica al ministro Daniel Mas en medio de la crisis por Anglo American: ¿Sobrevivirá el designado?",
+            "titular": "El mea culpa de Chomali por comunicaciones del Gobierno ante contaminación del río Mapocho: “Puede que el día uno no hayan sido las mejores”",
             "extracto": "",
             "medio": "The Clinic",
             "grupo": "independiente",
             "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/27/perfil-de-kike-mujica-al-ministro-daniel-mas-en-medio-de-la-crisis-por-anglo-american-sobrevivira-el-designado/",
-            "fecha": "2026-12-27T11:00:00+00:00"
+            "url": "https://www.theclinic.cl/2026/12/27/el-mea-culpa-de-chomali-por-comunicaciones-del-gobierno-ante-contaminacion-del-rio-mapocho-puede-que-el-dia-uno-no-hayan-sido-las-mejores/",
+            "fecha": "2026-12-27T16:35:05+00:00"
           },
-          {
-            "titular": "La huella de Anglo American en Chile: los 40 años de expansión de la gigante del cobre detrás de la crisis del Mapocho",
-            "extracto": "",
-            "medio": "Ex-Ante",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/negocios/anglo-american-en-chile-crisis-los-bronces/",
-            "fecha": "2026-12-27T00:00:45+00:00"
-          },
-          {
-            "titular": "Los Bronces y crisis del río Mapocho: extienden paralización de la mina hasta el 15 de enero",
-            "extracto": "",
-            "medio": "Ex-Ante",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/nacional/paralizacion-los-bronces-15-enero/",
-            "fecha": "2026-12-26T23:50:40+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "Claro",
-          "independiente"
-        ],
-        "cobertura_unilateral": false
-      },
-      {
-        "titulo_neutral": "Quiénes son los Easton, la familia pionera del formato outlet en Chile que busca abrir su tercer recinto en Los Ángeles",
-        "resumen": "Una empresa inmobiliaria presentó una solicitud ante el Servicio de Evaluación Ambiental para levantar un centro comercial de formato outlet en la ciudad de Los Ángeles. Esta iniciativa busca expandir el modelo de tiendas de descuento a nuevas zonas del país, siguiendo la estrategia comercial de la compañía.",
-        "articulos": [
-          {
-            "titular": "Quiénes son los Easton, la familia pionera del formato outlet en Chile que busca abrir su tercer recinto en Los Ángeles",
-            "extracto": "",
-            "medio": "Ex-Ante",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/negocios/easton-familia-pionera-modelo-outlet-chile/",
-            "fecha": "2026-12-27T14:05:15+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "La ruta de Matías Spagui, el exGoogle que lideró el despegue de Mercado Pago y ahora conducirá Mercado Libre en Chile",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "La ruta de Matías Spagui, el exGoogle que lideró el despegue de Mercado Pago y ahora conducirá Mercado Libre en Chile",
-            "extracto": "",
-            "medio": "Ex-Ante",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/negocios/perfil-matias-spagui-lider-mercado-libre/",
-            "fecha": "2026-12-27T13:59:28+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "“Haría el llamado a trabajar en conjunto”: Ministro Mas por propuestas enviadas por Boric ante emergencia del Mapocho",
-        "resumen": "El actual mandatario y un expresidente sostuvieron una comunicación telefónica durante el fin de semana. En dicha conversación, el exjefe de Estado entregó una serie de propuestas orientadas a enfrentar la contingencia en el río Mapocho. Desde el gabinete gubernamental valoraron positivamente estas sugerencias y abrieron la puerta a una colaboración transversal.",
-        "articulos": [
           {
             "titular": "“Haría el llamado a trabajar en conjunto”: Ministro Mas por propuestas enviadas por Boric ante emergencia del Mapocho",
             "extracto": "",
@@ -384,17 +360,17 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Hasta los 16 años si no pasan un test: California decidió aumentar la edad de menores que deben usar silla o alzador",
-        "resumen": "En el estado de California se aprobó una modificación legislativa sobre la seguridad vial de los menores. A partir de una fecha determinada, la obligación de utilizar sistemas de retención infantil o alzadores dependerá de superar una evaluación corporal específica. Esta norma modifica los criterios tradicionales basados exclusivamente en la edad.",
+        "titulo_neutral": "Quiénes son los Easton, la familia pionera del formato outlet en Chile que busca abrir su tercer recinto en Los Ángeles",
+        "resumen": "",
         "articulos": [
           {
-            "titular": "Hasta los 16 años si no pasan un test: California decidió aumentar la edad de menores que deben usar silla o alzador",
+            "titular": "Quiénes son los Easton, la familia pionera del formato outlet en Chile que busca abrir su tercer recinto en Los Ángeles",
             "extracto": "",
-            "medio": "The Clinic",
+            "medio": "Ex-Ante",
             "grupo": "independiente",
             "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/27/hasta-los-16-anos-como-california-decidio-aumentar-la-edad-de-menores-que-deben-usar-silla-o-alzador/",
-            "fecha": "2026-12-27T13:29:18+00:00"
+            "url": "https://www.ex-ante.cl/negocios/easton-familia-pionera-modelo-outlet-chile/",
+            "fecha": "2026-12-27T15:35:15+00:00"
           }
         ],
         "leans_presentes": [
@@ -406,58 +382,80 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Los países asiáticos se enfrentan a nuevos ciberataques a medida que los piratas informáticos amplían sus objetivos.",
-        "resumen": "Las instituciones financieras de la zona están convocando de emergencia a su personal en pleno periodo de descanso. El objetivo es reforzar la ciberseguridad debido a que la inteligencia artificial está potenciando la agresividad de las amenazas digitales. Con esto se busca prevenir brechas y proteger los sistemas tecnológicos críticos.",
+        "titulo_neutral": "Malvinas: El libro sobre el apoyo de Chile a Londres con documentación y testimonios inéditos",
+        "resumen": "",
         "articulos": [
           {
-            "titular": "Los países asiáticos se enfrentan a nuevos ciberataques a medida que los piratas informáticos amplían sus objetivos.",
+            "titular": "Malvinas: El libro sobre el apoyo de Chile a Londres con documentación y testimonios inéditos",
             "extracto": "",
-            "medio": "Diario Financiero",
-            "grupo": "Claro",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
             "lean": "no aplica",
-            "url": "http://www.df.cl/internacional/multinacionales/los-paises-asiaticos-se-enfrentan-a-nuevos-ciberataques-a-medida-que-los",
-            "fecha": "2026-12-27T12:38:00+00:00"
+            "url": "https://www.ex-ante.cl/nacional/malvinas-libro-apoyo-chile-a-londres/",
+            "fecha": "2026-12-27T15:32:35+00:00"
           }
         ],
         "leans_presentes": [
           "no aplica"
         ],
         "grupos_presentes": [
-          "Claro"
+          "independiente"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "El plan del Gobierno para abordar pernoctación de personas en situación de calle en el Aeropuerto de Santiago",
+        "resumen": "Ante el aumento de personas que pernoctan en el terminal aéreo durante la temporada alta, el Ministerio de Obras Públicas impulsó una mesa de trabajo intersectorial. El objetivo de esta agenda es implementar soluciones inmediatas para ordenar el espacio y garantizar el funcionamiento adecuado del aeropuerto.",
+        "articulos": [
+          {
+            "titular": "El plan del Gobierno para abordar pernoctación de personas en situación de calle en el Aeropuerto de Santiago",
+            "extracto": "",
+            "medio": "The Clinic",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.theclinic.cl/2026/12/27/el-plan-del-gobierno-para-abordar-pernoctacion-de-personas-en-situacion-de-calle-en-el-aeropuerto-de-santiago/",
+            "fecha": "2026-12-27T15:14:24+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "independiente"
         ],
         "cobertura_unilateral": true
       }
     ],
     "actualidad": [
       {
-        "titular": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports - Reuters",
-        "medio": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
-        "fecha": "2026-12-27T15:10:14+00:00"
-      },
-      {
-        "titular": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-        "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-        "fecha": "2026-12-27T15:06:02+00:00"
-      },
-      {
-        "titular": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says - Reuters",
-        "medio": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5",
-        "fecha": "2026-12-27T15:05:16+00:00"
-      },
-      {
         "titular": "Record Himalayan snow and rain raises threat of avalanches and landslides",
         "medio": "BBC",
         "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-        "fecha": "2026-12-27T15:04:29+00:00"
+        "fecha": "2026-12-27T18:18:37+00:00"
       },
       {
-        "titular": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+        "titular": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
         "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
-        "fecha": "2026-12-27T15:00:43+00:00"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+        "fecha": "2026-12-27T18:04:36+00:00"
+      },
+      {
+        "titular": "Ebola cases soar to 14,000 in DR Congo",
+        "medio": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+        "fecha": "2026-12-27T18:01:45+00:00"
+      },
+      {
+        "titular": "Helicopter crash in Nepal kills all four on board",
+        "medio": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+        "fecha": "2026-12-27T17:59:10+00:00"
+      },
+      {
+        "titular": "Trump seeks to ban remittances from US to Somalia - Reuters",
+        "medio": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORy04X1FzeGQ2cGNlNllDM195ejBrbHZPV09rd0FyckFFOHI3WG44Nl9wVldaeGt5UWpIaGVlY25DNkM1VnBPcHJmNGZOLVlEaXZTS0U5RjlZT3Z6VHpNRXViSi01bGhPSVZsOUpRempjcTJOaXVlMlo0NGhuYWhQdWxCejQ3TUt3dy1CWENtS2pmZXI2QzR1MThsd084ejh6YTkw?oc=5",
+        "fecha": "2026-12-27T17:55:15+00:00"
       }
     ]
   },
@@ -963,6 +961,10 @@
           },
           {
             "fecha": "2026-12-27T15:00:00",
+            "valor": 257.76
+          },
+          {
+            "fecha": "2026-12-27T19:00:00",
             "valor": 257.76
           }
         ],
@@ -6010,7 +6012,7 @@
       "noticias": [
         {
           "titular": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
-          "extracto": "Cinco reconocidas empresas con un largo historial de aumento de dividendos ofrecen estabilidad financiera para proteger las carteras ante una eventual caída generalizada del mercado.",
+          "extracto": "Un grupo de cinco empresas conocidas como Reyes de los Dividendos demuestra una sólida capacidad histórica para superar las inevitables caídas del mercado bursátil. Estas compañías ofrecen estabilidad financiera a los inversores durante periodos económicos adversos.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -6019,7 +6021,7 @@
         },
         {
           "titular": "He Inherited Family Money, Wrote Science Fiction in Tahiti and Set One Goal in 1995: Live on His Dividends. They Paid About $14,200 That Year and $86,600 in 2017",
-          "extracto": "Una estrategia de inversión basada en dividendos ideada en 1995 demostró ser funcional, aunque hoy en día requiere una inversión inicial mucho mayor para cubrir los gastos de vida debido a cambios económicos.",
+          "extracto": "Una estrategia de inversión basada en dividendos desarrollada en los años noventa sigue siendo funcional, aunque la cantidad de capital necesaria hoy en día para sustituir un salario completo es considerablemente mayor. Además, el método presenta vulnerabilidades ocultas que pueden afectar su eficacia a largo plazo.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -6028,7 +6030,7 @@
         },
         {
           "titular": "Need $3,200 a Month When You Retire at 65? Here’s How Much You Need in Your Portfolio.",
-          "extracto": "Un análisis financiero evaluó si una cartera de trescientos mil dólares invertida en acciones con pago de dividendos puede sostener los gastos durante el retiro antes de la llegada de la Seguridad Social.",
+          "extracto": "Coordinar la edad de jubilación con el momento de solicitar los beneficios del Seguro Social altera significativamente la planificación financiera personal. Un análisis reciente utilizando seis acciones de alto dividendo sobre un capital inicial de 300,000 dólares evalúa si los pagos por sí solos pueden cubrir las necesidades presupuestarias.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -6037,7 +6039,7 @@
         },
         {
           "titular": "What Is Johnson & Johnson (JNJ) Signaling With Its New Blood Cancer Data?",
-          "extracto": "La farmacéutica Johnson & Johnson presentó avances clínicos en tratamientos hematológicos y autoinmunes, obteniendo importantes designaciones regulatorias internacionales para sus nuevos medicamentos.",
+          "extracto": "La farmacéutica Johnson & Johnson presentó avances clínicos en tratamientos oncológicos hematológicos y trastornos autoinmunes, abarcando múltiples fases de investigación. Varios de sus candidatos a medicamentos obtuvieron designaciones regulatorias prioritarias por parte de agencias internacionales de salud.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -6046,7 +6048,7 @@
         },
         {
           "titular": "If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide",
-          "extracto": "Grandes corporaciones del sector salud como Johnson & Johnson, Abbott y AbbVie ofrecen productos esenciales que pueden servir como protección en portafolios de inversión defensivos, a pesar de sus riesgos específicos.",
+          "extracto": "Grandes corporaciones del sector salud como Johnson & Johnson, Abbott y AbbVie ofrecen productos esenciales que las convierten en opciones atractivas para estrategias de inversión defensivas. Sin embargo, es necesario analizar los riesgos específicos asociados a cada una para determinar su idoneidad en una cartera.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -7002,6 +7004,10 @@
           },
           {
             "fecha": "2026-12-27T15:00:00",
+            "valor": 94.07
+          },
+          {
+            "fecha": "2026-12-27T19:00:00",
             "valor": 94.07
           }
         ],
@@ -12049,7 +12055,7 @@
       "noticias": [
         {
           "titular": "“He Told Us About Coca-Cola And Egged Us On To Buy The Stock.” Ty Cobb’s Baseball Salary Never Topped $40,000, But When He Died In 1961, His Estate Was Worth An Estimated $11.78 Million, All Because Of Two Stocks",
-          "extracto": "Ty Cobb once shared a financial tip with his teammates that they could not afford to act upon. His own quiet investments ultimately proved far more significant to his wealth than his famous trades.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -12058,7 +12064,7 @@
         },
         {
           "titular": "Coca-Cola's Dividend Yield Is Near Its Lowest Since 2008. Here's the Annual Return I Expect Over the Next Decade.",
-          "extracto": "Historical data shows that past investors who purchased equities with comparable dividend yields experienced significantly quicker payout growth. This highlights a historical slowdown in how fast dividend distributions expand relative to earlier periods.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -12067,7 +12073,7 @@
         },
         {
           "titular": "Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends",
-          "extracto": "A leading beverage manufacturer has seen its stock price climb substantially, making its consistent dividend payouts costlier to acquire for new shareholders. Consequently, the relative value of its dependable income stream has decreased.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -12076,7 +12082,7 @@
         },
         {
           "titular": "The Ultimate Set-It-and-Forget-It Dividend Stock for 2027",
-          "extracto": "Coca-Cola has successfully increased its shareholder payout for over six decades consecutively. Analysts examine the underlying financial indicators to determine whether this long-standing distribution record will remain secure through 2027.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -12085,7 +12091,7 @@
         },
         {
           "titular": "How Raised Earnings Outlook At Coca Cola Stock Has Changed Its Investment Story",
-          "extracto": "Coca-Cola increased its financial projections for 2026, anticipating strong earnings growth driven by steady consumer demand, effective pricing strategies, and new commercial partnerships. This upward revision highlights the company's strong cash generation capacity and potential shifts in its overall investment appeal.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -13137,6 +13143,10 @@
           },
           {
             "fecha": "2026-12-27T15:00:00",
+            "valor": 141.76
+          },
+          {
+            "fecha": "2026-12-27T19:00:00",
             "valor": 141.76
           }
         ],
@@ -18888,7 +18898,7 @@
       "noticias": [
         {
           "titular": "Worried About a Recession? 2 Dividend Stocks Investors Can Count on No Matter What 2027 Brings",
-          "extracto": "Las acciones de primera línea con dividendos son útiles para estabilar una cartera de inversión y reducir la volatilidad general. Estas opciones financieras ofrecen mayor previsibilidad a los inversores a largo plazo.",
+          "extracto": "Las acciones de empresas consolidadas que pagan dividendos sirven para estabilizar una cartera de inversión y reducir las fluctuaciones del mercado. Estas inversiones son valoradas por su capacidad de ofrecer rendimientos constantes a largo plazo.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18897,7 +18907,7 @@
         },
         {
           "titular": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
-          "extracto": "Los fondos cotizados del sector tecnológico registran caídas desde sus máximos previos y presentan un rendimiento inferior al del mercado actual. Esta tendencia refleja un momento de menor dinamismo para los activos de tecnología.",
+          "extracto": "Los fondos cotizados del sector tecnológico registran caídas desde sus máximos recientes y muestran un rendimiento inferior al promedio del mercado. Esta situación refleja un momento de menor dinamismo para las acciones tecnológicas.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18906,7 +18916,7 @@
         },
         {
           "titular": "Which Funds With Semiconductor Exposure Fit Big Techs AI Buildout?",
-          "extracto": "El incremento presupuestario de grandes empresas tecnológicas en infraestructura de inteligencia artificial reaviva el debate sobre cuál fondo de semiconductores ofrece la exposición adecuada. Analizar las diferencias entre estos instrumentos es clave ante la creciente demanda de componentes.",
+          "extracto": "El aumento masivo en los presupuestos de infraestructura de inteligencia artificial por parte de grandes tecnológicas reaviva el debate sobre cuál fondo de semiconductores ofrece la exposición adecuada. Inversionistas evalúan opciones como SMH y SOXX para capitalizar la creciente demanda de microchips.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18915,7 +18925,7 @@
         },
         {
           "titular": "Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund",
-          "extracto": "Amazon suministra capacidad informática para desarrolladores de inteligencia artificial, mientras que un fondo cotizado del sector incluye a los fabricantes de los microprocesadores necesarios. Esta relación conecta el almacenamiento de datos con la producción física de semiconductores.",
+          "extracto": "Amazon suministra capacidad de cálculo digital a creadores de inteligencia artificial, mientras que un fondo especializado en semiconductores invierte en los fabricantes de los circuitos integrados necesarios para estos centros de datos. Esta relación conecta el desarrollo de software avanzado con la manufactura de hardware esencial.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -18924,7 +18934,7 @@
         },
         {
           "titular": "S&P 500 Sectors Look Mixed Heading Into Year-End — Here’s What Will Change That in Early 2027",
-          "extracto": "Los once sectores económicos muestran resultados variados en lo que va del año, acompañados de diversos fondos clave para evaluar la salud de la bolsa estadounidense. El seguimiento de estos indicadores permite medir el pulso general del mercado.",
+          "extracto": "Los sectores económicos muestran resultados variados durante el año 2026, reflejando el comportamiento dispar de la economía. Analistas utilizan diferentes fondos cotizados para medir con precisión la salud general de las acciones en Estados Unidos.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -19534,6 +19544,10 @@
           },
           {
             "fecha": "2026-12-27T15:00:00",
+            "valor": 211.25
+          },
+          {
+            "fecha": "2026-12-27T19:00:00",
             "valor": 211.25
           }
         ],
@@ -25193,7 +25207,7 @@
       "noticias": [
         {
           "titular": "How Would You Fix Take-Two's Profit Margin?",
-          "extracto": "Take-Two Interactive genero importantes ingresos anuales, pero el rendimiento bursatil de sus acciones se quedo rezagado frente al indice general del mercado en los ultimos anos. Esta diferencia refleja un crecimiento desigual en el valor para los accionistas a pesar del tamano comercial de la empresa.",
+          "extracto": "A pesar de generar ingresos multimillonarios en los últimos doce meses, el rendimiento accionario de Take-Two Interactive se ha quedado rezagado frente al índice S&P 500 durante los últimos cinco años.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25202,7 +25216,7 @@
         },
         {
           "titular": "Wall Street Bulls Look Optimistic About Take-Two (TTWO): Should You Buy?",
-          "extracto": "Los analistas financieros mantienen calificaciones optimistas sobre Take-Two Interactive, aunque persisten dudas sobre la fiabilidad de estas recomendaciones para los inversores. Por ello, evaluar si conviene adquirir estos titulos requiere analizar con cautela las perspectivas del mercado.",
+          "extracto": "Los analistas de Wall Street mantienen recomendaciones favorables sobre las acciones de Take-Two, aunque persisten dudas sobre la verdadera efectividad de estas métricas para los inversores.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25211,7 +25225,7 @@
         },
         {
           "titular": "Take Two Interactive Software (TTWO) Issued Takedowns Over An Unofficial AI Built PC Build",
-          "extracto": "La empresa Take-Two emitio avisos de retirada contra un proyecto no oficial que adaptaba un juego en desarrollo para PC utilizando herramientas de inteligencia artificial. Con esta medida, el editor busca frenar la distribucion de material no autorizado que utilizaba codigo filtrado.",
+          "extracto": "La empresa Take-Two emitió avisos de retirada para bloquear la distribución de una versión no oficial para PC de su próximo videojuego, la cual fue desarrollada por aficionados utilizando herramientas de inteligencia artificial.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25220,7 +25234,7 @@
         },
         {
           "titular": "Take-Two Interactive (TTWO) Rises As Market Takes a Dip: Key Facts",
-          "extracto": "Las acciones de Take-Two Interactive registraron una ligera alza al cierre de la ultima sesion bursatil respecto al dia anterior. Este movimiento diario refleja las fluctuaciones habituales en la cotizacion de la compania dentro del mercado de valores.",
+          "extracto": "Las acciones de Take-Two Interactive registraron un ligero incremento al cierre de la última sesión bursátil en comparación con el día anterior.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25229,7 +25243,7 @@
         },
         {
           "titular": "MSGM vs. TTWO: Which Stock Is the Better Value Option?",
-          "extracto": "Diversos analisis financieros comparan el valor de mercado entre diferentes opciones de inversion para determinar cual representa una alternativa mas atractiva. Estas evaluaciones ayudan a los inversores a decidir donde colocar su capital segun las valoraciones de cada empresa.",
+          "extracto": "Diversos análisis financieros comparan el valor de mercado entre las acciones de MSGM y Take-Two para determinar cuál representa una mejor opción de inversión.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -26312,6 +26326,10 @@
           },
           {
             "fecha": "2026-12-27T15:00:00",
+            "valor": 680.68
+          },
+          {
+            "fecha": "2026-12-27T19:00:00",
             "valor": 680.68
           }
         ],
@@ -32489,7 +32507,7 @@
         },
         {
           "titular": "Nvidia Through VOO: About $108,000 Per $2 Million",
-          "extracto": "Los inversores que poseen fondos indexados generales junto con acciones individuales de Nvidia enfrentan una exposición acumulada significativa al riesgo de esa empresa. Las caídas históricas y recientes de Nvidia demuestran que una alta concentración en un solo valor puede magnificar las pérdidas en una cartera diversificada.",
+          "extracto": "La alta concentración de acciones de Nvidia en carteras de jubilados expone a los inversores a caídas significativas debido a la volatilidad histórica de la empresa tecnológica. Esta fuerte exposición combinada a través de fondos y tenencias directas reduce el margen de seguridad ante correcciones severas del mercado.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32498,7 +32516,7 @@
         },
         {
           "titular": "Is VOO Still the Best S&P 500 ETF to Own in 2027? Here's My Honest Assessment.",
-          "extracto": "Aunque el fondo cotizado VOO ha sido tradicionalmente la opción preferida para seguir el índice S&P 500, su idoneidad universal está siendo cuestionada por los expertos financieros. Las nuevas circunstancias del mercado obligan a los inversores a evaluar si este instrumento se adapta a sus objetivos individuales.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32507,7 +32525,7 @@
         },
         {
           "titular": "VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million",
-          "extracto": "Dos fondos cotizados que replican el mismo índice obtuvieron rendimientos casi idénticos, pero atrajeron comportamientos opuestos por parte de los inversores. Un análisis de los costos operativos y de transacción revela los factores que todavía inclinan la balanza hacia el fondo más antiguo.",
+          "extracto": "Dos fondos cotizados que replican el mismo índice obtuvieron rendimientos similares pero experimentaron un comportamiento financiero opuesto por parte de los inversores. Un análisis de las comisiones y los flujos semanales revela los motivos por los cuales el fondo tradicional sigue siendo una opción preferida.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32751,7 +32769,7 @@
               "valor": 466.63
             },
             {
-              "fecha": "2026-12-27T15:00:00",
+              "fecha": "2026-12-27T19:00:00",
               "valor": 466.63
             }
           ],
@@ -39016,7 +39034,7 @@
               "valor": 141.93
             },
             {
-              "fecha": "2026-12-27T15:00:00",
+              "fecha": "2026-12-27T19:00:00",
               "valor": 141.93
             }
           ],
@@ -44801,7 +44819,7 @@
               "valor": 209.3
             },
             {
-              "fecha": "2026-12-27T15:00:00",
+              "fecha": "2026-12-27T19:00:00",
               "valor": 209.3
             }
           ],
@@ -50806,7 +50824,7 @@
               "valor": 108.03
             },
             {
-              "fecha": "2026-12-27T15:00:00",
+              "fecha": "2026-12-27T19:00:00",
               "valor": 108.03
             }
           ],
@@ -56235,7 +56253,7 @@
               "valor": 83.95
             },
             {
-              "fecha": "2026-12-27T15:00:00",
+              "fecha": "2026-12-27T19:00:00",
               "valor": 83.95
             }
           ],
@@ -62024,7 +62042,7 @@
               "valor": 588.78
             },
             {
-              "fecha": "2026-12-27T15:00:00",
+              "fecha": "2026-12-27T19:00:00",
               "valor": 588.78
             }
           ],
@@ -67833,7 +67851,7 @@
               "valor": 438.28
             },
             {
-              "fecha": "2026-12-27T15:00:00",
+              "fecha": "2026-12-27T19:00:00",
               "valor": 438.28
             }
           ],
@@ -73622,7 +73640,7 @@
               "valor": 80.26
             },
             {
-              "fecha": "2026-12-27T15:00:00",
+              "fecha": "2026-12-27T19:00:00",
               "valor": 80.26
             }
           ],
@@ -79411,7 +79429,7 @@
               "valor": 292.91
             },
             {
-              "fecha": "2026-12-27T15:00:00",
+              "fecha": "2026-12-27T19:00:00",
               "valor": 292.91
             }
           ],
@@ -84904,7 +84922,7 @@
               "valor": 141.83
             },
             {
-              "fecha": "2026-12-27T15:00:00",
+              "fecha": "2026-12-27T19:00:00",
               "valor": 141.83
             }
           ],
@@ -90253,7 +90271,7 @@
               "valor": 481.1
             },
             {
-              "fecha": "2026-12-27T15:00:00",
+              "fecha": "2026-12-27T19:00:00",
               "valor": 481.1
             }
           ],
@@ -95746,7 +95764,7 @@
               "valor": 57.07
             },
             {
-              "fecha": "2026-12-27T15:00:00",
+              "fecha": "2026-12-27T19:00:00",
               "valor": 57.07
             }
           ],
@@ -101455,7 +101473,7 @@
               "valor": 156.67
             },
             {
-              "fecha": "2026-12-27T15:00:00",
+              "fecha": "2026-12-27T19:00:00",
               "valor": 156.67
             }
           ],
@@ -106804,7 +106822,7 @@
               "valor": 120.04
             },
             {
-              "fecha": "2026-12-27T15:00:00",
+              "fecha": "2026-12-27T19:00:00",
               "valor": 120.04
             }
           ],
@@ -112739,7 +112757,7 @@
             "valor": 287.03
           },
           {
-            "fecha": "2026-12-27T15:00:00",
+            "fecha": "2026-12-27T19:00:00",
             "valor": 287.03
           }
         ],
