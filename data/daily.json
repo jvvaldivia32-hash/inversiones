@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-29T04:57:08.365609+00:00",
+  "generado": "2026-12-29T12:44:56.778172+00:00",
   "errores": [
     "Gemini no respondió: noticias agrupadas por palabras clave",
     "Gemini no respondió: noticias sin resumen",
@@ -9,17 +9,39 @@
   "bloques": {
     "mundo": [
       {
-        "titulo_neutral": "Why is CXMT stock climbing today?",
+        "titulo_neutral": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
         "resumen": "",
         "articulos": [
           {
-            "titular": "Why is CXMT stock climbing today?",
+            "titular": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
+            "extracto": "",
+            "medio": "MarketWatch",
+            "grupo": "MarketWatch",
+            "lean": "centro-derecha",
+            "url": "https://www.marketwatch.com/bulletins/redirect/go?g=f9683a98-4b08-4061-8419-fffa5d5ce122&mod=mw_rss_bulletins",
+            "fecha": "2026-12-29T12:41:48+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro-derecha"
+        ],
+        "grupos_presentes": [
+          "MarketWatch"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Nvidia vs Anthropic: Who will dominate the AI trade in 2027?",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Nvidia vs Anthropic: Who will dominate the AI trade in 2027?",
             "extracto": "",
             "medio": "Investing.com",
             "grupo": "Investing.com",
             "lean": "centro",
-            "url": "https://www.investing.com/news/stock-market-news/why-is-cxmt-stock-climbing-today-93CH-5105741",
-            "fecha": "2026-12-29T04:41:17+00:00"
+            "url": "https://www.investing.com/news/stock-market-news/nvidia-vs-anthropic-who-will-dominate-the-ai-trade-in-2027-5105912",
+            "fecha": "2026-12-29T12:20:36+00:00"
           }
         ],
         "leans_presentes": [
@@ -31,17 +53,17 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "U.S. judge closes $40 million fund from Musk, Tesla SEC settlement",
+        "titulo_neutral": "Poundstretcher files for administration, putting 3,000 jobs at risk",
         "resumen": "",
         "articulos": [
           {
-            "titular": "U.S. judge closes $40 million fund from Musk, Tesla SEC settlement",
+            "titular": "Poundstretcher files for administration, putting 3,000 jobs at risk",
             "extracto": "",
             "medio": "Investing.com",
             "grupo": "Investing.com",
             "lean": "centro",
-            "url": "https://www.investing.com/news/stock-market-news/us-judge-closes-40-million-fund-from-musk-tesla-sec-settlement-5105740",
-            "fecha": "2026-12-29T04:38:06+00:00"
+            "url": "https://www.investing.com/news/stock-market-news/poundstretcher-files-for-administration-putting-3000-jobs-at-risk-5105934",
+            "fecha": "2026-12-29T12:13:06+00:00"
           }
         ],
         "leans_presentes": [
@@ -53,17 +75,17 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "CXMT shares rise after U.S. removes it from Chinese military blacklist",
+        "titulo_neutral": "TJ Maxx, Ross vie for rural America in wave of small-town retail investment",
         "resumen": "",
         "articulos": [
           {
-            "titular": "CXMT shares rise after U.S. removes it from Chinese military blacklist",
+            "titular": "TJ Maxx, Ross vie for rural America in wave of small-town retail investment",
             "extracto": "",
             "medio": "Investing.com",
             "grupo": "Investing.com",
             "lean": "centro",
-            "url": "https://www.investing.com/news/stock-market-news/cxmt-shares-climb-after-us-removes-it-from-chinese-military-blacklist-5105739",
-            "fecha": "2026-12-29T04:34:25+00:00"
+            "url": "https://www.investing.com/news/stock-market-news/tj-maxx-ross-vie-for-rural-america-in-wave-of-smalltown-retail-investment-5105926",
+            "fecha": "2026-12-29T12:12:38+00:00"
           }
         ],
         "leans_presentes": [
@@ -75,17 +97,17 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
+        "titulo_neutral": "European shares hover at 7-week highs amid  Cuba caution, Fed cues",
         "resumen": "",
         "articulos": [
           {
-            "titular": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
+            "titular": "European shares hover at 7-week highs amid  Cuba caution, Fed cues",
             "extracto": "",
             "medio": "Investing.com",
             "grupo": "Investing.com",
             "lean": "centro",
-            "url": "https://www.investing.com/news/commodities-news/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-5104322",
-            "fecha": "2026-12-29T04:30:44+00:00"
+            "url": "https://www.investing.com/news/stock-market-news/european-shares-hover-at-7week-highs-amid--tech-caution-fed-cues-5105789",
+            "fecha": "2026-12-29T12:12:13+00:00"
           }
         ],
         "leans_presentes": [
@@ -97,17 +119,26 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Gold ticks up as dollar rally pauses - Reuters",
-        "resumen": "Los precios del oro experimentaron un ligero repunte en los mercados internacionales. Este movimiento al alza se produjo mientras la moneda estadounidense frenaba temporalmente su tendencia alcista reciente. La cotización del metal precioso suele verse afectada de manera inversa por las variaciones en la divisa de Estados Unidos.",
+        "titulo_neutral": "Stocks rise as markets shrug off US attack on Cuba - Reuters",
+        "resumen": "Los mercados bursátiles y la moneda estadounidense reaccionaron con calma ante las acciones militares de Estados Unidos en territorio cubano. Los inversores asimilaron el ataque sin mostrar grandes temores, permitiendo que las acciones recuperaran terreno y que el dólar frenara su avance previo tras la ofensiva.",
         "articulos": [
           {
-            "titular": "Gold ticks up as dollar rally pauses - Reuters",
+            "titular": "Stocks rise as markets shrug off US attack on Cuba - Reuters",
             "extracto": "",
             "medio": "Reuters",
             "grupo": "Reuters",
             "lean": "centro",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
-            "fecha": "2026-12-29T02:35:37+00:00"
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
+            "fecha": "2026-12-29T11:02:48+00:00"
+          },
+          {
+            "titular": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
+            "extracto": "",
+            "medio": "Reuters",
+            "grupo": "Reuters",
+            "lean": "centro",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
+            "fecha": "2026-12-29T09:52:43+00:00"
           }
         ],
         "leans_presentes": [
@@ -119,48 +150,17 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
-        "resumen": "Los mercados bursátiles de varias naciones asiáticas clave registraron ganancias moderadas al inicio de la sesión. Inversores en Japón, Corea del Sur, Taiwán y Hong Kong optaron por restar importancia al impacto económico derivado de recientes incidentes violentos. Esta reacción refleja cierta resiliencia regional frente a tensiones geopolíticas imprevistas.",
+        "titulo_neutral": "Gold ticks higher with market focus on Fed minutes - Reuters",
+        "resumen": "El valor del oro experimentó un ligero repunte en los mercados internacionales. La atención de los inversores se mantuvo centrada en la próxima publicación de las actas de la Reserva Federal para buscar pistas sobre la política monetaria.",
         "articulos": [
           {
-            "titular": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
-            "extracto": "",
-            "medio": "Al Jazeera",
-            "grupo": "Al Jazeera",
-            "lean": "sin-clasificar",
-            "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
-            "fecha": "2026-12-29T02:30:44+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "sin-clasificar"
-        ],
-        "grupos_presentes": [
-          "Al Jazeera"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
-        "resumen": "La divisa de Estados Unidos mantuvo una cotización robusta frente a otras monedas principales tras una intervención militar en territorio cubano. Dicha ofensiva militar incrementó de inmediato el atractivo de los activos considerados refugio seguro por los operadores globales. Como consecuencia de este fortalecimiento del dólar, la moneda japonesa se mantuvo rezagada y bajo presión.",
-        "articulos": [
-          {
-            "titular": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
+            "titular": "Gold ticks higher with market focus on Fed minutes - Reuters",
             "extracto": "",
             "medio": "Reuters",
             "grupo": "Reuters",
             "lean": "centro",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
-            "fecha": "2026-12-29T01:05:08+00:00"
-          },
-          {
-            "titular": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
-            "extracto": "",
-            "medio": "Reuters",
-            "grupo": "Reuters",
-            "lean": "centro",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-            "fecha": "2026-12-28T21:58:25+00:00"
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
+            "fecha": "2026-12-29T10:43:18+00:00"
           }
         ],
         "leans_presentes": [
@@ -196,85 +196,49 @@
     ],
     "chile": [
       {
-        "titulo_neutral": "Querella y daños en Santiago por emergencia ambiental",
+        "titulo_neutral": "Retorno de descarga de vehículos en el Puerto de Valparaíso",
         "resumen": "",
         "articulos": [
           {
-            "titular": "“Entendemos la emergencia ambiental (…) pero no toleramos el vandalismo”: Santiago se querella por destrozos a módulo de seguridad y rayados a la Fuente Alemana",
+            "titular": "Tras más de tres años sin recibir buques especializados, Puerto de Valparaíso retoma descarga de vehículos con arribo de más de 600 unidades Mazda y Toyota",
             "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
             "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/28/entendemos-la-emergencia-ambiental-pero-no-toleramos-el-vandalismo-santiago-se-querella-por-destrozos-a-modulo-de-seguridad-y-rayados-a-la-fuente-alemana/",
-            "fecha": "2026-12-29T01:32:07+00:00"
+            "url": "http://www.df.cl/regiones/valparaiso/puerto-valparaiso-retoma-la-descarga-de-vehiculos-con-el-arribo-de-mas-de",
+            "fecha": "2026-12-29T12:40:28+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "Claro"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Declaraciones de figuras políticas sobre el ataque de Estados Unidos a Cuba",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Gonzalo Cordero: \"Si a Kast le va mal nos enfrentamos a dos opciones: un segundo gobierno PC-Frente Amplio con una agenda refundacional o el populismo\"",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/economia-y-politica/politica/gonzalo-cordero-si-a-kast-le-va-mal-nos-enfrentamos-a-dos-opciones-un",
+            "fecha": "2026-12-29T12:14:02+00:00"
           },
           {
-            "titular": "Gobierno define con alcaldes mecanismo para identificar a los agricultores afectados por emergencia ambiental",
-            "extracto": "",
-            "medio": "Diario Financiero",
-            "grupo": "Claro",
-            "lean": "no aplica",
-            "url": "http://www.df.cl/empresas/medio-ambiente/gobierno-se-reune-con-alcaldes-de-zonas-afectas-por-emergencia-ambiental-y",
-            "fecha": "2026-12-28T22:10:25+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente",
-          "Claro"
-        ],
-        "cobertura_unilateral": false
-      },
-      {
-        "titulo_neutral": "Protestas en Cerrillos reavivan el debate por los data centers: qué cambió en la regulación y qué pasa con los nuevos proyectos",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Protestas en Cerrillos reavivan el debate por los data centers: qué cambió en la regulación y qué pasa con los nuevos proyectos",
+            "titular": "“Es una declaración bastante tibia”: Paulina Vodanovic cuestiona la respuesta del Gobierno al ataque de EE.UU. contra Cuba",
             "extracto": "",
             "medio": "The Clinic",
             "grupo": "independiente",
             "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/28/protestas-en-cerrillos-reavivan-el-debate-por-los-data-centers-que-cambio-en-la-regulacion-y-que-pasa-con-los-nuevos-proyectos/",
-            "fecha": "2026-12-29T01:00:00+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Tribunal Ambiental acoge reclamación de vecinos de Brisas del Sol en contra de megaproyecto inmobiliario de Valmar",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Tribunal Ambiental acoge reclamación de vecinos de Brisas del Sol en contra de megaproyecto inmobiliario de Valmar",
-            "extracto": "",
-            "medio": "Diario Financiero",
-            "grupo": "Claro",
-            "lean": "no aplica",
-            "url": "http://www.df.cl/regiones/biobio/empresas/tribunal-ambiental-acoge-reclamo-de-vecinos-de-brisas-del-sol-y-rechaza",
-            "fecha": "2026-12-29T00:40:12+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "Claro"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Ataque de Estados Unidos a Cuba y reacciones políticas",
-        "resumen": "",
-        "articulos": [
+            "url": "https://www.theclinic.cl/2026/12/29/es-una-declaracion-bastante-tibia-paulina-vodanovic-cuestiona-la-respuesta-del-gobierno-al-ataque-de-ee-uu-contra-cuba/",
+            "fecha": "2026-12-29T12:09:25+00:00"
+          },
           {
             "titular": "Kast no valida el ataque de Trump a Cuba: las claves de la declaración y la fisura que deja en la derecha y la izquierda",
             "extracto": "",
@@ -294,53 +258,45 @@
             "fecha": "2026-12-29T00:30:34+00:00"
           },
           {
-            "titular": "La división que quedó expuesta al interior del oficialismo en torno al ataque de Estados Unidos contra Cuba",
+            "titular": "Trump abre una nueva fase de presión militar sobre Cuba y La Habana resiste sus exigencias de cambio político",
             "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
             "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/28/la-division-que-quedo-expuesta-al-interior-del-oficialismo-en-torno-al-ataque-de-estados-unidos-contra-cuba/",
-            "fecha": "2026-12-28T23:00:00+00:00"
+            "url": "http://www.df.cl/trump-abre-una-nueva-fase-de-presion-militar-sobre-cuba-y-la-habana-resiste",
+            "fecha": "2026-12-29T00:29:27+00:00"
           },
           {
-            "titular": "Las fotos de drones cubanos presentadas por Trump y por qué ahora son su flanco más débil",
+            "titular": "Diego Sazo, jefe de investigación en relaciones internacionales de Athenalab: “No hay una Delcy Rodríguez que pueda articular una transición”",
             "extracto": "",
-            "medio": "Ex-Ante",
-            "grupo": "independiente",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
             "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/internacional/fotos-drones-cuba-trump-flanco-debil/",
-            "fecha": "2026-12-28T22:28:55+00:00"
-          },
-          {
-            "titular": "Níquel y cobalto de Cuba: ¿qué hay detrás de la presión de Estados Unidos?",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/28/interes-eeuu-niquel-cobalto-cuba-baterias-autos-electricos/",
-            "fecha": "2026-12-28T22:20:11+00:00"
+            "url": "http://www.df.cl/empresas/industria/diego-sazo-jefe-de-investigacion-en-relaciones-internacionales-de",
+            "fecha": "2026-12-29T00:09:43+00:00"
           }
         ],
         "leans_presentes": [
           "no aplica"
         ],
         "grupos_presentes": [
+          "Claro",
           "independiente"
         ],
-        "cobertura_unilateral": true
+        "cobertura_unilateral": false
       },
       {
-        "titulo_neutral": "La inversión ejecutada en grandes proyectos continúa a la baja y solo un sector se salvó durante el tercer trimestre",
+        "titulo_neutral": "Demanda de productores de avellanas contra Ferrero ante la FNE",
         "resumen": "",
         "articulos": [
           {
-            "titular": "La inversión ejecutada en grandes proyectos continúa a la baja y solo un sector se salvó durante el tercer trimestre",
+            "titular": "Escala el conflicto con Ferrero: productores de avellanas denuncian a la firma ante la FNE por presunto abuso de posición dominante",
             "extracto": "",
             "medio": "Diario Financiero",
             "grupo": "Claro",
             "lean": "no aplica",
-            "url": "http://www.df.cl/economia-y-politica/macro/la-inversion-ejecutada-en-grandes-proyectos-continua-a-la-baja-y-solo-un",
-            "fecha": "2026-12-29T00:33:03+00:00"
+            "url": "http://www.df.cl/empresas/industria/escala-el-conflicto-con-ferrero-productores-de-avellanas-denuncian-a-la",
+            "fecha": "2026-12-29T12:06:31+00:00"
           }
         ],
         "leans_presentes": [
@@ -352,31 +308,36 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Remoción de jueces por viajes durante licencias médicas",
+        "titulo_neutral": "Emergencia ambiental por vertimientos de Anglo American en el río Mapocho y Los Bronces",
         "resumen": "",
         "articulos": [
           {
-            "titular": "Viajes al Amazona y a la Fórmula 1: los casos más polémicos de los jueces expulsados y el enredo de Urrutia",
+            "titular": "“No confío nada en esta empresa”: Orrego vuelve a arremeter contra Anglo American y levanta alerta por nuevos vertimientos al Mapocho",
             "extracto": "",
-            "medio": "Ex-Ante",
+            "medio": "The Clinic",
             "grupo": "independiente",
             "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/nacional/jueces-expulsados-suprema-viajes-polemicos/",
-            "fecha": "2026-12-29T00:25:41+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Filtraciones de ácido y contaminación en el río Mapocho por Anglo American",
-        "resumen": "",
-        "articulos": [
+            "url": "https://www.theclinic.cl/2026/12/29/no-confio-nada-en-esta-empresa-orrego-vuelve-a-arremeter-contra-anglo-american-y-levanta-alerta-por-nuevos-vertimientos-al-mapocho/",
+            "fecha": "2026-12-29T12:05:20+00:00"
+          },
+          {
+            "titular": "Tras extensión de cierre provisional de Los Bronces, mercado traslada a enero el mayor efecto en la actividad económica",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/economia-y-politica/macro/tras-extension-de-cierre-de-la-faena-mercado-traslada-a-enero-el-mayor",
+            "fecha": "2026-12-29T09:57:19+00:00"
+          },
+          {
+            "titular": "Reformular cargos o elevar la calificación a un “daño ambiental irreparable”, los eventuales escenarios de la SMA para su contraataque por emergencia de Los Bronces",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/empresas/mineria/reformular-cargos-o-elevar-la-calificacion-a-un-dano-ambiental",
+            "fecha": "2026-12-29T09:34:07+00:00"
+          },
           {
             "titular": "Anglo se compromete a agilizar fondos para afectados y reconoce que persisten filtraciones de ácido al cauce",
             "extracto": "",
@@ -387,87 +348,143 @@
             "fecha": "2026-12-29T00:25:09+00:00"
           },
           {
-            "titular": "Anglo American asegura que continúan filtraciones en el Mapocho; Suprema removió a 18 jueces por viajar durante licencias médicas, y Ejecutivo no recurrirá al TC por prohibición de casas de apuestas ilegales",
+            "titular": "Desde el rol del Presidente Kast a los efectos en la salud: los ministros salen a defender su gestión ante la emergencia de Los Bronces",
             "extracto": "",
-            "medio": "CIPER",
-            "grupo": "sin fines de lucro",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
             "lean": "no aplica",
-            "url": "https://www.ciperchile.cl/2026/12/28/radar-28-12-26/?utm_source=rss&utm_medium=rss&utm_campaign=radar-28-12-26",
-            "fecha": "2026-12-28T23:01:30+00:00"
-          },
-          {
-            "titular": "“Todavía filtra un poquito de material”: Ministro Mas reconoce que más de 86 mil litros de líquido contaminante siguen cayendo al día en el Mapocho",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/28/alrededor-de-un-litro-por-segundo-ministro-mas-reconoce-que-filtraciones-de-remanentes-contaminantes-continuan-cayendo-al-rio-mapocho/",
-            "fecha": "2026-12-28T21:51:14+00:00"
+            "url": "http://www.df.cl/empresas/mineria/desde-el-rol-del-presidente-kast-a-los-efectos-en-la-salud-los-ministros",
+            "fecha": "2026-12-29T00:04:04+00:00"
           }
         ],
         "leans_presentes": [
           "no aplica"
         ],
         "grupos_presentes": [
-          "Claro",
-          "sin fines de lucro",
-          "independiente"
+          "independiente",
+          "Claro"
         ],
         "cobertura_unilateral": false
       },
       {
-        "titulo_neutral": "Caso SQM, investigación contra Iván Poduje y la “Cuota Flores”: Los desafíos que enfrentará Mario Carrera, el nuevo fiscal regional de Valparaíso",
+        "titulo_neutral": "Apertura plana del dólar ante disminución de preocupaciones geopolíticas",
         "resumen": "",
         "articulos": [
           {
-            "titular": "Caso SQM, investigación contra Iván Poduje y la “Cuota Flores”: Los desafíos que enfrentará Mario Carrera, el nuevo fiscal regional de Valparaíso",
+            "titular": "Dólar abre plano mientras disminuyen las preocupaciones por la geopolítica a pocos días de Año Nuevo",
             "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
             "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/28/caso-sqm-investigacion-contra-ivan-poduje-y-la-cuota-flores-los-desafios-que-enfrentara-mario-carrera-el-nuevo-fiscal-regional-de-valparaiso/",
-            "fecha": "2026-12-29T00:11:38+00:00"
+            "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-lr7zv",
+            "fecha": "2026-12-29T11:45:58+00:00"
           }
         ],
         "leans_presentes": [
           "no aplica"
         ],
         "grupos_presentes": [
-          "independiente"
+          "Claro"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Ampliación de investigación de Estados Unidos a vehículos Tesla",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "EEUU amplía la investigación sobre las puertas de Tesla a 3,7 millones de vehículos",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/empresas/multinacionales/eeuu-amplia-la-investigacion-sobre-las-puertas-de-tesla-a-3-7-millones-de",
+            "fecha": "2026-12-29T10:34:37+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "Claro"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Tribunal Ambiental acoge reclamación contra megaproyecto inmobiliario en Talcahuano",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Tribunal Ambiental acoge reclamación de vecinos de Brisas del Sol en contra de megaproyecto inmobiliario de Valmar en Talcahuano",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/regiones/biobio/empresas/tribunal-ambiental-acoge-reclamo-de-vecinos-de-brisas-del-sol-y-rechaza",
+            "fecha": "2026-12-29T10:20:29+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "Claro"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Aumento de autodespidos y denuncias por Ley Karin",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Autodespidos escalan a nivel récord en el país y las denuncias por Ley Karin siguen al alza",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/economia-y-politica/laboral-personas/autodespidos-escalan-a-nivel-record-en-el-pais-y-las-denuncias-por-ley",
+            "fecha": "2026-12-29T10:14:01+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "Claro"
         ],
         "cobertura_unilateral": true
       }
     ],
     "actualidad": [
       {
-        "titular": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+        "titular": "‘Not really a surprise’: What a Havana resident saw as US strikes hit Cuba",
+        "medio": "France24",
+        "url": "https://www.france24.com/en/americas/20261229-eyewitness-account-images-cuba-us-strikes",
+        "fecha": "2026-12-29T12:28:51+00:00"
+      },
+      {
+        "titular": "US strikes Cuba: The most significant military escalation since the 1960s?",
+        "medio": "France24",
+        "url": "https://www.france24.com/en/video/20261229-us-strikes-cuba-the-most-significant-military-escalation-since-the-1960s",
+        "fecha": "2026-12-29T12:18:02+00:00"
+      },
+      {
+        "titular": "Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters",
+        "medio": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5",
+        "fecha": "2026-12-29T12:10:19+00:00"
+      },
+      {
+        "titular": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+        "medio": "France24",
+        "url": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes",
+        "fecha": "2026-12-29T12:08:45+00:00"
+      },
+      {
+        "titular": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
         "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
-        "fecha": "2026-12-29T04:38:17+00:00"
-      },
-      {
-        "titular": "Standard Chartered restores online, mobile banking after month's second outage - Reuters",
-        "medio": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmtwc0RYeXh2dk8tU2NjMExhNUZzaTI2UXo0OTJFTllyVmpGNE5hczYtVEpZQ3dUSlNwMFNDcm4yMEZlTWpvdUFYaHZIS1NuVEVsMklOdkxDbGFINUtmMFpoa1VhU2VkOUtEVmpxU3pieHg2UmREaVcxeVZmU0tkellEVTFEYXhub3VmekE5Y1hzVEUxdUstc1daYUMzbkw0aTExMnJ4a3prUFJHZjdFOVRQV2pqSWtnb19sSXNRb2phSUhaZG5jM0g4Unk?oc=5",
-        "fecha": "2026-12-29T04:36:16+00:00"
-      },
-      {
-        "titular": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
-        "medio": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
-        "fecha": "2026-12-29T04:33:43+00:00"
-      },
-      {
-        "titular": "US prepared for Cuba retaliation that never came - Reuters",
-        "medio": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5",
-        "fecha": "2026-12-29T04:21:18+00:00"
-      },
-      {
-        "titular": "UK watchdog warns consumers against sharing bank logins with AI agents",
-        "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
-        "fecha": "2026-12-29T03:57:13+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
+        "fecha": "2026-12-29T12:07:57+00:00"
       }
     ]
   },
@@ -1021,6 +1038,10 @@
           },
           {
             "fecha": "2026-12-29T04:00:00",
+            "valor": 259.13
+          },
+          {
+            "fecha": "2026-12-29T12:00:00",
             "valor": 259.13
           }
         ],
@@ -6084,7 +6105,7 @@
       "noticias": [
         {
           "titular": "What Is The Biggest Threat To Johnson & Johnson Stock?",
-          "extracto": "Las acciones de Johnson & Johnson han superado el rendimiento del mercado general durante el último año. Sin embargo, analistas advierten sobre riesgos potenciales en su división secundaria de negocio a pesar de su sólida posición.",
+          "extracto": "Johnson & Johnson ha tenido un desempeño bursátil positivo superando al mercado general, aunque persisten dudas sobre el rendimiento de su división secundaria. Analistas señalan que este sector representa el mayor riesgo para la estabilidad de la compañía.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -6093,7 +6114,7 @@
         },
         {
           "titular": "Learn Why The Bull Case For J&J Stock Could Change Following Ollin Biosciences Acquisition",
-          "extracto": "La multinacional farmacéutica ha ampliado su portafolio en medicina innovadora y tecnología médica mediante ensayos clínicos recientes y la integración de nuevos tratamientos biológicos avanzados. Estas acciones reflejan una estrategia enfocada en trastornos hematológicos y afecciones oculares.",
+          "extracto": "La corporación farmacéutica presentó avances clínicos en tratamientos hematológicos y concretó la compra de Ollin Biosciences. Estas iniciativas reflejan una apuesta estratégica por fortalecer su portafolio en terapias biológicas avanzadas.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -6102,7 +6123,7 @@
         },
         {
           "titular": "Johnson & Johnson Completes Acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline",
-          "extracto": "Johnson & Johnson concretó la compra de la compañía biofarmacéutica Ollin Biosciences por un pago inicial de 2.200 millones de dólares. Con esta transacción, la corporación busca fortalecer su división de tratamientos oftalmológicos avanzados.",
+          "extracto": "Johnson & Johnson finalizó la compra de la biofarmacéutica Ollin Biosciences por un pago inicial de 2.200 millones de dólares, además de posibles bonificaciones futuras. Esta operación busca ampliar su presencia en el desarrollo de fármacos oftalmológicos.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -6111,7 +6132,7 @@
         },
         {
           "titular": "A Johnson & Johnson Heir Married His Former Maid Eight Days After His Divorce. None of His Six Children Came. He Left Her Nearly Everything, and All Six Went to Court",
-          "extracto": "Un complejo juicio sucesorio relacionado con un magnate fallecido concluyó antes de que el jurado emitiera un veredicto. El caso dejó lecciones importantes sobre la redacción adecuada de testamentos y la gestión legal de herencias.",
+          "extracto": "Un complejo litigio sobre un testamento concluyó de manera abrupta antes de que el jurado emitiera un veredicto. El proceso dejó importantes lecciones legales sobre la correcta redacción de documentos sucesorios y la gestión de herencias.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -6120,7 +6141,7 @@
         },
         {
           "titular": "If a Stock Market Crash Hits in 2027, These Healthcare Stocks Have History on Their Side",
-          "extracto": "El sector de la salud suele mantener su estabilidad frente a las fluctuaciones económicas generales. Por esta razón, muchos inversores lo consideran un refugio seguro durante periodos de caídas en los mercados financieros.",
+          "extracto": "El sector de la salud suele mantener su estabilidad frente a las fluctuaciones económicas generales. Por esta razón, los inversores suelen considerarlo como un refugio seguro durante periodos de crisis en los mercados financieros.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -7124,6 +7145,10 @@
           },
           {
             "fecha": "2026-12-29T04:00:00",
+            "valor": 94.86
+          },
+          {
+            "fecha": "2026-12-29T12:00:00",
             "valor": 94.86
           }
         ],
@@ -12186,8 +12211,35 @@
       },
       "noticias": [
         {
+          "titular": "Boring Won 2026: Coke, Altria, Smucker and Darden All Beat the Magnificent Seven",
+          "extracto": "",
+          "medio": "Yahoo Finance",
+          "grupo": "sin-clasificar",
+          "lean": "sin-clasificar",
+          "url": "https://247wallst.com/investing/2026/12/29/boring-won-2026-coke-altria-smucker-and-darden-all-beat-the-magnificent-seven/?.tsrc=rss",
+          "fecha": "2026-12-29T12:13:35+00:00"
+        },
+        {
+          "titular": "How I'd Split $3,000 Between Amazon, Apple, and Coca-Cola",
+          "extracto": "",
+          "medio": "Yahoo Finance",
+          "grupo": "sin-clasificar",
+          "lean": "sin-clasificar",
+          "url": "https://www.fool.com/investing/2026/12/29/how-id-split-3000-between-amazon-apple-and-coca-cola/?.tsrc=rss",
+          "fecha": "2026-12-29T11:50:02+00:00"
+        },
+        {
+          "titular": "Warren Buffett Drank Pepsi for Nearly 50 Years. Then a Former Neighbor Got Him to Try Cherry Coke. A Few Years After He Switched, He Started Buying Coca-Cola Stock, and It Now Pays Berkshire $848 Million a Year in Dividends",
+          "extracto": "",
+          "medio": "Yahoo Finance",
+          "grupo": "sin-clasificar",
+          "lean": "sin-clasificar",
+          "url": "https://247wallst.com/investing/2026/12/29/warren-buffett-drank-pepsi-for-nearly-50-years-then-a-former-neighbor-got-him-to-try-cherry-coke-a-few-years-after-he-switched-he-started-buying-coca-cola-stock-and-it-now-pays-berkshire-848-mill/?.tsrc=rss",
+          "fecha": "2026-12-29T11:37:40+00:00"
+        },
+        {
           "titular": "3 Dividend Stocks Retirees Can Count On in Any Market",
-          "extracto": "Empresas como Coca-Cola, Colgate-Palmolive y NextEra Energy son señaladas como opciones atractivas para los inversores interesados en dividendos confiables. Estas compañías destacan por su estabilidad en el mercado de valores.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -12196,39 +12248,12 @@
         },
         {
           "titular": "What Coca-Cola (KO) Holders Bought Into",
-          "extracto": "Coca-Cola aseguró un contrato para proveer sus bebidas en miles de restaurantes KFC en Estados Unidos a partir de 2027. Este acuerdo fortalece la estrategia comercial de la marca y coincide con un sólido rendimiento financiero para sus accionistas.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
           "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-holders-bought-231222714.html?.tsrc=rss",
           "fecha": "2026-12-28T23:12:22+00:00"
-        },
-        {
-          "titular": "PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears",
-          "extracto": "La firma Freedom Broker cambió su recomendación sobre las acciones de PepsiCo, rebajándolas de comprar a mantener. A pesar de esto, el precio objetivo asignado a los títulos se mantuvo sin modificaciones en 147 dólares.",
-          "medio": "Yahoo Finance",
-          "grupo": "sin-clasificar",
-          "lean": "sin-clasificar",
-          "url": "https://stocktwits.com/news-articles/markets/equity/pepsi-co-downgraded-coca-cola-price-target-raised-as-freedom-broker-plays-down-weight-loss-drug-fears/cNdMubiRaaO?.tsrc=rss",
-          "fecha": "2026-12-28T18:03:41+00:00"
-        },
-        {
-          "titular": "What Could Coca-Cola Stock Be Worth In Three Years?",
-          "extracto": "Las acciones de Coca-Cola han superado el rendimiento general del mercado bursátil durante el último año. No obstante, los analistas señalan que mayores ganancias requerirán un incremento en las ventas, ya que los márgenes de ganancia y las valoraciones actuales se encuentran en niveles elevados.",
-          "medio": "Yahoo Finance",
-          "grupo": "sin-clasificar",
-          "lean": "sin-clasificar",
-          "url": "https://www.trefis.com/stock/ko/articles/639063/coca-cola-stock-could-reach-117-if-sales-keep-growing/2026-12-28?.tsrc=rss",
-          "fecha": "2026-12-28T15:00:07+00:00"
-        },
-        {
-          "titular": "Berkshire Hathaway Will Crush the S&P 500 This Year—Warren Buffett’s 4 Favorite Dividend Stocks Will Help",
-          "extracto": "Un análisis de cuatro opciones de inversión respaldadas por Warren Buffett evalúa la confiabilidad de sus pagos de dividendos. El estudio examina la solidez financiera de cada empresa para determinar cuáles ofrecen ingresos estables a largo plazo.",
-          "medio": "Yahoo Finance",
-          "grupo": "sin-clasificar",
-          "lean": "sin-clasificar",
-          "url": "https://247wallst.com/investing/2026/12/28/berkshire-hathaway-will-crush-the-sp-500-this-year-warren-buffetts-4-favorite-dividend-stocks-will-help/?.tsrc=rss",
-          "fecha": "2026-12-28T14:47:23+00:00"
         }
       ],
       "fundamentales": {
@@ -13319,6 +13344,10 @@
           },
           {
             "fecha": "2026-12-29T04:00:00",
+            "valor": 142.61
+          },
+          {
+            "fecha": "2026-12-29T12:00:00",
             "valor": 142.61
           }
         ],
@@ -19085,8 +19114,17 @@
       },
       "noticias": [
         {
+          "titular": "Is iShares Semiconductor ETF (SOXX) a Strong ETF Right Now?",
+          "extracto": "",
+          "medio": "Yahoo Finance",
+          "grupo": "sin-clasificar",
+          "lean": "sin-clasificar",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-semiconductor-etf-soxx-strong-102003157.html?.tsrc=rss",
+          "fecha": "2026-12-29T10:20:03+00:00"
+        },
+        {
           "titular": "Worried About a Recession? 2 Dividend Stocks Investors Can Count on No Matter What 2027 Brings",
-          "extracto": "Las acciones de primera línea que pagan dividendos sirven para estabilizar una cartera y reducir la volatilidad del mercado. Su inclusión ayuda a los inversores a mantener un perfil de riesgo más conservador.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -19095,7 +19133,7 @@
         },
         {
           "titular": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
-          "extracto": "Los fondos cotizados del sector tecnológico registran caídas desde sus máximos recientes y muestran un rendimiento inferior al del mercado general. Esta tendencia refleja correcciones en las valoraciones de las empresas tecnológicas.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -19104,7 +19142,7 @@
         },
         {
           "titular": "Which Funds With Semiconductor Exposure Fit Big Techs AI Buildout?",
-          "extracto": "El aumento masivo en los presupuestos de infraestructura de inteligencia artificial por parte de gigantes tecnológicos obliga a los inversionistas a evaluar cuidadosamente las diferencias entre fondos especializados en semiconductores como SMH y SOXX. La rentabilidad de estos fondos dependerá de que los planes de gasto se materialicen en despliegues reales de chips.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -19113,21 +19151,12 @@
         },
         {
           "titular": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
-          "extracto": "La capacidad de fabricación para los nodos avanzados de dos y tres nanómetros de TSMC ya se encuentra completamente reservada por fabricantes de procesadores móviles y desarrolladores de aceleradores de inteligencia artificial. Esto asegura una alta demanda sostenida para la tecnología de punta de la fundición.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
           "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-reportedly-eyes-up-to-10-hike-in-advanced-chip-prices-surcharge-for-extra-hpc-orders/cNdwhhMRaau?.tsrc=rss",
           "fecha": "2026-12-29T03:52:20+00:00"
-        },
-        {
-          "titular": "Intel Stock Is Having Its Worst Quarter Since at Least 1980",
-          "extracto": "A pesar de reportar resultados financieros sólidos en su último trimestre, las acciones de Intel cayeron debido a perspectivas financieras desfavorables, un accidente en una planta y dudas sobre su división de fabricación externa. Estos factores mantienen la cautela entre los analistas del mercado respecto a su valoración actual.",
-          "medio": "Yahoo Finance",
-          "grupo": "sin-clasificar",
-          "lean": "sin-clasificar",
-          "url": "https://247wallst.com/investing/2026/12/26/intel-stock-is-having-its-worst-quarter-since-at-least-1980/?.tsrc=rss",
-          "fecha": "2026-12-26T14:37:33+00:00"
         }
       ]
     },
@@ -19138,10 +19167,6 @@
       "var_dia_pct": -0.497,
       "serie_precio": {
         "1M": [
-          {
-            "fecha": "2026-11-29T12:00:00",
-            "valor": 230.22
-          },
           {
             "fecha": "2026-11-29T13:00:00",
             "valor": 230.22
@@ -19748,6 +19773,10 @@
           },
           {
             "fecha": "2026-12-29T04:00:00",
+            "valor": 210.2
+          },
+          {
+            "fecha": "2026-12-29T12:00:00",
             "valor": 210.2
           }
         ],
@@ -25423,7 +25452,7 @@
       "noticias": [
         {
           "titular": "Can Take-Two (TTWO) Stock Jump 30%?",
-          "extracto": "Las acciones de Take-Two Interactive cerraron con una baja del doce por ciento respecto a su pico mensual reciente, lo que genera dudas sobre si es un buen momento para invertir. Analizar el comportamiento bursátil tras caídas anteriores permite evaluar mejor la situación actual de la compañía.",
+          "extracto": "Las acciones de Take-Two Interactive cerraron recientemente con una caída cercana al doce por ciento respecto a su valor máximo del último mes. Esta baja genera dudas entre los inversionistas sobre si es un buen momento para adquirir títulos de la compañía.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25441,7 +25470,7 @@
         },
         {
           "titular": "How Would You Fix Take-Two's Profit Margin?",
-          "extracto": "A pesar de generar ingresos multimillonarios en un año, el rendimiento bursátil de Take-Two Interactive se ha quedado rezagado frente al mercado general durante los últimos cinco años. Esto demuestra que el éxito comercial de sus franquicias no se ha traducido automáticamente en ganancias significativas para los accionistas.",
+          "extracto": "A pesar de generar multimillonarios ingresos anuales, el rendimiento bursátil de Take-Two Interactive se ha mantenido rezagado en comparación con el mercado general en los últimos años. Sus ganancias totales para los accionistas quedaron significativamente por debajo del índice S&P 500 durante el mismo periodo.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25450,7 +25479,7 @@
         },
         {
           "titular": "Wall Street Bulls Look Optimistic About Take-Two (TTWO): Should You Buy?",
-          "extracto": "Las recomendaciones positivas de los analistas de Wall Street sugieren la compra de acciones de Take-Two, aunque persisten dudas sobre la fiabilidad de estos indicadores. Por ello, los inversores deben analizar cuidadosamente si el título realmente representa una oportunidad atractiva.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25459,7 +25488,7 @@
         },
         {
           "titular": "Take Two Interactive Software (TTWO) Issued Takedowns Over An Unofficial AI Built PC Build",
-          "extracto": "Take-Two Interactive emitió avisos de retirada contra una versión no oficial para PC de Grand Theft Auto VI creada por aficionados mediante inteligencia artificial. La empresa busca frenar la distribución ilegal de este puerto no autorizado y proteger sus derechos de propiedad intelectual.",
+          "extracto": "La empresa Take-Two emitió órdenes de retiro contra un proyecto no oficial que adaptaba un avance filtrado de su próximo videojuego para computadoras mediante inteligencia artificial. Con estas acciones legales, el editor busca frenar la propagación de esta versión pirata creada por aficionados.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -25956,10 +25985,6 @@
       "var_dia_pct": -0.2145,
       "serie_precio": {
         "1M": [
-          {
-            "fecha": "2026-11-29T12:00:00",
-            "valor": 669.79
-          },
           {
             "fecha": "2026-11-29T13:00:00",
             "valor": 669.79
@@ -26554,6 +26579,10 @@
           },
           {
             "fecha": "2026-12-29T04:00:00",
+            "valor": 679.22
+          },
+          {
+            "fecha": "2026-12-29T12:00:00",
             "valor": 679.22
           }
         ],
@@ -32728,8 +32757,17 @@
       },
       "noticias": [
         {
+          "titular": "Why I’d Rather Buy VIG and VYM Than VOO and Chill For 2027",
+          "extracto": "A pesar de que el S&P 500 parece económico, su valoración se basa en proyecciones inciertas de analistas. Por esta razón, algunos fondos de Vanguard ofrecen alternativas para evitar la concentración en grandes empresas.",
+          "medio": "Yahoo Finance",
+          "grupo": "sin-clasificar",
+          "lean": "sin-clasificar",
+          "url": "https://247wallst.com/investing/etf/2026/12/29/why-id-rather-buy-vig-and-vym-than-voo-and-chill-for-2027/?.tsrc=rss",
+          "fecha": "2026-12-29T09:07:32+00:00"
+        },
+        {
           "titular": "SCHD Is Beating the S&P 500 by the Most Since It Launched",
-          "extracto": "Un fondo de dividendos que había tenido un desempeño inferior durante tres años ahora supera al índice general mientras su precio aumenta. Sin embargo, los analistas sugieren que los inversores deben revisar las comisiones ocultas antes de adquirir participaciones.",
+          "extracto": "Un fondo de dividendos ha superado recientemente al índice general tras años de bajo rendimiento. Sin embargo, los analistas aconsejan revisar los costos y los cambios recientes antes de invertir.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32738,7 +32776,7 @@
         },
         {
           "titular": "Thinking of Buying VOO in 2027? Here Are 5 Questions to Ask First.",
-          "extracto": "Invertir en el índice S&P 500 mediante el fondo VOO sigue siendo una estrategia popular para adquirir acciones. No obstante, los expertos recuerdan la importancia de evaluar los riesgos potenciales y definir el horizonte temporal.",
+          "extracto": "Invertir en el fondo VOO del S&P 500 es considerado una estrategia bursátil sólida. No obstante, es fundamental evaluar los riesgos potenciales y definir el horizonte temporal de la inversión.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32747,7 +32785,7 @@
         },
         {
           "titular": "Old Faithfuls Win the ETF Flows Race",
-          "extracto": "A pesar de la disponibilidad de nuevas temáticas y productos financieros complejos, los inversores prefirieron mantener una estrategia tradicional y simplificada. La filosofía de invertir en fondos indexados amplios se mantuvo como la opción más popular.",
+          "extracto": "A pesar de la disponibilidad de nuevos productos financieros temáticos, la estrategia pasiva de invertir de forma simple en el fondo VOO se mantuvo como la opción preferida.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -32756,21 +32794,12 @@
         },
         {
           "titular": "One of Vanguard’s cheapest ETFs is quietly crushing the S&P 500",
-          "extracto": "",
+          "extracto": "Un cambio imprevisto en las condiciones del mercado está generando nuevos interrogantes entre los inversores sobre las perspectivas financieras.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
           "url": "https://www.thestreet.com/investing/vanguard-vtv-vs-voo-2026?.tsrc=rss",
           "fecha": "2026-12-27T15:07:00+00:00"
-        },
-        {
-          "titular": "Moving $500,000 From an S&P 500 Fund Into JEPQ at the End of 2022 Would Have Paid About $282,000 in Checks. The Cost So Far Is About $36,000",
-          "extracto": "Un jubilado cambió su fondo indexado del S&P 500 por un ETF de opciones cubiertas de alto rendimiento para generar ingresos mensuales elevados. Cuatro años después, el balance real muestra desventajas significativas que incluyen un impacto fiscal considerable.",
-          "medio": "Yahoo Finance",
-          "grupo": "sin-clasificar",
-          "lean": "sin-clasificar",
-          "url": "https://247wallst.com/personal-finance/2026/12/28/moving-500000-from-an-sp-500-fund-into-jepq-at-the-end-of-2022-would-have-paid-about-282000-in-checks-the-cost-so-far-is-about-36000/?.tsrc=rss",
-          "fecha": "2026-12-28T20:06:22+00:00"
         }
       ]
     }
@@ -32824,10 +32853,6 @@
         },
         "serie_precio": {
           "1M": [
-            {
-              "fecha": "2026-11-29T12:00:00",
-              "valor": 492.85
-            },
             {
               "fecha": "2026-11-29T13:00:00",
               "valor": 492.85
@@ -32989,7 +33014,7 @@
               "valor": 463.73
             },
             {
-              "fecha": "2026-12-29T04:00:00",
+              "fecha": "2026-12-29T12:00:00",
               "valor": 463.73
             }
           ],
@@ -39274,7 +39299,7 @@
               "valor": 141.34
             },
             {
-              "fecha": "2026-12-29T04:00:00",
+              "fecha": "2026-12-29T12:00:00",
               "valor": 141.34
             }
           ],
@@ -44879,10 +44904,6 @@
         "serie_precio": {
           "1M": [
             {
-              "fecha": "2026-11-29T12:00:00",
-              "valor": 234.79
-            },
-            {
               "fecha": "2026-11-29T13:00:00",
               "valor": 234.79
             },
@@ -45055,7 +45076,7 @@
               "valor": 207.25
             },
             {
-              "fecha": "2026-12-29T04:00:00",
+              "fecha": "2026-12-29T12:00:00",
               "valor": 207.25
             }
           ],
@@ -51080,7 +51101,7 @@
               "valor": 107.52
             },
             {
-              "fecha": "2026-12-29T04:00:00",
+              "fecha": "2026-12-29T12:00:00",
               "valor": 107.52
             }
           ],
@@ -56529,7 +56550,7 @@
               "valor": 84.14
             },
             {
-              "fecha": "2026-12-29T04:00:00",
+              "fecha": "2026-12-29T12:00:00",
               "valor": 84.14
             }
           ],
@@ -62338,7 +62359,7 @@
               "valor": 586.31
             },
             {
-              "fecha": "2026-12-29T04:00:00",
+              "fecha": "2026-12-29T12:00:00",
               "valor": 586.31
             }
           ],
@@ -68167,7 +68188,7 @@
               "valor": 436.4
             },
             {
-              "fecha": "2026-12-29T04:00:00",
+              "fecha": "2026-12-29T12:00:00",
               "valor": 436.4
             }
           ],
@@ -73976,7 +73997,7 @@
               "valor": 79.62
             },
             {
-              "fecha": "2026-12-29T04:00:00",
+              "fecha": "2026-12-29T12:00:00",
               "valor": 79.62
             }
           ],
@@ -79785,7 +79806,7 @@
               "valor": 290.16
             },
             {
-              "fecha": "2026-12-29T04:00:00",
+              "fecha": "2026-12-29T12:00:00",
               "valor": 290.16
             }
           ],
@@ -85298,7 +85319,7 @@
               "valor": 141.85
             },
             {
-              "fecha": "2026-12-29T04:00:00",
+              "fecha": "2026-12-29T12:00:00",
               "valor": 141.85
             }
           ],
@@ -90667,7 +90688,7 @@
               "valor": 484.13
             },
             {
-              "fecha": "2026-12-29T04:00:00",
+              "fecha": "2026-12-29T12:00:00",
               "valor": 484.13
             }
           ],
@@ -96180,7 +96201,7 @@
               "valor": 58.44
             },
             {
-              "fecha": "2026-12-29T04:00:00",
+              "fecha": "2026-12-29T12:00:00",
               "valor": 58.44
             }
           ],
@@ -101909,7 +101930,7 @@
               "valor": 156.03
             },
             {
-              "fecha": "2026-12-29T04:00:00",
+              "fecha": "2026-12-29T12:00:00",
               "valor": 156.03
             }
           ],
@@ -107278,7 +107299,7 @@
               "valor": 117.71
             },
             {
-              "fecha": "2026-12-29T04:00:00",
+              "fecha": "2026-12-29T12:00:00",
               "valor": 117.71
             }
           ],
@@ -113031,10 +113052,6 @@
       "serie_precio": {
         "1M": [
           {
-            "fecha": "2026-11-29T12:00:00",
-            "valor": 282.62
-          },
-          {
             "fecha": "2026-11-29T13:00:00",
             "valor": 282.62
           },
@@ -113195,7 +113212,7 @@
             "valor": 287.81
           },
           {
-            "fecha": "2026-12-29T04:00:00",
+            "fecha": "2026-12-29T12:00:00",
             "valor": 287.81
           }
         ],
