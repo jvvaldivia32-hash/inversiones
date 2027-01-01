@@ -1,13 +1,143 @@
 {
-  "generado": "2027-01-01T02:09:00.347422+00:00",
+  "generado": "2027-01-01T10:14:07.487610+00:00",
   "errores": [
     "Fintual: sin saldo nuevo (Fintual /goals respondió 401), falla desde 2026-12-04"
   ],
   "bloques": {
     "mundo": [
       {
-        "titulo_neutral": "Anuncio de aranceles a las importaciones de cobre en Estados Unidos por parte de Trump",
-        "resumen": "La Casa Blanca ha anunciado la implementación de un nuevo arancel que comenzará a aplicarse a partir del viernes próximo. Dicha tasa experimentará un incremento sustancial, duplicándose hasta alcanzar el treinta por ciento para enero de 2028.",
+        "titulo_neutral": "Estados Unidos aumenta los aranceles a los automóviles de Canada",
+        "resumen": "Estados Unidos ha decidido incrementar los aranceles a los vehículos procedentes de Canadá, lo que podría avivar tensiones comerciales bilaterales. Varios analistas advierten que esta medida afectará de forma significativa a la industria del motor en Norteamérica, una de las más grandes e influyentes a nivel global.",
+        "articulos": [
+          {
+            "titular": "US raises tariff on Canadian autos, intensifying trade war",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
+            "fecha": "2027-01-01T09:48:36+00:00"
+          },
+          {
+            "titular": "US raises tariff on Canadian autos, intensifying trade war - Reuters",
+            "extracto": "",
+            "medio": "Reuters",
+            "grupo": "Reuters",
+            "lean": "centro",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
+            "fecha": "2027-01-01T09:47:47+00:00"
+          },
+          {
+            "titular": "Trump raises US auto tariffs on Canada in trade war escalation",
+            "extracto": "",
+            "medio": "BBC",
+            "grupo": "BBC",
+            "lean": "centro",
+            "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+            "fecha": "2027-01-01T04:10:27+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com",
+          "Reuters",
+          "BBC"
+        ],
+        "cobertura_unilateral": false
+      },
+      {
+        "titulo_neutral": "Resultados financieros anuales de BYD en 2026",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "BYD sells 4.6 million vehicles in 2026 as growth stays flat",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669",
+            "fecha": "2027-01-01T09:48:20+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Inversion de TotalEnergies en Adani Green",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "TotalEnergies to invest $166 mln more in Adani Green JV",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/stock-market-news/totalenergies-to-invest-166-mln-more-in-adani-green-jv-93CH-5109644",
+            "fecha": "2027-01-01T09:03:53+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Comportamiento del precio de Bitcoin en relacion con las tasas de interes",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Bitcoin pinned below $50k as 2027 heralds more rate pain",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+            "fecha": "2027-01-01T08:52:26+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Solicitud de investigaciones federales por parte de Trump usando ley de la Guerra Fria",
+        "resumen": "El presidente Donald Trump ha propuesto la apertura de investigaciones federales apoyándose en una normativa heredada de la época de la Guerra Fría que prohibía organizaciones comunistas. Esta maniobra busca aplicar marcos legales históricos a los procedimientos gubernamentales actuales.",
+        "articulos": [
+          {
+            "titular": "Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters",
+            "extracto": "",
+            "medio": "Reuters",
+            "grupo": "Reuters",
+            "lean": "centro",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
+            "fecha": "2027-01-01T02:16:00+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Reuters"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Anuncio de aranceles a la importacion de cobre en Estados Unidos por Trump",
+        "resumen": "La administración estadounidense anunció que el nuevo arancel sobre vehículos comenzará a aplicarse al finalizar la semana y sufrirá un incremento notable para principios de 2028. Esta decisión forma parte de una política comercial más amplia que busca transformar el sector automotriz.",
         "articulos": [
           {
             "titular": "Trump announces 15 percent tariff on copper imports to US",
@@ -28,84 +158,9 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Operaciones financieras de ARK e inversiones en acciones",
-        "resumen": "",
+        "titulo_neutral": "Cierre a la baja de las bolsas de valores en Estados Unidos a finales de 2026",
+        "resumen": "Los mercados bursátiles en Estados Unidos cerraron el año 2026 con pérdidas acumuladas durante varias jornadas consecutivas. Este comportamiento negativo refleja la cautela de los inversores ante el panorama económico al cierre del periodo anual.",
         "articulos": [
-          {
-            "titular": "Cathie Wood’s ARK sells Amazon stock, buys Bullish and Coinbase",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/company-news/cathie-woods-ark-sells-amazon-stock-buys-bullish-and-coinbase-93CH-5109606",
-            "fecha": "2027-01-01T01:17:43+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Investing.com"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Ruptura de conversaciones sobre empresa conjunta de Seabridge Gold KSM",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Seabridge Gold KSM joint venture talks collapse, loan extended",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/company-news/seabridge-gold-ksm-joint-venture-talks-collapse-loan-extended-93CH-5109596",
-            "fecha": "2027-01-01T01:08:35+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Investing.com"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Crecimiento de las exportaciones de Corea del Sur",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "South Korea exports post best year in more than half a century on AI boom",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595",
-            "fecha": "2027-01-01T01:06:21+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Investing.com"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Caida de las bolsas en Estados Unidos al cierre de 2026",
-        "resumen": "Los mercados bursátiles estadounidenses cerraron el año 2026 con un desempeño negativo al registrar caídas consecutivas durante cuatro jornadas. Esta tendencia bajista coronó un periodo final de debilidad para los principales índices de Wall Street.",
-        "articulos": [
-          {
-            "titular": "US stocks stumble to end 2026, down for fourth straight day",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
-            "fecha": "2027-01-01T00:48:24+00:00"
-          },
           {
             "titular": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
             "extracto": "",
@@ -130,79 +185,13 @@
           "centro-derecha"
         ],
         "grupos_presentes": [
-          "Investing.com",
           "Reuters",
           "MarketWatch"
         ],
         "cobertura_unilateral": false
       },
       {
-        "titulo_neutral": "Declaraciones de Trump sobre investigaciones federales basadas en ley de la Guerra Fria",
-        "resumen": "El presidente estadounidense ha instado a iniciar investigaciones federales utilizando una normativa heredada de la época de la Guerra Fría. Dicha legislación histórica se empleaba originalmente para ilegalizar al Partido Comunista en el país.",
-        "articulos": [
-          {
-            "titular": "Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters",
-            "extracto": "",
-            "medio": "Reuters",
-            "grupo": "Reuters",
-            "lean": "centro",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
-            "fecha": "2027-01-01T00:47:09+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Reuters"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Aumento de aranceles de Estados Unidos a los automoviles de Canada",
-        "resumen": "El gobierno de Estados Unidos incrementó los aranceles a los vehículos procedentes de Canadá, avivando las tensiones comerciales bilaterales. Varios expertos advierten que estas medidas punitivas podrían desestabilizar significativamente la industria automotriz en Norteamérica.",
-        "articulos": [
-          {
-            "titular": "US raises tariff on Canadian autos, intensifying trade war - Reuters",
-            "extracto": "",
-            "medio": "Reuters",
-            "grupo": "Reuters",
-            "lean": "centro",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
-            "fecha": "2027-01-01T00:31:24+00:00"
-          },
-          {
-            "titular": "US raises tariffs on Canadian autos from 25 to 35 percent",
-            "extracto": "",
-            "medio": "Al Jazeera",
-            "grupo": "Al Jazeera",
-            "lean": "sin-clasificar",
-            "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-            "fecha": "2027-01-01T00:17:15+00:00"
-          },
-          {
-            "titular": "Trump raises US auto tariffs on Canada in trade war escalation",
-            "extracto": "",
-            "medio": "BBC",
-            "grupo": "BBC",
-            "lean": "centro",
-            "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-            "fecha": "2026-12-31T23:49:15+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro",
-          "sin-clasificar"
-        ],
-        "grupos_presentes": [
-          "Reuters",
-          "Al Jazeera",
-          "BBC"
-        ],
-        "cobertura_unilateral": false
-      },
-      {
-        "titulo_neutral": "Articulos sobre finanzas personales y riqueza",
+        "titulo_neutral": "Articulos mas leidos sobre finanzas personales en 2026",
         "resumen": "",
         "articulos": [
           {
@@ -226,17 +215,17 @@
     ],
     "chile": [
       {
-        "titulo_neutral": "Kast en mensaje de fin de año refuerza llamado al sector privado a contratar en 2027 para enfrentar desempleo",
-        "resumen": "El jefe de Estado defendió las normativas promulgadas durante el periodo legislativo en curso, calificándolas como la base de transformaciones profundas. Según indicó, el impacto positivo de dichas medidas comenzará a percibirse de manera tangible en el corto plazo para la ciudadanía.",
+        "titulo_neutral": "Marine Le Pen candidata presidencial de Agrupación Nacional",
+        "resumen": "Una posible victoria de la derecha radical en las elecciones presidenciales francesas implicaría la llegada de esta corriente al poder por primera vez desde mediados del siglo pasado. Dicho escenario político generaría fricciones importantes con las alianzas internacionales y regionales del país.",
         "articulos": [
           {
-            "titular": "Kast en mensaje de fin de año refuerza llamado al sector privado a contratar en 2027 para enfrentar desempleo",
+            "titular": "Marine Le Pen candidata presidencial de Agrupación Nacional",
             "extracto": "",
             "medio": "Diario Financiero",
             "grupo": "Claro",
             "lean": "no aplica",
-            "url": "http://www.df.cl/economia-y-politica/actualidad/kast-en-mensaje-de-fin-de-ano-refuerza-llamado-al-sector-privado-a",
-            "fecha": "2027-01-01T00:08:51+00:00"
+            "url": "http://www.df.cl/senal-df/politica/marine-le-pen-candidata-presidencial-de-agrupacion-nacional",
+            "fecha": "2027-01-01T08:51:35+00:00"
           }
         ],
         "leans_presentes": [
@@ -248,17 +237,39 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Medidas y sanciones del Gobierno y gremios contra Anglo American por emergencia ambiental en Los Bronces",
-        "resumen": "Una junta directiva extraordinaria adoptó determinaciones sobre las operaciones en Los Bronces tras inspecciones ministeriales. Las autoridades detectaron intervenciones ya finalizadas que generaron preocupación medioambiental por descargas en el estero San Francisco. Organismos especializados advirtieron que los efectos contaminantes en el río Mapocho podrían tardar años en manifestarse.",
+        "titulo_neutral": "Primer Click de la Semana | Robots, políticos y empleos",
+        "resumen": "El inicio del periodo anual arranca con la publicación de importantes indicadores financieros y la expectativa generalizada de anuncios tecnológicos centrados en la inteligencia artificial.",
         "articulos": [
           {
-            "titular": "Sonami suspende la participación de Anglo American en el gremio en medio de emergencia ambiental en Los Bronces",
+            "titular": "Primer Click de la Semana | Robots, políticos y empleos",
             "extracto": "",
             "medio": "Diario Financiero",
             "grupo": "Claro",
             "lean": "no aplica",
-            "url": "http://www.df.cl/empresas/mineria/sonami-suspende-la-participacion-de-anglo-american-en-el-gremio-en-medio-de",
-            "fecha": "2026-12-31T22:33:19+00:00"
+            "url": "http://www.df.cl/senal-df/primer-click-de-la-semana/robots-politicos-y-empleos",
+            "fecha": "2027-01-01T08:25:02+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "Claro"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Medidas y sanciones del Gobierno contra Anglo American por emergencia ambiental en Los Bronces",
+        "resumen": "Una empresa minera intenta asegurar su continuidad operativa en el territorio nacional mediante cambios legales y millonarias inversiones tras un incidente ambiental. Mientras las autoridades supervisan los trabajos de mitigación, existen preocupaciones oficiales sobre posibles efectos contaminantes a largo plazo en fuentes de agua.",
+        "articulos": [
+          {
+            "titular": "Anglo American se arma para enfrentar la crisis y salvar su operación y reputación en Chile",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/senal-df/el-deal/anglo-american-se-arma-para-enfrentar-la-crisis-y-salvar-su-operacion-y",
+            "fecha": "2027-01-01T08:08:42+00:00"
           },
           {
             "titular": "Gobierno eleva a 30 las medidas exigidas a Anglo American y advierte que el ritmo de vaciado del tranque Pérez Caldera es insuficiente",
@@ -267,7 +278,16 @@
             "grupo": "Claro",
             "lean": "no aplica",
             "url": "http://www.df.cl/empresas/actualidad/gobierno-eleva-a-30-las-medidas-exigidas-a-anglo-american-y-advierte-que-el",
-            "fecha": "2026-12-31T22:31:28+00:00"
+            "fecha": "2027-01-01T08:07:53+00:00"
+          },
+          {
+            "titular": "Sonami suspende la participación de Anglo American en el gremio en medio de emergencia ambiental en Los Bronces",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/empresas/mineria/sonami-suspende-la-participacion-de-anglo-american-en-el-gremio-en-medio-de",
+            "fecha": "2026-12-31T22:33:19+00:00"
           },
           {
             "titular": "Los Bronces: el reporte de Anglo American que muestra que tardaron casi 45 horas en informar del derrame",
@@ -289,8 +309,52 @@
         "cobertura_unilateral": false
       },
       {
+        "titulo_neutral": "Cuatro datos clave para invertir en la semana",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Cuatro datos clave para invertir en la semana",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/senal-df/cuatro-datos-clave-para-invertir-en-la-semana-22",
+            "fecha": "2027-01-01T07:48:48+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "Claro"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Kast en mensaje de fin de año refuerza llamado al sector privado a contratar en 2027 para enfrentar desempleo",
+        "resumen": "El jefe de Estado señaló que las normativas ratificadas recientemente representan la base estructural para las transformaciones que la ciudadanía comenzará a percibir en el corto plazo.",
+        "articulos": [
+          {
+            "titular": "Kast en mensaje de fin de año refuerza llamado al sector privado a contratar en 2027 para enfrentar desempleo",
+            "extracto": "",
+            "medio": "Diario Financiero",
+            "grupo": "Claro",
+            "lean": "no aplica",
+            "url": "http://www.df.cl/economia-y-politica/actualidad/kast-en-mensaje-de-fin-de-ano-refuerza-llamado-al-sector-privado-a",
+            "fecha": "2027-01-01T00:08:51+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "Claro"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
         "titulo_neutral": "Nueva renuncia en el Gobierno: Delegado provincial de Chacabuco, Cristóbal Saavedra, deja el cargo",
-        "resumen": "Las bajas en distintas carteras y delegaciones del Ejecutivo acumulan decenas de salidas durante el primer año de mandato presidencial. La dimisión más reciente corresponde a una autoridad provincial de la Región Metropolitana, sumando tensión a la gestión gubernamental.",
+        "resumen": "El primer año de gestión del actual gobierno chileno registra numerosas salidas de altas autoridades públicas, incluyendo ministerios y delegaciones. La serie de modificaciones en el gabinete continúa con la reciente dimisión de un delegado provincial.",
         "articulos": [
           {
             "titular": "Nueva renuncia en el Gobierno: Delegado provincial de Chacabuco, Cristóbal Saavedra, deja el cargo",
@@ -312,7 +376,7 @@
       },
       {
         "titulo_neutral": "Wall Street se tiñe de rojo por las tensiones con Irán y el desempeño final de 2026 no logra alcanzar los dos dígitos",
-        "resumen": "Los mercados financieros internacionales reaccionaron de forma negativa ante posibles tensiones bélicas en Oriente Medio. Se registró un incremento en las tasas de los bonos soberanos estadounidenses, un fortalecimiento global de la divisa norteamericana y un fuerte repunte en el valor de los hidrocarburos.",
+        "resumen": "Los mercados financieros reaccionaron con caídas de bonos, fortalecimiento de la divisa estadounidense y alza en los hidrocarburos ante los rumores sobre un posible conflicto a gran escala impulsado por la administración norteamericana contra Medio Oriente.",
         "articulos": [
           {
             "titular": "Wall Street se tiñe de rojo por las tensiones con Irán y el desempeño final de 2026 no logra alcanzar los dos dígitos",
@@ -334,7 +398,7 @@
       },
       {
         "titulo_neutral": "Carabineros abrirá 500 cupos nuevos para postulantes con títulos técnicos a partir de este 2027",
-        "resumen": "La institución policial implementará una modificación en sus procesos de postulación a partir del próximo periodo anual. La estrategia contempla la reserva de un porcentaje significativo de cupos para profesionales y técnicos, además de incrementar el acceso a la oficialidad.",
+        "resumen": "La institución policial chilena modificará sus requisitos de incorporación para permitir que una parte significativa de los nuevos cupos sea ocupada por personas poseedoras de títulos profesionales o técnicos. Esta medida busca ampliar las oportunidades de ingreso para la formación de suboficiales y oficiales.",
         "articulos": [
           {
             "titular": "Carabineros abrirá 500 cupos nuevos para postulantes con títulos técnicos a partir de este 2027",
@@ -353,104 +417,38 @@
           "independiente"
         ],
         "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Desde Bachelet y Boric hasta Vodanovic y Orrego: los liderazgos que busca potenciar la izquierda de cara a 2027",
-        "resumen": "Los partidos de centroizquierda comenzaron a articular su estrategia para los próximos comicios y la consolidación de nuevos rostros políticos. Mientras figuras históricas coordinan acciones conjuntas, el bloque busca relevar a líderes comunales y regionales con proyección nacional. Asimismo, se anticipan movimientos en la testera de las colectividades socialistas.",
-        "articulos": [
-          {
-            "titular": "Desde Bachelet y Boric hasta Vodanovic y Orrego: los liderazgos que busca potenciar la izquierda de cara a 2027",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/31/desde-bachelet-y-boric-hasta-vodanovic-y-orrego-los-liderazgos-que-busca-potenciar-la-izquierda-de-cara-a-2027/",
-            "fecha": "2026-12-31T20:30:00+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Teleférico Bicentenario y la eterna espera que podría concluir del Hospital Salvador: las obras más esperadas para 2027 y lo que quedó pendiente de 2026",
-        "resumen": "Diversas iniciativas urbanas y de infraestructura pública y privada postergadas durante años proyectan su inauguración para el próximo ciclo. Entre los proyectos más esperados se encuentran importantes recintos asistenciales, parques metropolitanos y obras viales de alta complejidad en la capital y regiones.",
-        "articulos": [
-          {
-            "titular": "Teleférico Bicentenario y la eterna espera que podría concluir del Hospital Salvador: las obras más esperadas para 2027 y lo que quedó pendiente de 2026",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/31/teleferico-bicentenario-y-la-eterna-espera-que-podria-concluir-del-hospital-salvador-las-obras-mas-esperadas-para-2027-y-lo-que-quedo-pendiente-de-2026/",
-            "fecha": "2026-12-31T20:25:57+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Martín de los Santos sale en silencio de Santiago I tras pagar caución de $20 millones: tribunal le concedió arresto domiciliario",
-        "resumen": "Un tribunal de justicia modificó las medidas cautelares aplicadas a un imputado tras una solicitud de su defensa legal. La resolución descartó riesgos de fuga o peligrosidad social, permitiéndole cumplir arresto domiciliario previo pago de una caución monetaria.",
-        "articulos": [
-          {
-            "titular": "Martín de los Santos sale en silencio de Santiago I tras pagar caución de $20 millones: tribunal le concedió arresto domiciliario",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2026/12/31/martin-de-los-santos-sale-en-silencio-de-santiago-i-tras-pagar-caucion-de-20-millones-tribunal-le-concedio-arresto-domiciliario/",
-            "fecha": "2026-12-31T20:24:09+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
       }
     ],
     "actualidad": [
       {
-        "titular": "At least 60 dead after avalanche buries Kashmir village",
+        "titular": "US working to get stranded Americans out of Cuba, Trump says",
+        "medio": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+        "fecha": "2027-01-01T10:08:20+00:00"
+      },
+      {
+        "titular": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
         "medio": "BBC",
         "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-        "fecha": "2027-01-01T01:43:18+00:00"
+        "fecha": "2027-01-01T10:06:43+00:00"
       },
       {
-        "titular": "Nigeria recalls UN ambassador over Cuba remarks",
+        "titular": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
         "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
-        "fecha": "2027-01-01T01:34:18+00:00"
+        "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
+        "fecha": "2027-01-01T09:41:06+00:00"
       },
       {
-        "titular": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-        "medio": "BBC",
-        "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-        "fecha": "2027-01-01T01:08:55+00:00"
+        "titular": "Russia kills six in violation of ceasefire, Ukraine says - Reuters",
+        "medio": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+        "fecha": "2027-01-01T09:38:02+00:00"
       },
       {
-        "titular": "European leaders address war, economic challenges in New Year messages",
-        "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-        "fecha": "2027-01-01T01:05:39+00:00"
-      },
-      {
-        "titular": "Betting on the Cuba strike: What we know",
-        "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-        "fecha": "2027-01-01T00:58:06+00:00"
+        "titular": "Crans Montana: Swiss bar fire remembered one year on",
+        "medio": "France24",
+        "url": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
+        "fecha": "2027-01-01T09:30:32+00:00"
       }
     ]
   },
@@ -1044,6 +1042,10 @@
           },
           {
             "fecha": "2027-01-01T02:00:00",
+            "valor": 257.09
+          },
+          {
+            "fecha": "2027-01-01T10:00:00",
             "valor": 257.09
           }
         ],
@@ -5323,7 +5325,7 @@
       "noticias": [
         {
           "titular": "Jim Cramer: J&J Has a “AAA Balance Sheet, Maybe the Only One.” That Makes a $5.5 Billion Talc Bill Affordable",
-          "extracto": "Johnson & Johnson acordó pagar al menos 5.500 millones de dólares para resolver decenas de miles de demandas por cáncer de ovario relacionadas con sus productos de talco. Los pagos iniciales están programados para comenzar a principios de 2027.",
+          "extracto": "Johnson & Johnson acordó desembolsar miles de millones para resolver decenas de miles de demandas relacionadas con sus productos de talco. Este acuerdo busca cerrar un prolongado litigio legal que ha afectado la reputación y las finanzas de la compañía.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5332,7 +5334,7 @@
         },
         {
           "titular": "J&J's costly baby powder battle reaches a major turning point",
-          "extracto": "La compañía multinacional de la salud indicó que la gran mayoría de los demandantes ha respaldado el acuerdo propuesto. Este pacto contempla un desembolso inicial de 3.000 millones de dólares al inicio del año 2027.",
+          "extracto": "La empresa farmacéutica informó que una abrumadora mayoría de los demandantes apoya el acuerdo propuesto. Los pagos iniciales correspondientes a esta resolución comenzarán a realizarse en los primeros meses del año 2027.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5341,7 +5343,7 @@
         },
         {
           "titular": "Enterprise Products or Johnson & Johnson: The One Dividend Stock I’d Hold for the Next 20 Years",
-          "extracto": "",
+          "extracto": "El análisis financiero destaca los rendimientos por dividendos de importantes corporaciones del mercado. Entre las empresas evaluadas figuran Enterprise Products Partners y el gigante de la salud Johnson & Johnson.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5350,7 +5352,7 @@
         },
         {
           "titular": "J&J Will Start Paying $3 Billion in Talc Claims in Early 2027",
-          "extracto": "Mientras la empresa da por concluidos los litigios por el talco, los abogados de los demandantes sostienen que el costo total podría ser mayor y sin un límite establecido. Los analistas advierten que la reciente subida bursátil podría reflejar un optimismo prematuro de los inversores.",
+          "extracto": "Mientras la empresa afirma haber resuelto sus obligaciones por el caso del talco, los abogados de los demandantes sostienen que el costo total podría ser considerablemente mayor. Analistas sugieren que los inversores podrían estar subestimando los riesgos futuros ante el reciente repunte bursátil.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5359,7 +5361,7 @@
         },
         {
           "titular": "Johnson & Johnson's $2.2 Billion Bet on Future Growth",
-          "extracto": "Para mitigar la expiración de patentes, Johnson & Johnson decidió comprar Ollin Biosciences por 2.200 millones de dólares y cerrar sus disputas legales por el talco. Estas decisiones estratégicas impactarán directamente en los resultados financieros, el desarrollo de nuevos fármacos y las perspectivas de dividendos.",
+          "extracto": "Johnson & Johnson está tomando medidas estratégicas para mitigar la expiración de patentes mediante la compra de una biofarmacéutica. Estas adquisiciones y los acuerdos legales recientes impactan directamente en las proyecciones de ganancias y el futuro financiero de la compañía.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -6403,6 +6405,10 @@
           },
           {
             "fecha": "2027-01-01T02:00:00",
+            "valor": 93.24
+          },
+          {
+            "fecha": "2027-01-01T10:00:00",
             "valor": 93.24
           }
         ],
@@ -10682,7 +10688,7 @@
       "noticias": [
         {
           "titular": "Better Dividend Stock: Clorox vs. Coca-Cola",
-          "extracto": "La empresa Clorox anunció que mantendrá su dividendo trimestral en 1,25 dólares. Esta decisión aporta estabilidad para los inversores en un contexto económico desafiante.",
+          "extracto": "La empresa Clorox anunció el mantenimiento de su dividendo trimestral en 1,25 dólares. Esta decisión aporta estabilidad financiera para los accionistas en el corto plazo.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -10691,7 +10697,7 @@
         },
         {
           "titular": "Stagflation Fears Are Creeping Back in 2027: 5 Unstoppable Dividend Kings Built for It",
-          "extracto": "",
+          "extracto": "Ante el aumento de la inflación y el mantenimiento del crecimiento económico, los inversores deben prepararse seleccionando empresas capaces de subir precios. Entre las opciones analizadas figuran pagadores históricos de dividendos, incluyendo una compañía siderúrgica.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -10709,7 +10715,7 @@
         },
         {
           "titular": "Here's How Many Shares of PepsiCo You'd Need for $10,000 in Yearly Dividends",
-          "extracto": "",
+          "extracto": "Dentro del sector de bebidas, existe una alternativa poco convencional que actualmente representa una opción más atractiva para quienes buscan dividendos. Esta alternativa supera a las opciones tradicionales del mercado.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -10718,7 +10724,7 @@
         },
         {
           "titular": "The S&P 500 and Dow Are Flirting With a Correction. 3 Blue Chip Stocks Built for Times Like These.",
-          "extracto": "",
+          "extracto": "El incremento en la volatilidad de los mercados financieros sugiere la conveniencia de invertir en sectores estables. Las acciones de productos de consumo básico se presentan como una opción defensiva adecuada.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -11846,6 +11852,10 @@
           },
           {
             "fecha": "2027-01-01T02:00:00",
+            "valor": 135.67
+          },
+          {
+            "fecha": "2027-01-01T10:00:00",
             "valor": 135.67
           }
         ],
@@ -16597,7 +16607,7 @@
       "noticias": [
         {
           "titular": "NVDA, INTC, MU Face Emboldened China In 2027 — Huawei Touts Record $150B Sales This Year, More Investment",
-          "extracto": "Las empresas chinas CXMT y YMTC estan incrementando notablemente su capacidad de fabricacion de chips de memoria. Esta expansion refleja el crecimiento del sector tecnologico en la region.",
+          "extracto": "Los fabricantes chinos de chips de memoria, CXMT y YMTC, están llevando a cabo una rápida expansión en el mercado. Este crecimiento busca aumentar su capacidad de producción y competitividad global.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -16615,7 +16625,7 @@
         },
         {
           "titular": "Worried About a Recession? 2 Dividend Stocks Investors Can Count on No Matter What 2027 Brings",
-          "extracto": "Las acciones de primera linea que pagan dividendos sirven para estabilizar una cartera de inversion y reducir la volatilidad del mercado. Son herramientas clave para inversores que buscan seguridad a largo plazo.",
+          "extracto": "Las acciones de primera línea que pagan dividendos sirven como un componente fundamental para estabilizar carteras de inversión a largo plazo. Ayudan a reducir la volatilidad general en periodos de incertidumbre económica.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -16624,7 +16634,7 @@
         },
         {
           "titular": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
-          "extracto": "Los fondos cotizados del sector tecnologico registran caidas respecto a sus maximos recientes y muestran un rendimiento inferior al del mercado general. Esta tendencia preocupa a los inversores enfocados en la tecnologia.",
+          "extracto": "Los fondos cotizados del sector tecnológico muestran un rendimiento inferior al del mercado general y se encuentran por debajo de sus máximos recientes. Esta tendencia refleja una fase de corrección en la industria.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -16633,7 +16643,7 @@
         },
         {
           "titular": "Which Funds With Semiconductor Exposure Fit Big Techs AI Buildout?",
-          "extracto": "El aumento masivo en los presupuestos de infraestructura de inteligencia artificial por parte de grandes empresas tecnologicas genera interrogantes sobre como elegir el fondo de semiconductores adecuado. La efectividad de estas inversiones dependera de que se traduzcan en despliegues reales de energia y chips.",
+          "extracto": "Grandes empresas tecnológicas han incrementado notablemente sus presupuestos de inversión en infraestructura de inteligencia artificial para los próximos años. Este aumento en el gasto impulsa la demanda de semiconductores, lo que obliga a los inversores a evaluar cuidadosamente las diferencias entre los distintos fondos ETF especializados en este sector.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -16649,10 +16659,6 @@
       "var_dia_pct": -0.4519,
       "serie_precio": {
         "1M": [
-          {
-            "fecha": "2026-12-02T04:00:00",
-            "valor": 240.78
-          },
           {
             "fecha": "2026-12-02T22:00:00",
             "valor": 240.29
@@ -17259,6 +17265,10 @@
           },
           {
             "fecha": "2027-01-01T02:00:00",
+            "valor": 204.85
+          },
+          {
+            "fecha": "2027-01-01T10:00:00",
             "valor": 204.85
           }
         ],
@@ -21946,7 +21956,7 @@
       "noticias": [
         {
           "titular": "What You Need To Know Ahead of Take-Two Interactive’s Earnings Release",
-          "extracto": "Analistas financieros prevén una caída de doble dígito en los beneficios trimestrales de Take-Two Interactive que la empresa reportará el próximo mes.",
+          "extracto": "Analistas financieros prevén que los próximos resultados trimestrales de Take-Two Interactive muestren una disminución significativa en las ganancias en comparación con el año anterior.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -21955,7 +21965,7 @@
         },
         {
           "titular": "Take Two Interactive Software (TTWO) After GTA VI Launch, Is The Valuation Already Priced In?",
-          "extracto": "A pesar de las impresionantes ventas récord en el estreno de Grand Theft Auto VI, las acciones de Take-Two han registrado pérdidas recientes en la bolsa.",
+          "extracto": "El exitoso estreno comercial de Grand Theft Auto VI no ha logrado evitar una caída reciente en el valor de las acciones de Take-Two Interactive, generando incertidumbre entre los inversores.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -21964,7 +21974,7 @@
         },
         {
           "titular": "GTA 6 Is “Bigger Than Any Movie in History.” Is Take-Two’s Guide Too Cautious?",
-          "extracto": "La empresa proyecta reservas netas de hasta 8 mil millones de dólares para el año fiscal 2027, respaldada por el impacto histórico del lanzamiento de su franquicia estrella.",
+          "extracto": "El impacto histórico del lanzamiento de Grand Theft Auto VI ha llevado a Take-Two Interactive a proyectar reservas netas de hasta 8 mil millones de dólares para el año fiscal 2027.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -21973,7 +21983,7 @@
         },
         {
           "titular": "Should Take-Two Stock Investors Worry About Its Latest Quarter?",
-          "extracto": "Los ingresos recurrentes por compras dentro de los videojuegos representaron la gran mayoría de las reservas de Take-Two, aunque este indicador clave experimentó una contracción inesperada.",
+          "extracto": "Los ingresos recurrentes por contenido dentro de los juegos representaron la gran mayoría de las reservas netas de Take-Two Interactive, aunque esta fuente de dinero disminuyó más de lo previsto.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -21982,7 +21992,7 @@
         },
         {
           "titular": "GTA VI Hype vs. Real Cash Flow: Own Take-Two Interactive or Hide in Visa’s Tollbooth?",
-          "extracto": "El debut comercial de Grand Theft Auto VI ha provocado que los mercados evalúen de forma dividida la salud financiera de la compañía en comparación con otros modelos de negocio.",
+          "extracto": "Tras el lanzamiento de su esperado videojuego, Take-Two Interactive reportó pérdidas financieras que contrastan con los récords de otras empresas del sector, marcando el inicio de un debate en el mercado.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -22479,10 +22489,6 @@
       "var_dia_pct": -0.872,
       "serie_precio": {
         "1M": [
-          {
-            "fecha": "2026-12-02T04:00:00",
-            "valor": 679.33
-          },
           {
             "fecha": "2026-12-02T22:00:00",
             "valor": 679.17
@@ -23081,6 +23087,10 @@
           },
           {
             "fecha": "2027-01-01T02:00:00",
+            "valor": 665.01
+          },
+          {
+            "fecha": "2027-01-01T10:00:00",
             "valor": 665.01
           }
         ],
@@ -28104,7 +28114,7 @@
       "noticias": [
         {
           "titular": "If I Only Had $100 per Month to Invest, Here's the ETF I'd Buy Without a Second Thought",
-          "extracto": "Un inversor analiza si los fondos indexados ofrecen una verdadera diversificación al replicar el S&P 500 con ponderaciones equitativas por acción. Esto ayuda a evaluar el riesgo real dentro de una cartera de bajo costo.",
+          "extracto": "Un analisis sobre la verdadera diversificacion de los fondos indexados revela como se distribuyen las inversiones dentro del indice S&P 500.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -28113,7 +28123,7 @@
         },
         {
           "titular": "Vanguard's S&P 500 Fund Has Doubled a $10,000 Investment in 4 Years. Here's What I Expect From the Next 4.",
-          "extracto": "Los mercados financieros podrían enfrentar rendimientos futuros más bajos para los inversores, a pesar de que las ganancias corporativas mantengan un ritmo de crecimiento saludable. Esta situación obliga a moderar las expectativas de rentabilidad a largo plazo.",
+          "extracto": "Expertos advierten que los inversores podrian enfrentar rendimientos futuros mas bajos a pesar del crecimiento constante en las ganancias corporativas.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -28122,7 +28132,7 @@
         },
         {
           "titular": "The S&P 500 Isn't as Passive as Most Investors Think. Here's What Happens Behind the Scenes.",
-          "extracto": "Aunque los fondos indexados se consideran inversiones pasivas, el S&P 500 no se compone exclusivamente mediante fórmulas automáticas. Este criterio discrecional influye directamente en la composición real de los activos que adquiere el inversor.",
+          "extracto": "Aunque los fondos que replican indices son pasivos, la composicion del S&P 500 no sigue un modelo puramente automatico, lo que afecta los activos reales.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -28131,7 +28141,7 @@
         },
         {
           "titular": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund",
-          "extracto": "Las estrategias de inversión para principiantes se mantienen constantes, pero los fondos asociados modifican discretamente sus principales apuestas. Es fundamental examinar estas tenencias ocultas para identificar riesgos potenciales en carteras supuestamente sencillas.",
+          "extracto": "Una conocida estrategia para inversores principiantes ha modificado recientemente sus principales posiciones, planteando interrogantes sobre su composicion y riesgos ocultos.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -28140,7 +28150,7 @@
         },
         {
           "titular": "In a record year for inflows, who were 2026's biggest ETF winners?",
-          "extracto": "Expertos financieros analizaron las entradas netas récord alcanzadas por los fondos cotizados en bolsa durante 2026 en un programa especializado. El debate incluyó una revisión de los productos más exitosos y de aquellos con peor desempeño en el año.",
+          "extracto": "Estrategas financieros analizaron en un reciente informe el volumen record de entradas netas en fondos cotizados durante 2026, identificando los principales ganadores y perdedores.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -28199,10 +28209,6 @@
         },
         "serie_precio": {
           "1M": [
-            {
-              "fecha": "2026-12-02T04:00:00",
-              "valor": 475.46
-            },
             {
               "fecha": "2026-12-02T22:00:00",
               "valor": 476.54
@@ -28332,7 +28338,7 @@
               "valor": 457.31
             },
             {
-              "fecha": "2027-01-01T02:00:00",
+              "fecha": "2027-01-01T10:00:00",
               "valor": 457.31
             }
           ],
@@ -33469,7 +33475,7 @@
               "valor": 139.26
             },
             {
-              "fecha": "2027-01-01T02:00:00",
+              "fecha": "2027-01-01T10:00:00",
               "valor": 139.26
             }
           ],
@@ -38110,10 +38116,6 @@
         "serie_precio": {
           "1M": [
             {
-              "fecha": "2026-12-02T04:00:00",
-              "valor": 223.14
-            },
-            {
               "fecha": "2026-12-02T22:00:00",
               "valor": 222.81
             },
@@ -38254,7 +38256,7 @@
               "valor": 202.2
             },
             {
-              "fecha": "2027-01-01T02:00:00",
+              "fecha": "2027-01-01T10:00:00",
               "valor": 202.2
             }
           ],
@@ -43215,7 +43217,7 @@
               "valor": 110.01
             },
             {
-              "fecha": "2027-01-01T02:00:00",
+              "fecha": "2027-01-01T10:00:00",
               "valor": 110.01
             }
           ],
@@ -47792,7 +47794,7 @@
               "valor": 82.25
             },
             {
-              "fecha": "2027-01-01T02:00:00",
+              "fecha": "2027-01-01T10:00:00",
               "valor": 82.25
             }
           ],
@@ -52609,7 +52611,7 @@
               "valor": 567.74
             },
             {
-              "fecha": "2027-01-01T02:00:00",
+              "fecha": "2027-01-01T10:00:00",
               "valor": 567.74
             }
           ],
@@ -57442,7 +57444,7 @@
               "valor": 430.44
             },
             {
-              "fecha": "2027-01-01T02:00:00",
+              "fecha": "2027-01-01T10:00:00",
               "valor": 430.44
             }
           ],
@@ -62259,7 +62261,7 @@
               "valor": 81.63
             },
             {
-              "fecha": "2027-01-01T02:00:00",
+              "fecha": "2027-01-01T10:00:00",
               "valor": 81.63
             }
           ],
@@ -67076,7 +67078,7 @@
               "valor": 281.25
             },
             {
-              "fecha": "2027-01-01T02:00:00",
+              "fecha": "2027-01-01T10:00:00",
               "valor": 281.25
             }
           ],
@@ -71685,7 +71687,7 @@
               "valor": 134.85
             },
             {
-              "fecha": "2027-01-01T02:00:00",
+              "fecha": "2027-01-01T10:00:00",
               "valor": 134.85
             }
           ],
@@ -76198,7 +76200,7 @@
               "valor": 466.37
             },
             {
-              "fecha": "2027-01-01T02:00:00",
+              "fecha": "2027-01-01T10:00:00",
               "valor": 466.37
             }
           ],
@@ -80807,7 +80809,7 @@
               "valor": 55.52
             },
             {
-              "fecha": "2027-01-01T02:00:00",
+              "fecha": "2027-01-01T10:00:00",
               "valor": 55.52
             }
           ],
@@ -85560,7 +85562,7 @@
               "valor": 152.53
             },
             {
-              "fecha": "2027-01-01T02:00:00",
+              "fecha": "2027-01-01T10:00:00",
               "valor": 152.53
             }
           ],
@@ -90073,7 +90075,7 @@
               "valor": 111.04
             },
             {
-              "fecha": "2027-01-01T02:00:00",
+              "fecha": "2027-01-01T10:00:00",
               "valor": 111.04
             }
           ],
@@ -94854,10 +94856,6 @@
       "serie_precio": {
         "1M": [
           {
-            "fecha": "2026-12-02T04:00:00",
-            "valor": 271.82
-          },
-          {
             "fecha": "2026-12-02T22:00:00",
             "valor": 278.6
           },
@@ -94990,7 +94988,7 @@
             "valor": 288.55
           },
           {
-            "fecha": "2027-01-01T02:00:00",
+            "fecha": "2027-01-01T10:00:00",
             "valor": 288.55
           }
         ],
