@@ -1,12 +1,57 @@
 {
-  "generado": "2027-01-02T01:15:58.881855+00:00",
+  "generado": "2027-01-02T07:09:40.021662+00:00",
   "errores": [
+    "Gemini no respondió: noticias sin resumen",
     "Fintual: sin saldo nuevo (Fintual /goals respondió 401), falla desde 2026-12-04"
   ],
   "bloques": {
     "mundo": [
       {
-        "titulo_neutral": "Aterrizaje de emergencia de un vuelo de JetBlue en Florida",
+        "titulo_neutral": "Caida del bitcoin por tensiones en Iran y tasas de la Reserva Federal",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+            "fecha": "2027-01-02T05:52:37+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Restricciones de Estados Unidos a chips de inteligencia artificial para China",
+        "resumen": "",
+        "articulos": [
+          {
+            "titular": "US restricts China’s access to AI chips following Nvidia scandal",
+            "extracto": "",
+            "medio": "Investing.com",
+            "grupo": "Investing.com",
+            "lean": "centro",
+            "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+            "fecha": "2027-01-02T05:36:23+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "centro"
+        ],
+        "grupos_presentes": [
+          "Investing.com"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Aterrizaje de emergencia de vuelo de JetBlue en Florida",
         "resumen": "",
         "articulos": [
           {
@@ -16,7 +61,7 @@
             "grupo": "Investing.com",
             "lean": "centro",
             "url": "https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725",
-            "fecha": "2027-01-01T23:54:05+00:00"
+            "fecha": "2027-01-02T05:24:17+00:00"
           }
         ],
         "leans_presentes": [
@@ -28,17 +73,17 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Comportamiento del bitcoin a inicios de 2027",
+        "titulo_neutral": "Ataques en Iran y su impacto en los precios del petroleo",
         "resumen": "",
         "articulos": [
           {
-            "titular": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
+            "titular": "Renewed attacks on Iran put fresh upward pressure on oil prices",
             "extracto": "",
             "medio": "Investing.com",
             "grupo": "Investing.com",
             "lean": "centro",
-            "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
-            "fecha": "2027-01-01T22:47:16+00:00"
+            "url": "https://www.investing.com/news/commodities-news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices-5109730",
+            "fecha": "2027-01-02T04:42:17+00:00"
           }
         ],
         "leans_presentes": [
@@ -50,62 +95,30 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Nuevas restricciones de Estados Unidos a las exportaciones de chips a China",
-        "resumen": "Las nuevas restricciones impuestas por Estados Unidos a la venta de semiconductores hacia territorio chino están a punto de convertirse en legislación oficial. Esta medida amenaza con avivar las fricciones comerciales internacionales entre ambas superpotencias tecnológicas.",
+        "titulo_neutral": "Economia de Corea del Norte y sus lazos con Rusia y China",
+        "resumen": "",
         "articulos": [
           {
-            "titular": "US chip curbs on China set to become law, risking renewed trade tensions - Reuters",
+            "titular": "North Korean economy supported by Russia and China ties, but gains are uneven - Reuters",
             "extracto": "",
             "medio": "Reuters",
             "grupo": "Reuters",
             "lean": "centro",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
-            "fecha": "2027-01-01T22:45:17+00:00"
-          },
-          {
-            "titular": "US chip curbs on China set to become law, risking renewed trade tensions",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
-            "fecha": "2027-01-01T22:36:19+00:00"
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRMTGp1empxeVZVYVJTZG9oNWdZbHdvdDh4YnZjdmJBRFpvRUhDOEFhUVNQeF9LQVZiYlZFODdJc3lUaXc5NTZja1ZlS29qMnpjUkh6LUF1LU82aWdpdDlndmRmRTYtT1AzUVFMdWVDWnpmdUtVOUVpRjF2blpMSFVZdTdnaEYzYjlhZ0ZTZmNSZm9yZGpPWmV3VktBdG0wTWI5Y0czMWwwTG0zWG8tR1JYMkdMUUFoSTJJ?oc=5",
+            "fecha": "2027-01-02T01:14:45+00:00"
           }
         ],
         "leans_presentes": [
           "centro"
         ],
         "grupos_presentes": [
-          "Reuters",
-          "Investing.com"
-        ],
-        "cobertura_unilateral": false
-      },
-      {
-        "titulo_neutral": "Selección de acciones industriales y de construcción de Citi",
-        "resumen": "",
-        "articulos": [
-          {
-            "titular": "Citi’s top U.S. multi-industry and engineering and construction stock picks",
-            "extracto": "",
-            "medio": "Investing.com",
-            "grupo": "Investing.com",
-            "lean": "centro",
-            "url": "https://www.investing.com/news/analyst-ratings/citis-top-us-multiindustry-and-engineering-and-construction-stock-picks-5109719",
-            "fecha": "2027-01-01T21:54:27+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "Investing.com"
+          "Reuters"
         ],
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Crecimiento de ventas de BYD en Brasil al cierre de 2026",
-        "resumen": "La compañía automotriz BYD concluyó el periodo de 2026 consolidándose como la cuarta marca con mayores ventas en el mercado brasileño. Este avance significativo se vio reflejado en un incremento cercano al doble de su cuota de participación en el país sudamericano.",
+        "titulo_neutral": "BYD en el mercado automotriz de Brasil",
+        "resumen": "",
         "articulos": [
           {
             "titular": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share - Reuters",
@@ -126,8 +139,8 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Aprobacion del plan de endeudamiento de Arabia Saudita para 2027",
-        "resumen": "El gobierno de Arabia Saudita dio luz verde a un programa de endeudamiento que asciende a sesenta y siete mil millones de dólares para el año 2027. Esta decisión responde a la creciente presión financiera que enfrenta el modelo económico nacional.",
+        "titulo_neutral": "Plan de endeudamiento de Arabia Saudita para 2027",
+        "resumen": "",
         "articulos": [
           {
             "titular": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure - Reuters",
@@ -148,8 +161,8 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Podcast de noticias de Reuters sobre tabaco, aranceles e inteligencia artificial",
-        "resumen": "Un reciente episodio de podcast analiza temas de actualidad global, incluyendo la normativa británica sobre productos de tabaco, los gravámenes comerciales aplicados por Canadá y los crecientes riesgos de ciberataques impulsados por inteligencia artificial.",
+        "titulo_neutral": "Podcast de Reuters sobre tabaco britanico, aranceles de Canada e inteligencia artificial",
+        "resumen": "",
         "articulos": [
           {
             "titular": "PODCAST: British tobacco ban, Canada tariffs and AI hacking - Reuters",
@@ -168,53 +181,71 @@
           "Reuters"
         ],
         "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Aumento de aranceles de Estados Unidos a los vehículos de Canada",
-        "resumen": "El inicio de año trae consigo un repunte en las hostilidades comerciales entre Estados Unidos y su vecino del norte. Tras los aranceles ordenados por la administración estadounidense contra vehículos canadienses, el primer ministro canadiense ha respondido con medidas similares, generando incertidumbre en una industria clave para la región.",
-        "articulos": [
-          {
-            "titular": "Trump escalates trade war with Canada over vehicle tariffs",
-            "extracto": "",
-            "medio": "France24",
-            "grupo": "France24",
-            "lean": "centro",
-            "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
-            "fecha": "2027-01-01T15:07:29+00:00"
-          },
-          {
-            "titular": "Trump raises US auto tariffs on Canada in trade war escalation",
-            "extracto": "",
-            "medio": "BBC",
-            "grupo": "BBC",
-            "lean": "centro",
-            "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-            "fecha": "2027-01-01T04:10:27+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "centro"
-        ],
-        "grupos_presentes": [
-          "France24",
-          "BBC"
-        ],
-        "cobertura_unilateral": false
       }
     ],
     "chile": [
       {
-        "titulo_neutral": "Ataques y tensiones entre Estados Unidos, Israel e Iran",
-        "resumen": "El mandatario estadounidense informó mediante redes sociales sobre una ofensiva militar a gran escala contra territorio iraní. La incursión combina bombardeos aéreos y uso de armamento avanzado en uno de los despliegues más notorios de los últimos tiempos.",
+        "titulo_neutral": "Ataques de Estados Unidos e Israel a Iran y contraofensiva de Teheran",
+        "resumen": "Estados Unidos e Israel llevaron a cabo una ofensiva militar masiva contra territorio iraní mediante el uso de misiles, aviones y drones. Esta acción ocurre tras varios meses de negociaciones e incluye ataques a objetivos estratégicos y figuras clave del gobierno de Teherán.",
         "articulos": [
           {
-            "titular": "EEUU e Israel lanzan nuevos ataques aéreos contra Irán tras meses de tregua",
+            "titular": "Se reanuda la guerra en Medio Oriente: qué se sabe de los ataques de EE.UU. e Israel a Irán (y la contraofensiva de Teherán)",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/internacional/que-se-sabe-ataques-eeuu-israel-iran/",
+            "fecha": "2027-01-02T02:50:46+00:00"
+          },
+          {
+            "titular": "Quién es el ayatolá Mojtaba Jamenei, blanco de la ofensiva militar de EE.UU. e Israel en Irán",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/internacional/quien-es-ayatola-mojtaba-jamenei/",
+            "fecha": "2027-01-02T02:45:31+00:00"
+          },
+          {
+            "titular": "EEUU e Israel reanudan los ataques contra Irán y reavivan el riesgo sobre la energía",
             "extracto": "",
             "medio": "Diario Financiero",
             "grupo": "Claro",
             "lean": "no aplica",
             "url": "http://www.df.cl/internacional/politica/eeuu-e-israel-lanzan-nuevos-ataques-aereos-contra-iran-tras-meses-de-tregua",
-            "fecha": "2027-01-02T00:02:47+00:00"
+            "fecha": "2027-01-02T01:15:32+00:00"
+          },
+          {
+            "titular": "[Videos] Estados Unidos e Israel contra Irán: vea los videos del nuevo conflicto en Medio Oriente",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/internacional/estados-unido-israel-ataca-iran-video/",
+            "fecha": "2027-01-02T00:10:56+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "independiente",
+          "Claro"
+        ],
+        "cobertura_unilateral": false
+      },
+      {
+        "titulo_neutral": "Medidas y politicas de Estados Unidos respecto a Cuba",
+        "resumen": "El mandatario estadounidense firmó un documento para evaluar la aplicación de una ley anticomunista histórica relacionada con Cuba. En paralelo, figuras políticas locales criticaron la postura del gobierno chileno frente a la situación política y la falta de libertad en la isla caribeña.",
+        "articulos": [
+          {
+            "titular": "Cuba entre la espada y la pared: ¿Puede el derecho internacional ser una excusa para abandonar a su pueblo?",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/opinion/cuba-entre-la-espada-y-la-pared-schaulsohn/",
+            "fecha": "2027-01-02T02:40:38+00:00"
           },
           {
             "titular": "Trump prepararía nuevos ataques contra Cuba e Irán",
@@ -224,28 +255,6 @@
             "lean": "no aplica",
             "url": "http://www.df.cl/internacional/trump-prepararia-nuevos-ataques-contra-cuba-e-iran",
             "fecha": "2027-01-01T22:34:06+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "Claro"
-        ],
-        "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Politica exterior de Estados Unidos hacia Cuba",
-        "resumen": "El gobierno norteamericano impulsó medidas legales para endurecer la presión sobre Cuba, apuntando a figuras políticas y buscando evaluar restricciones históricas contra el comunismo. Mientras crecen las críticas en el extranjero por la situación en la isla, figuras locales debaten sobre la postura pasiva de las autoridades nacionales frente al régimen.",
-        "articulos": [
-          {
-            "titular": "Cuba entre la espada y la pared: ¿Puede el derecho internacional ser una excusa para abandonar a su pueblo?",
-            "extracto": "",
-            "medio": "Ex-Ante",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/opinion/cuba-entre-la-espada-y-la-pared-schaulsohn/",
-            "fecha": "2027-01-01T23:30:38+00:00"
           },
           {
             "titular": "Qué implica que Trump busque revivir una ley anticomunista de 1954 para investigar a organizaciones vinculadas a Cuba",
@@ -255,15 +264,6 @@
             "lean": "no aplica",
             "url": "https://www.ex-ante.cl/internacional/trump-cuba-ley-anticomunista-1954/",
             "fecha": "2027-01-01T19:46:43+00:00"
-          },
-          {
-            "titular": "Trump dice que “todas las opciones están abiertas” en Cuba y Raúl Castro rompe su silencio",
-            "extracto": "",
-            "medio": "Ex-Ante",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/internacional/trump-todas-opciones-abiertas-cuba/",
-            "fecha": "2027-01-01T15:52:03+00:00"
           },
           {
             "titular": "Las críticas de Kaiser contra el gobierno: “La actitud pusilánime de la Moneda en materia de la libertad de Cuba es simplemente incomprensible”",
@@ -279,13 +279,14 @@
           "no aplica"
         ],
         "grupos_presentes": [
-          "independiente"
+          "independiente",
+          "Claro"
         ],
-        "cobertura_unilateral": true
+        "cobertura_unilateral": false
       },
       {
         "titulo_neutral": "Alejandro Fernández, economista de Gemines: “Creo que el ministro Quiroz está jugando los descuentos”",
-        "resumen": "Un análisis económico califica como complejo el manejo administrativo y financiero bajo la actual administración gubernamental. Expertos apuntan a paralelos con periodos anteriores de desorden en la gestión pública.",
+        "resumen": "Analistas económicos evaluaron el manejo administrativo actual bajo el mandato de Kast, comparándolo con periodos previos de desorden financiero. Los expertos advierten sobre los desafíos que enfrenta la economía nacional y la gestión gubernamental.",
         "articulos": [
           {
             "titular": "Alejandro Fernández, economista de Gemines: “Creo que el ministro Quiroz está jugando los descuentos”",
@@ -294,7 +295,29 @@
             "grupo": "independiente",
             "lean": "no aplica",
             "url": "https://www.ex-ante.cl/entrevista/quiroz-economia-gemines-gobierno/",
-            "fecha": "2027-01-01T23:25:52+00:00"
+            "fecha": "2027-01-02T02:37:52+00:00"
+          }
+        ],
+        "leans_presentes": [
+          "no aplica"
+        ],
+        "grupos_presentes": [
+          "independiente"
+        ],
+        "cobertura_unilateral": true
+      },
+      {
+        "titulo_neutral": "Filipinas listo, India en la recta final y Bangladesh en la mira: Por qué Pérez Mackenna apuesta por Asia",
+        "resumen": "El canciller chileno ha realizado múltiples visitas al continente asiático para fortalecer relaciones bilaterales. Estas gestiones incluyeron acompañar al jefe de estado en giras oficiales por naciones clave de la región durante el año pasado.",
+        "articulos": [
+          {
+            "titular": "Filipinas listo, India en la recta final y Bangladesh en la mira: Por qué Pérez Mackenna apuesta por Asia",
+            "extracto": "",
+            "medio": "Ex-Ante",
+            "grupo": "independiente",
+            "lean": "no aplica",
+            "url": "https://www.ex-ante.cl/internacional/por-que-perez-mackenna-apuesta-asia/",
+            "fecha": "2027-01-02T02:35:59+00:00"
           }
         ],
         "leans_presentes": [
@@ -307,7 +330,7 @@
       },
       {
         "titulo_neutral": "Quién es el ejecutivo que lidera la renovación de los supermercados Tottus en Chile por US$ 50 millones",
-        "resumen": "Una importante cadena de supermercados en Chile designó a un nuevo líder corporativo con la misión de impulsar la modernización de la empresa. El ejecutivo extranjero asumió el cargo para acelerar los cambios estratégicos del negocio minorista.",
+        "resumen": "La cadena de supermercados Tottus en territorio chileno designó un nuevo máximo ejecutivo de origen brasileño. Su principal objetivo es impulsar la transformación operativa y comercial de la compañía en el mercado local.",
         "articulos": [
           {
             "titular": "Quién es el ejecutivo que lidera la renovación de los supermercados Tottus en Chile por US$ 50 millones",
@@ -329,7 +352,7 @@
       },
       {
         "titulo_neutral": "Las alternativas que tiene Chile ante los nuevos aranceles de Trump al cobre",
-        "resumen": "Especialistas sugieren estrategias diplomáticas para enfrentar los nuevos tributos aplicados por Estados Unidos a las exportaciones cupríferas nacionales. Las opciones contemplan abrir un diálogo exclusivo o integrar el asunto en futuras negociaciones de un convenio comercial recíproco.",
+        "resumen": "Especialistas analizan posibles estrategias para enfrentar los aranceles impuestos por Estados Unidos al cobre refinado chileno. Las opciones contemplan abrir negociaciones específicas o incluir la controversia dentro de las tratativas para un tratado de comercio recíproco.",
         "articulos": [
           {
             "titular": "Las alternativas que tiene Chile ante los nuevos aranceles de Trump al cobre",
@@ -350,8 +373,8 @@
         "cobertura_unilateral": true
       },
       {
-        "titulo_neutral": "Conflicto legal y ambiental de Anglo American en Los Bronces",
-        "resumen": "Autoridades sanitarias y ministeriales informaron sobre la situación de emergencia en torno a las instalaciones de una gran minera tras registrarse incidentes ambientales. Aunque persisten fiscalizaciones y sumarios, los representantes estatales indican que los caudales y niveles de contención muestran signos de estabilización.",
+        "titulo_neutral": "Controversia y medidas sobre el proyecto Los Bronces y Anglo American",
+        "resumen": "Autoridades de minería y salud informaron sobre el estado de la emergencia ambiental vinculada a las faenas de Los Bronces. Mientras las piscinas de contención mantienen capacidad disponible, se registran varios sumarios sanitarios contra la empresa responsable.",
         "articulos": [
           {
             "titular": "Los Bronces: Quiénes están detrás de Modatima y su despliegue en la ofensiva contra Anglo American",
@@ -370,15 +393,6 @@
             "lean": "no aplica",
             "url": "http://www.df.cl/empresas/mineria/los-bronces-gobierno-reporta-18-medidas-de-mitigacion-terminadas-y",
             "fecha": "2027-01-01T16:12:07+00:00"
-          },
-          {
-            "titular": "“Se estima la normalización en las próximas horas”: el otro reporte que complica a Anglo American",
-            "extracto": "",
-            "medio": "Ex-Ante",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.ex-ante.cl/nacional/anglo-american-otro-reporte-que-complica/",
-            "fecha": "2027-01-01T14:54:59+00:00"
           }
         ],
         "leans_presentes": [
@@ -392,7 +406,7 @@
       },
       {
         "titulo_neutral": "A los 40 años: Vozinha, el arquero de Colo-Colo, fue elegido Futbolista del Año 2026 por The Guardian",
-        "resumen": "Un experimentado guardameta de un club de fútbol capitalino fue galardonado internacionalmente tras destacar por su trayectoria deportiva a avanzada edad. El deportista combina su presente competitivo con reflexiones sobre su carrera y su rechazo a ciertos patrocinios comerciales.",
+        "resumen": "El arquero del club Colo-Colo fue distinguido internacionalmente como el mejor jugador del año anterior por un conocido medio británico. El deportista reflexionó sobre su trayectoria profesional, sus valores personales y sus planes futuros en el fútbol.",
         "articulos": [
           {
             "titular": "A los 40 años: Vozinha, el arquero de Colo-Colo, fue elegido Futbolista del Año 2026 por The Guardian",
@@ -411,60 +425,38 @@
           "independiente"
         ],
         "cobertura_unilateral": true
-      },
-      {
-        "titulo_neutral": "Demandan a SKIMS por quemaduras químicas atribuidas a un sostén push-up: la marca de Kim Kardashian niega los cargos",
-        "resumen": "Una conocida marca de indumentaria femenina enfrenta una demanda judicial tras acusaciones de que un producto interior causó lesiones cutáneas a una clienta. La compañía ha rechazado los cargos y se prepara para defender su imagen en los tribunales.",
-        "articulos": [
-          {
-            "titular": "Demandan a SKIMS por quemaduras químicas atribuidas a un sostén push-up: la marca de Kim Kardashian niega los cargos",
-            "extracto": "",
-            "medio": "The Clinic",
-            "grupo": "independiente",
-            "lean": "no aplica",
-            "url": "https://www.theclinic.cl/2027/01/01/demandan-a-skims-por-quemaduras-quimicas-atribuidas-a-un-sosten-push-up-la-marca-de-kim-kardashian-niega-los-cargos/",
-            "fecha": "2027-01-01T19:38:00+00:00"
-          }
-        ],
-        "leans_presentes": [
-          "no aplica"
-        ],
-        "grupos_presentes": [
-          "independiente"
-        ],
-        "cobertura_unilateral": true
       }
     ],
     "actualidad": [
       {
-        "titular": "Uganda’s Mount Elgon families fight to keep their land",
-        "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
-        "fecha": "2027-01-02T00:55:24+00:00"
-      },
-      {
-        "titular": "Explosions reported in Tel Aviv and Jerusalem",
-        "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
-        "fecha": "2027-01-02T00:24:43+00:00"
-      },
-      {
-        "titular": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
-        "medio": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
-        "fecha": "2027-01-02T00:00:00+00:00"
-      },
-      {
-        "titular": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
-        "medio": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-        "fecha": "2027-01-01T23:51:43+00:00"
-      },
-      {
-        "titular": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+        "titular": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
         "medio": "BBC",
-        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-        "fecha": "2027-01-01T23:42:46+00:00"
+        "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+        "fecha": "2027-01-02T06:53:12+00:00"
+      },
+      {
+        "titular": "What we know about US and Israel's latest strikes on Iran",
+        "medio": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+        "fecha": "2027-01-02T06:21:36+00:00"
+      },
+      {
+        "titular": "UN watchdog IAEA seeks nuclear safety information from Iran - Reuters",
+        "medio": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u?oc=5",
+        "fecha": "2027-01-02T06:17:46+00:00"
+      },
+      {
+        "titular": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond - Reuters",
+        "medio": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5",
+        "fecha": "2027-01-02T06:16:43+00:00"
+      },
+      {
+        "titular": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+        "medio": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+        "fecha": "2027-01-02T06:01:22+00:00"
       }
     ]
   },
@@ -1082,6 +1074,10 @@
           },
           {
             "fecha": "2027-01-02T01:00:00",
+            "valor": 257.09
+          },
+          {
+            "fecha": "2027-01-02T07:00:00",
             "valor": 257.09
           }
         ],
@@ -5365,7 +5361,7 @@
       "noticias": [
         {
           "titular": "Jim Cramer: J&J Has a “AAA Balance Sheet, Maybe the Only One.” That Makes a $5.5 Billion Talc Bill Affordable",
-          "extracto": "Johnson & Johnson acordó pagar al menos 5.500 millones de dólares para resolver decenas de miles de demandas relacionadas con sus productos de talco. El primer desembolso de este acuerdo está programado para principios del año 2027.",
+          "extracto": "Johnson & Johnson acordó pagar un mínimo de 5.500 millones de dólares para resolver decenas de miles de demandas por cáncer de ovario relacionadas con sus productos de talco. El primer desembolso de esta compensación está programado para comienzos del año 2027.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5374,7 +5370,7 @@
         },
         {
           "titular": "J&J's costly baby powder battle reaches a major turning point",
-          "extracto": "La gran mayoría de los demandantes ha expresado su apoyo a la propuesta de acuerdo presentada por la compañía farmacéutica. Este proceso comenzará con una transferencia inicial de tres mil millones de dólares.",
+          "extracto": "La multinacional farmacéutica informó que la gran mayoría de los demandantes han respaldado el acuerdo financiero. Las partes prevén que el primer pago de 3.000 millones de dólares se realice a principios de 2027.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5392,7 +5388,7 @@
         },
         {
           "titular": "J&J Will Start Paying $3 Billion in Talc Claims in Early 2027",
-          "extracto": "Mientras la corporación afirma haber cerrado el conflicto por el talco, los abogados de los demandantes sostienen que el coste final podría ser superior y sin un límite establecido. Esta situación genera dudas sobre si el reciente repunte bursátil de la empresa refleja de forma prematura el optimismo de los inversores.",
+          "extracto": "Mientras la empresa asegura haber zanjado sus disputas por el talco, los abogados de los demandantes advierten que el costo final podría ser superior y sin límites establecidos. Esta situación genera dudas entre los inversionistas sobre si el reciente repunte bursátil anticipa demasiado el alivio legal.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -5401,7 +5397,7 @@
         },
         {
           "titular": "Johnson & Johnson's $2.2 Billion Bet on Future Growth",
-          "extracto": "Para hacer frente a la expiración de sus patentes, Johnson & Johnson decidió comprar Ollin Biosciences por 2.200 millones de dólares y cerrar su largo litigio sobre el talco. Ambas operaciones son estratégicas para proteger sus ganancias futuras, fortalecer su cartera de productos y asegurar su política de dividendos.",
+          "extracto": "Para contrarrestar la expiración de sus patentes, Johnson & Johnson decidió comprar Ollin Biosciences por 2.200 millones de dólares y cerrar su millonario litigio sobre el talco. Estas decisiones estratégicas impactan directamente en sus proyecciones de ganancias, desarrollo de fármacos y entrega de dividendos.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -6469,6 +6465,10 @@
           },
           {
             "fecha": "2027-01-02T01:00:00",
+            "valor": 93.24
+          },
+          {
+            "fecha": "2027-01-02T07:00:00",
             "valor": 93.24
           }
         ],
@@ -10752,7 +10752,7 @@
       "noticias": [
         {
           "titular": "If I Were Entering 2027 in My 60s, I’d Anchor It With These 3 Rock-Solid Dividend Stocks.",
-          "extracto": "Empresas como Coca-Cola, PMI y Chevron son destacadas como opciones estables para mantener en carteras de inversión a largo plazo durante la jubilación.",
+          "extracto": "Empresas como Coca-Cola, PMI y Chevron son recomendadas como opciones estables de inversión para la jubilación. Estas acciones destacan por ofrecer seguridad a largo plazo para los inversores.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -10761,7 +10761,7 @@
         },
         {
           "titular": "Sugar Water Beat AI Again as Coca-Cola Is Now Worth More Than Oracle",
-          "extracto": "A pesar de tener mayores ingresos y una enorme cartera de pedidos, Oracle pierde el favor de los inversores frente a compañías de bebidas más estables debido a factores específicos en sus estados financieros.",
+          "extracto": "A pesar de tener mayores ingresos y contratos acumulados que una refresquera, Oracle compite en el mercado bajo la atenta mirada de los inversores. Un dato financiero específico justifica la preferencia del mercado por opciones más tradicionales.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -10770,7 +10770,7 @@
         },
         {
           "titular": "‘I Talked When I Should Have Walked,’ Warren Buffett Wrote After Holding Coca-Cola Through Its Last Run Like This. The Stock Just Had Its Best Year Since 1996, and Greg Abel’s Berkshire Holds the Same 400 Million Shares",
-          "extracto": "Las acciones de Coca-Cola experimentaron en 2026 su mejor desempeño anual en tres décadas, un periodo en el cual Warren Buffett mantuvo su inversión en la compañía a pesar de calificar decisiones pasadas como errores.",
+          "extracto": "Las acciones de Coca-Cola experimentaron su mayor repunte anual en décadas durante 2026. Este rendimiento contrasta con las decisiones pasadas y actuales de los gestores de Berkshire Hathaway sobre su participación en la compañía.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -10779,7 +10779,7 @@
         },
         {
           "titular": "Better Dividend Stock: Clorox vs. Coca-Cola",
-          "extracto": "La compañía Clorox anunció la distribución de su dividendo trimestral habitual de 1,25 dólares por acción.",
+          "extracto": "La compañía Clorox anunció la continuidad de su dividendo trimestral para sus accionistas. Esta decisión mantiene sin cambios la retribución económica anunciada a finales de diciembre.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -10788,7 +10788,7 @@
         },
         {
           "titular": "Stagflation Fears Are Creeping Back in 2027: 5 Unstoppable Dividend Kings Built for It",
-          "extracto": "Ante el incremento de la inflación y la estabilidad del crecimiento económico, los analistas recomiendan buscar empresas capaces de aumentar sus precios sin afectar la demanda, incluyendo ciertos casos particulares en el sector siderúrgico.",
+          "extracto": "Ante el incremento de la inflación y la estabilidad del crecimiento económico, los inversores buscan alternativas para proteger su capital. Se identificaron empresas capaces de transferir costos a los consumidores, aunque algunas presentan condiciones particulares.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -11936,6 +11936,10 @@
           },
           {
             "fecha": "2027-01-02T01:00:00",
+            "valor": 135.67
+          },
+          {
+            "fecha": "2027-01-02T07:00:00",
             "valor": 135.67
           }
         ],
@@ -16691,7 +16695,7 @@
       "noticias": [
         {
           "titular": "NVDA, INTC, MU Face Emboldened China In 2027 — Huawei Touts Record $150B Sales This Year, More Investment",
-          "extracto": "Las empresas chinas de memoria CXMT y YMTC están incrementando significativamente sus operaciones y su capacidad de producción. Esta expansión refleja el fortalecimiento de la industria local de semiconductores en China.",
+          "extracto": "Las empresas chinas de chips de memoria CXMT y YMTC están incrementando significativamente su capacidad de producción y expansión en el mercado global. Este crecimiento refleja la creciente competencia y autonomía de China en el sector de semiconductores.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -16709,7 +16713,7 @@
         },
         {
           "titular": "Worried About a Recession? 2 Dividend Stocks Investors Can Count on No Matter What 2027 Brings",
-          "extracto": "Invertir en acciones de gran capitalización que pagan dividendos estables puede servir como base para construir una cartera financiera sólida. Estas acciones ayudan a reducir las fluctuaciones y a mantener la estabilidad del portafolio a largo plazo.",
+          "extracto": "Las acciones de primera línea que pagan dividendos estables sirven como una base sólida para reducir las fluctuaciones en una cartera de inversión a largo plazo. Su inclusión ayuda a moderar el riesgo general frente a la volatilidad del mercado.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -16718,7 +16722,7 @@
         },
         {
           "titular": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
-          "extracto": "Los fondos cotizados del sector tecnológico han descendido desde sus máximos recientes y muestran un rendimiento inferior al del mercado general. Esta tendencia refleja un momento de menor dinamismo para las acciones tecnológicas.",
+          "extracto": "Los fondos cotizados enfocados en el sector tecnológico se encuentran por debajo de sus máximos recientes y muestran un rendimiento inferior al del mercado general. Esta tendencia refleja una corrección temporal en la demanda de activos tecnológicos.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -16727,7 +16731,7 @@
         },
         {
           "titular": "Which Funds With Semiconductor Exposure Fit Big Techs AI Buildout?",
-          "extracto": "Grandes empresas tecnológicas han incrementado notablemente sus presupuestos de inversión para infraestructura de inteligencia artificial, lo que plantea dudas sobre qué fondo de semiconductores ofrece la exposición adecuada. Analizar las diferencias entre estos fondos es clave para los inversores ante el auge de la demanda de chips.",
+          "extracto": "El incremento masivo en los presupuestos de infraestructura de inteligencia artificial por parte de grandes empresas tecnológicas intensifica la necesidad de evaluar qué fondo de semiconductores ofrece la exposición adecuada. Analizar las diferencias entre SMH, SOXX y otros vehículos de inversión es clave para capitalizar esta demanda de hardware.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -16743,10 +16747,6 @@
       "var_dia_pct": -0.4519,
       "serie_precio": {
         "1M": [
-          {
-            "fecha": "2026-12-03T05:00:00",
-            "valor": 240.29
-          },
           {
             "fecha": "2026-12-03T21:00:00",
             "valor": 229.2
@@ -17369,6 +17369,10 @@
           },
           {
             "fecha": "2027-01-02T01:00:00",
+            "valor": 204.85
+          },
+          {
+            "fecha": "2027-01-02T07:00:00",
             "valor": 204.85
           }
         ],
@@ -22060,7 +22064,7 @@
       "noticias": [
         {
           "titular": "Grand Theft Auto VI Sales Won't Decide Take-Two Stock",
-          "extracto": "A pesar de la fama de Grand Theft Auto, la mayor parte de los ingresos de Take-Two Interactive proviene de compras recurrentes en juegos existentes. Este gasto continuo es el factor determinante principal para evaluar el verdadero valor bursátil de la empresa.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -22069,7 +22073,7 @@
         },
         {
           "titular": "How Much Further Could Take-Two Stock Fall?",
-          "extracto": "Las acciones de Take-Two Interactive cerraron con una baja significativa del veinte por ciento respecto a su máximo anual, acumulando pérdidas recientes superiores a las del mercado general. Esto genera dudas sobre su capacidad de recuperación ante una caída bursátil generalizada.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -22078,7 +22082,7 @@
         },
         {
           "titular": "What You Need To Know Ahead of Take-Two Interactive’s Earnings Release",
-          "extracto": "Los analistas financieros proyectan que los próximos resultados trimestrales de Take-Two Interactive mostrarán una disminución de doble dígito en sus ganancias en comparación con el año anterior. Este panorama genera cautela entre los inversores antes de la publicación oficial.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -22087,7 +22091,7 @@
         },
         {
           "titular": "Take Two Interactive Software (TTWO) After GTA VI Launch, Is The Valuation Already Priced In?",
-          "extracto": "A pesar del récord histórico en preventas y ventas iniciales de Grand Theft Auto VI, las acciones de Take-Two Interactive han experimentado caídas recientes en el mercado. Los inversores evalúan este impulso a corto plazo frente a los rendimientos positivos acumulados a tres años.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -22096,7 +22100,7 @@
         },
         {
           "titular": "GTA 6 Is “Bigger Than Any Movie in History.” Is Take-Two’s Guide Too Cautious?",
-          "extracto": "Un analista del sector calificó el lanzamiento de Grand Theft Auto VI como el evento de entretenimiento más grande de la historia. En paralelo, Take-Two Interactive proyecta alcanzar reservas netas de hasta ocho mil millones de dólares para el año fiscal 2027.",
+          "extracto": "",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -22593,10 +22597,6 @@
       "var_dia_pct": -0.872,
       "serie_precio": {
         "1M": [
-          {
-            "fecha": "2026-12-03T05:00:00",
-            "valor": 679.17
-          },
           {
             "fecha": "2026-12-03T21:00:00",
             "valor": 679.48
@@ -23211,6 +23211,10 @@
           },
           {
             "fecha": "2027-01-02T01:00:00",
+            "valor": 665.01
+          },
+          {
+            "fecha": "2027-01-02T07:00:00",
             "valor": 665.01
           }
         ],
@@ -28238,7 +28242,7 @@
       "noticias": [
         {
           "titular": "If I Only Had $100 per Month to Invest, Here's the ETF I'd Buy Without a Second Thought",
-          "extracto": "Un inversionista analiza si los fondos indexados ofrecen una verdadera diversificación al mantener participaciones equitativas en todo el índice S&P 500.",
+          "extracto": "Los inversores a menudo cuestionan el nivel real de diversificación en los fondos indexados populares que siguen el S&P 500.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -28247,7 +28251,7 @@
         },
         {
           "titular": "The S&P 500 Isn't as Passive as Most Investors Think. Here's What Happens Behind the Scenes.",
-          "extracto": "Aunque los fondos que replican índices son pasivos, la composición del S&P 500 no se determina únicamente mediante fórmulas matemáticas.",
+          "extracto": "La composición de los índices bursátiles pasivos como el S&P 500 depende de criterios que van más allá de una simple fórmula matemática.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -28256,7 +28260,7 @@
         },
         {
           "titular": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund",
-          "extracto": "Una popular estrategia de inversión para principiantes ha modificado sus principales apuestas, lo que plantea dudas sobre su verdadera composición y los riesgos ocultos.",
+          "extracto": "Analistas examinan los riesgos ocultos y los cambios recientes en las principales apuestas de inversión dentro de las carteras recomendadas para principiantes.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -28265,7 +28269,7 @@
         },
         {
           "titular": "In a record year for inflows, who were 2026's biggest ETF winners?",
-          "extracto": "Especialistas financieros analizaron en un informe especial los niveles récord de inversión alcanzados por los fondos cotizados en bolsa y el desempeño de los principales ganadores y perdedores.",
+          "extracto": "Especialistas financieros analizaron el crecimiento histórico y el rendimiento de los fondos cotizados en bolsa tras alcanzar entradas récord de capital.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -28274,7 +28278,7 @@
         },
         {
           "titular": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
-          "extracto": "Los partícipes de un conocido fondo indexado gestionado por Vanguard han experimentado pérdidas menores a las esperadas hasta el momento.",
+          "extracto": "Los participantes en un conocido fondo indexado de Vanguard han obtenido resultados financieros favorables con variaciones mínimas inesperadas.",
           "medio": "Yahoo Finance",
           "grupo": "sin-clasificar",
           "lean": "sin-clasificar",
@@ -28333,10 +28337,6 @@
         },
         "serie_precio": {
           "1M": [
-            {
-              "fecha": "2026-12-03T05:00:00",
-              "valor": 476.54
-            },
             {
               "fecha": "2026-12-03T21:00:00",
               "valor": 467.11
@@ -28462,7 +28462,7 @@
               "valor": 457.35
             },
             {
-              "fecha": "2027-01-02T01:00:00",
+              "fecha": "2027-01-02T07:00:00",
               "valor": 457.31
             }
           ],
@@ -33603,7 +33603,7 @@
               "valor": 139.29
             },
             {
-              "fecha": "2027-01-02T01:00:00",
+              "fecha": "2027-01-02T07:00:00",
               "valor": 139.26
             }
           ],
@@ -38248,10 +38248,6 @@
         "serie_precio": {
           "1M": [
             {
-              "fecha": "2026-12-03T05:00:00",
-              "valor": 222.81
-            },
-            {
               "fecha": "2026-12-03T21:00:00",
               "valor": 217.81
             },
@@ -38388,7 +38384,7 @@
               "valor": 202.24
             },
             {
-              "fecha": "2027-01-02T01:00:00",
+              "fecha": "2027-01-02T07:00:00",
               "valor": 202.2
             }
           ],
@@ -43353,7 +43349,7 @@
               "valor": 110.04
             },
             {
-              "fecha": "2027-01-02T01:00:00",
+              "fecha": "2027-01-02T07:00:00",
               "valor": 110.01
             }
           ],
@@ -47934,7 +47930,7 @@
               "valor": 82.27
             },
             {
-              "fecha": "2027-01-02T01:00:00",
+              "fecha": "2027-01-02T07:00:00",
               "valor": 82.25
             }
           ],
@@ -52755,7 +52751,7 @@
               "valor": 567.78
             },
             {
-              "fecha": "2027-01-02T01:00:00",
+              "fecha": "2027-01-02T07:00:00",
               "valor": 567.74
             }
           ],
@@ -57592,7 +57588,7 @@
               "valor": 430.48
             },
             {
-              "fecha": "2027-01-02T01:00:00",
+              "fecha": "2027-01-02T07:00:00",
               "valor": 430.44
             }
           ],
@@ -62413,7 +62409,7 @@
               "valor": 81.65
             },
             {
-              "fecha": "2027-01-02T01:00:00",
+              "fecha": "2027-01-02T07:00:00",
               "valor": 81.63
             }
           ],
@@ -67234,7 +67230,7 @@
               "valor": 281.29
             },
             {
-              "fecha": "2027-01-02T01:00:00",
+              "fecha": "2027-01-02T07:00:00",
               "valor": 281.25
             }
           ],
@@ -71847,7 +71843,7 @@
               "valor": 134.88
             },
             {
-              "fecha": "2027-01-02T01:00:00",
+              "fecha": "2027-01-02T07:00:00",
               "valor": 134.85
             }
           ],
@@ -76364,7 +76360,7 @@
               "valor": 466.41
             },
             {
-              "fecha": "2027-01-02T01:00:00",
+              "fecha": "2027-01-02T07:00:00",
               "valor": 466.37
             }
           ],
@@ -80977,7 +80973,7 @@
               "valor": 55.54
             },
             {
-              "fecha": "2027-01-02T01:00:00",
+              "fecha": "2027-01-02T07:00:00",
               "valor": 55.52
             }
           ],
@@ -85734,7 +85730,7 @@
               "valor": 152.56
             },
             {
-              "fecha": "2027-01-02T01:00:00",
+              "fecha": "2027-01-02T07:00:00",
               "valor": 152.53
             }
           ],
@@ -90251,7 +90247,7 @@
               "valor": 111.07
             },
             {
-              "fecha": "2027-01-02T01:00:00",
+              "fecha": "2027-01-02T07:00:00",
               "valor": 111.04
             }
           ],
@@ -95036,10 +95032,6 @@
       "serie_precio": {
         "1M": [
           {
-            "fecha": "2026-12-03T05:00:00",
-            "valor": 278.6
-          },
-          {
             "fecha": "2026-12-03T21:00:00",
             "valor": 281
           },
@@ -95168,7 +95160,7 @@
             "valor": 288.59
           },
           {
-            "fecha": "2027-01-02T01:00:00",
+            "fecha": "2027-01-02T07:00:00",
             "valor": 288.55
           }
         ],
